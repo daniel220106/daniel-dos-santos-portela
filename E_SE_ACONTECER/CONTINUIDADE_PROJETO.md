@@ -11,7 +11,9 @@ Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel2
 > - Legenda `VIDEO_03/LEGENDAS/video03_pt-BR.srt` (316 blocos); descrição `VIDEO_03/EXPORTACAO/video03_descricao_youtube.txt` (capítulos conferidos com a linha do tempo).
 > - 1ª auditoria (`VIDEO_03/TESTES/auditoria_final/`): 3 falas do Caio com pronúncia ruim ("Dorme, vó.", "Claro, Seu Valdir. Suor.", "Ela tá bem?"). Regravadas com `scripts/regravar_fala.py` (cabe no mesmo espaço; a linha do tempo não muda), quadros das 3 falas re-renderizados para a boca acompanhar, áudio remixado. Versão anterior em `EXPORTACAO/versao_anterior/`.
 > - 2ª auditoria (`VIDEO_03/TESTES/auditoria_final2/`): precisão 95,2%; os alertas restantes foram conferidos na faixa só de vozes e são falsos (números por extenso, nomes, trilha atrapalhando o tom). Os 270 quadros foram revistos: imagem bate com a fala.
-> - **Não publicado.** Publicação no YouTube só com pedido explícito do usuário.
+> - **Publicado pelo usuário em 28/11** (canal @ESeAcontecer123; Vídeo 2 novo também publicado, o antigo ficou não listado).
+> - **TikTok do Vídeo 3:** `VIDEO_03/EXPORTACAO/E_SE_ACONTECER_VIDEO_03_tiktok.mp4` (1080x1920, 2:48, -14,2 LUFS; Whisper 97,4% contra o roteiro), gerado por `scripts/tiktok_video03.py` (chamada: `VIDEO_03/ROTEIRO/tiktok_video03_chamada.txt`).
+> - Pendências vistas no canal: na thumbnail do Vídeo 3 o selo de duração cobre o "LUZ" (subir o texto em `projeto/video03/thumb_video03.html`); título do Vídeo 1 longo demais; aba Shorts vazia.
 > - Vídeo 2 / identidade no YouTube: o usuário está fazendo num chat do app Claude no PC, com `MENSAGEM_PARA_CHAT_DO_PC.md`. Os arquivos para baixar estão no GitHub (branch acima). Nada foi feito no YouTube por esta sessão.
 
 ---
