@@ -6,7 +6,7 @@ Mesmo método do tiktok_video01.py: escolhe falas-chave da linha do tempo, recor
 grava legendas grandes, rótulo do dia, selo SIMULAÇÃO, trilha nova contínua e chamada para o YouTube.
   /home/user/venv_voz/bin/python tiktok_video03.py
 """
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
 sys.path.insert(0, '.')
 from som import Pista, estereo, pad, nota, hz, SR
@@ -33,6 +33,20 @@ def na_tela(t):
     for a, b in NA_TELA.items(): t = t.replace(a, b)
     return t
 
+def limpar_bordas(t, video, sr):
+    """Tira das folgas (antes e depois da fala) qualquer pedaço de outro plano do vídeo longo,
+    para não aparecer um 'flash' da cena vizinha no corte. A fala em si nunca é cortada."""
+    r = subprocess.run(['ffmpeg', '-ss', f"{t['v0']:.3f}", '-t', f"{t['d']:.3f}", '-i', video, '-an',
+                        '-vf', "scale=480:270,select='gt(scene,0.2)',showinfo", '-f', 'null', '-'], capture_output=True, text=True).stderr
+    cortes = [float(x) for x in re.findall(r'pts_time:([\d.]+)', r)]
+    f0, f1 = t['fala']; ini, fim = 0.0, t['d']
+    for s in cortes:
+        if s <= f0: ini = max(ini, s)
+        elif s >= f1 - 0.03: fim = min(fim, s - 0.017); break
+    if ini or fim < t['d']:
+        t = dict(t, v0=t['v0'] + ini, d=fim - ini, aud=t['aud'][int(ini * sr):int(fim * sr)], fala=(f0 - ini, min(f1, fim) - ini))
+    return t
+
 L = json.load(open(f'{R}/projeto/video03/linha_tempo.json', encoding='utf-8'))
 F = L['falas']
 CART = {b['cap']: f"{b['dia']} · {b['temp']}" for b in L['blocos'] if b['tipo'] == 'cartela'}
@@ -54,6 +68,7 @@ for idx in SEL:
     elif rot: rot_ant = rot
     a, b = max(0.0, f['inicio'] - FOLGA_A), f['fim'] + FOLGA_D
     trechos.append(dict(v0=a, d=b - a, texto=f['texto'], rot=rot, aud=voz[int(a * SR):int(b * SR)], fala=(f['inicio'] - a, f['fim'] - a)))
+trechos = [t if t.get('cta') else limpar_bordas(t, VIDEO, SR) for t in trechos]
 DUR = sum(t['d'] for t in trechos)
 print(f'{len(trechos)} trechos, {DUR:.1f}s', [t['rot'] for t in trechos if t['rot']])
 
