@@ -1,0 +1,33 @@
+# CAP. 1 — DIA 1 · 07:10: SEM SINAL. Apresenta a família, o que para e o que continua (TV aberta e rádio).
+[pausa 1.2]
+DUDA: Caio! A internet acabou.
+CAIO: Reinicia o roteador, Duda.
+DUDA: Já reiniciei três vezes. E o quatro gê também sumiu.
+CAIO: Deve ser a operadora. Daqui a pouco volta.
+NENA: Ué. E qual o problema? Eu vivi setenta anos sem isso.
+DUDA: Vó, eu tenho prova hoje. A matéria tá toda no aplicativo da escola.
+NENA: Então estuda pelo caderno.
+DUDA: Que caderno?
+NENA: Pois é.
+CAIO: Mãe? Mãe? Não completa nem ligação.
+NARRADOR: Não era a operadora. Nesta simulação, os grandes cabos e centros de dados que ligam os países param ao mesmo tempo, e a causa nunca fica clara.
+NARRADOR: Sem internet, os celulares viram lanternas caras. Mensagens, mapas, bancos e aplicativos de trabalho deixam de funcionar.
+DUDA: Vó, liga a televisão.
+NENA: Ah, agora a televisão presta, né?
+NARRADOR: Mas a televisão aberta e o rádio continuam no ar. Eles não dependem da internet. Chegam por antenas, pelo ar.
+NARRADOR: E foi pela televisão que o bairro ouviu a primeira orientação oficial: manter a calma, economizar o dinheiro que tiver em mãos e acompanhar os avisos pelo rádio.
+CAIO: Dinheiro? Eu tenho tudo no banco.
+NENA: E o banco tá onde, Caio?
+CAIO: No celular.
+NENA: Então você tá sem dinheiro.
+CAIO: Vou trabalhar. Alguém deve estar pedindo comida.
+DUDA: Pedindo como, Caio? Pelo aplicativo?
+CAIO: É.
+DUDA: Que não funciona.
+CAIO: Eu vou mesmo assim.
+VALDIR: Caio! O teu wi-fi tá funcionando?
+CAIO: Não, Seu Valdir.
+VALDIR: O meu também não. Eu já tirei o roteador da tomada, botei de novo e até conversei com ele.
+NENA: E ele respondeu?
+VALDIR: Piscou uma luz vermelha.
+NENA: Então tá respondendo que não.

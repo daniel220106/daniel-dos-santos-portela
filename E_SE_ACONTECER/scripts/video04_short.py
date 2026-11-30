@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Vídeo 4 (Short vertical 9:16): junta a animação 16:9 renderizada, a voz, uma trilha nova, legendas grandes,
 o gancho escrito no topo, o selo SIMULAÇÃO e a chamada para seguir o canal.
-  cd scripts && node renderizar.js ../projeto/video04/video.html ../projeto/video04/linha_tempo.json ../render/video04_sem_legenda.mp4 --workers 4 --sem-legenda
+  cd scripts && node renderizar.js ../projeto/video04/short.html ../projeto/video04/short_linha_tempo.json ../render/video04_short_sem_legenda.mp4 --workers 4 --sem-legenda
   /home/user/venv_voz/bin/python video04_short.py
 """
 import json, os, subprocess, sys
@@ -11,11 +11,11 @@ from som import Pista, estereo, pad, nota, hz, SR
 
 R = '..'
 TMP = f'{R}/render/video04_short'; os.makedirs(TMP, exist_ok=True)
-VIDEO = f'{R}/render/video04_sem_legenda.mp4'
+VIDEO = f'{R}/render/video04_short_sem_legenda.mp4'
 SAIDA = f'{R}/VIDEO_04/EXPORTACAO/E_SE_ACONTECER_VIDEO_04_short.mp4'
 G1, G2 = 'E SE A INTERNET', 'ACABASSE PARA SEMPRE?'
 NA_TELA = {'quatro gê': '4G', 'setenta anos': '70 anos', 'nove da manhã': '9 da manhã', 'às sete': 'às 7', 'terceiro dia': '3º dia'}
-L = json.load(open(f'{R}/projeto/video04/linha_tempo.json', encoding='utf-8')); DUR = L['duracao']
+L = json.load(open(f'{R}/projeto/video04/short_linha_tempo.json', encoding='utf-8')); DUR = L['duracao']
 
 def ts(s):
     h, m = int(s // 3600), int(s % 3600 // 60); return f'{h}:{m:02d}:{s % 60:05.2f}'
