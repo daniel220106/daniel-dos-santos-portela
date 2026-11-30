@@ -1,0 +1,122 @@
+[
+ {
+  "personagem": "duda",
+  "texto": "Caio! A internet acabou.",
+  "ouvido": "Caio, a internet acabou.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Reinicia o roteador, Duda.",
+  "ouvido": "Reinicia o roteador, Duda.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Já reiniciei três vezes. E o quatro gê também sumiu.",
+  "ouvido": "Já reiniciei três vezes, e o 4G também sumiu.",
+  "semelhanca": 0.842
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Esta é uma simulação. E se, numa segunda-feira, a internet do mundo inteiro acabasse para sempre?",
+  "ouvido": "Esta é uma simulação.  E se, numa segunda-feira, a internet do mundo inteiro acabasse para sempre?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Ué. E qual o problema? Eu vivi setenta anos sem isso.",
+  "ouvido": "E qual o problema? Eu vivi 70 anos sem isso.",
+  "semelhanca": 0.857
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Às nove da manhã, o Pix parou. Os cartões pararam. E o aplicativo de entregas do Caio também.",
+  "ouvido": "Às 9 da manhã, o PIX parou. Os cartões pararam. E o aplicativo de entregas do Caio também.",
+  "semelhanca": 0.944
+ },
+ {
+  "personagem": "caio",
+  "texto": "Moço, aceita cartão?",
+  "ouvido": "Moço, aceita cartão?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "feirante",
+  "texto": "Hoje, só dinheiro vivo.",
+  "ouvido": "Hoje só dinheiro vivo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Eu não tenho um real em papel.",
+  "ouvido": "Eu não tenho um real em papel.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Em poucas horas, quem tinha dinheiro em espécie passou a ditar as regras.",
+  "ouvido": "Em poucas horas quem tinha dinheiro em espécie passou a ditar as regras.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No terceiro dia, sem mapa, sem mensagem e sem notícia, o prédio voltou a fazer uma coisa esquecida.",
+  "ouvido": "No terceiro dia, sem mapa, sem mensagem e sem notícia, o prédio voltou a fazer uma  coisa esquecida.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Reunião na escada! Hoje, às sete!",
+  "ouvido": "Reunião na escada hoje às 7h",
+  "semelhanca": 0.833
+ },
+ {
+  "personagem": "duda",
+  "texto": "Reunião de quê?",
+  "ouvido": "Reunião de quê?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "De vizinho, menina. Era assim que a gente sabia das coisas.",
+  "ouvido": "de vizinho, menina. Era assim que a gente sabia das coisas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Quem tem rádio?",
+  "ouvido": "Quem tem rádio?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "ademar",
+  "texto": "Eu. E pilha nova.",
+  "ouvido": "Eu e Pilha Nova.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "O rádio a pilha virou o jornal do prédio.",
+  "ouvido": "O rádio Apilha virou o Jornal do Prédio.",
+  "semelhanca": 0.824
+ },
+ {
+  "personagem": "duda",
+  "texto": "Vó. eu não sei o telefone da minha mãe de cabeça.",
+  "ouvido": "Vó, eu não sei o telefone da minha mãe de cabeça.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Então hoje você aprende. Anota aí.",
+  "ouvido": "Então, hoje você aprende. Anota aí.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E você? Sabe de cabeça o telefone de quem você ama? Conta nos comentários.",
+  "ouvido": "E você, sabe de cabeça o telefone de quem você ama?  Conta nos comentários.",
+  "semelhanca": 1.0
+ }
+]

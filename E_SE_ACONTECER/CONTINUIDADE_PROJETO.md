@@ -15,6 +15,7 @@ Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel2
 > - **TikTok do Vídeo 3:** `VIDEO_03/EXPORTACAO/E_SE_ACONTECER_VIDEO_03_tiktok.mp4` (1080x1920, 2:44, -14,2 LUFS; Whisper 97,4% contra o roteiro; sem flashes de cena vizinha nos cortes), gerado por `scripts/tiktok_video03.py` (chamada: `VIDEO_03/ROTEIRO/tiktok_video03_chamada.txt`).
 > - **Shorts do Vídeo 3 (29/11):** `VIDEO_03/EXPORTACAO/shorts/` (vó 50 s, Pipoca 24 s, gerador 38 s), gerados por `scripts/shorts_video03.py`; títulos e descrições em `PUBLICACAO_SHORTS.md`. Postar um por dia, com "Vídeo relacionado" → 50°C no Rio.
 > - Thumbnail do Vídeo 3 corrigida (texto acima do selo de duração); o usuário precisa trocá-la no Studio.
+> - **Vídeo 4 (30/11): Short "E se a internet acabasse para sempre?"** em `VIDEO_04/EXPORTACAO/` (1:06, mesma família do Vídeo 3). O usuário pediu ~5 vídeos até 07/12 (temas: aliens, Brasil de 1500, imortal, ouvir pensamentos…), parando se o uso semanal passar de 50%. Formato escolhido: Short vertical (é o que dá visualização). Pipeline do Short: `VIDEO_04/` + `projeto/video04/` + `scripts/video04_*.py`.
 > - Pendências: título do Vídeo 1 longo demais; @ESeAcontecer123; Shorts dos Vídeos 1 e 2; análise do Analytics depois de ~7 dias.
 > - Vídeo 2 / identidade no YouTube: o usuário está fazendo num chat do app Claude no PC, com `MENSAGEM_PARA_CHAT_DO_PC.md`. Os arquivos para baixar estão no GitHub (branch acima). Nada foi feito no YouTube por esta sessão.
 
