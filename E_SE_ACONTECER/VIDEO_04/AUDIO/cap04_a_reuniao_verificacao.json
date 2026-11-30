@@ -1,0 +1,164 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "No terceiro dia, sem mapa, sem mensagem e sem notícia, o prédio voltou a fazer uma coisa esquecida.",
+  "ouvido": "No terceiro dia, sem mapa, sem mensagem e sem notícia, o prédio voltou a fazer uma  coisa esquecida.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Reunião na escada! Hoje, às sete!",
+  "ouvido": "Reunião na escada hoje às 7h",
+  "semelhanca": 0.8333333333333334
+ },
+ {
+  "personagem": "duda",
+  "texto": "Reunião de quê?",
+  "ouvido": "Reunião de quê?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "De vizinho, menina. Era assim que a gente sabia das coisas.",
+  "ouvido": "de vizinho, menina. Era assim que a gente sabia das coisas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Primeiro assunto. A Zica precisa de leite em pó pro bebê.",
+  "ouvido": "Primeiro assunto. A zika precisa de leite em pó para o bebê.",
+  "semelhanca": 0.783
+ },
+ {
+  "personagem": "zica",
+  "texto": "Eu tenho dinheiro no banco, mas não consigo tirar.",
+  "ouvido": "Eu tenho dinheiro no banco, mas não consigo tirar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Eu tenho duas latas. Depois tu me paga.",
+  "ouvido": "Eu tenho duas latas, depois tu me paga.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Paga como?",
+  "ouvido": "Paga como?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Lavando a minha louça por um mês.",
+  "ouvido": "lavando a minha louça por um mês.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Fechado.",
+  "ouvido": "Fechado!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Outro assunto. Quem vai buscar notícia?",
+  "ouvido": "Outro assunto.  Quem vai buscar notícia?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "ademar",
+  "texto": "Eu escuto o rádio às seis e escrevo num papel.",
+  "ouvido": "Eu escuto o rádio a 6 e escrevo no papel.",
+  "semelhanca": 0.7
+ },
+ {
+  "personagem": "zica",
+  "texto": "E eu colo o papel no hall.",
+  "ouvido": "e eu colo o papel no al.",
+  "semelhanca": 0.857
+ },
+ {
+  "personagem": "valdir",
+  "texto": "E eu?",
+  "ouvido": "E eu.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Tu fica de olho no rapaz de boné.",
+  "ouvido": "Tu fica de olho no rapaz de boné.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Segundo assunto. Ninguém aqui sabe o telefone de ninguém de cabeça.",
+  "ouvido": "Segundo o assunto, ninguém aqui sabe o telefone de ninguém de cabeça.",
+  "semelhanca": 0.957
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Eu sei o meu.",
+  "ouvido": "Eu sei o meu.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Isso não ajuda, Seu Valdir.",
+  "ouvido": "Isso não ajuda, seu Valdir.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Antigamente, as famílias tinham uma caderneta com os telefones importantes. Hoje, quase todo mundo depende só da agenda do celular.",
+  "ouvido": "Antigamente, as famílias tinham uma caderneta com os telefones importantes.  Hoje, quase todo mundo depende só da agenda do celular.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Eu tenho a minha caderneta. Desde mil novecentos e oitenta e nove.",
+  "ouvido": "Eu tenho a minha caderneta desde 1989.",
+  "semelhanca": 0.632
+ },
+ {
+  "personagem": "duda",
+  "texto": "Vó. eu não sei o telefone da minha mãe de cabeça.",
+  "ouvido": "Vó, eu não sei o telefone da minha mãe de cabeça.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Então hoje você aprende. Anota aí.",
+  "ouvido": "Então, hoje você aprende. Anota aí.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "E mais uma coisa. Se alguém se perder na rua, a gente se encontra num lugar combinado.",
+  "ouvido": "E mais uma coisa, se alguém se perder na rua, a gente se encontra num lugar combinado.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Que lugar?",
+  "ouvido": "Que lugar!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Na igreja da praça. Todo mundo sabe onde é.",
+  "ouvido": "na igreja da praça.  Todo mundo sabe onde é.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Combinar um ponto de encontro com a família é uma das recomendações mais simples para emergências, quando celulares e mensagens não funcionam.",
+  "ouvido": "Combinar um ponto de encontro com a família é uma das recomendações mais simples para  emergências quando celulares e mensagens não funcionam.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Seis dias depois, essa combinação ia fazer toda a diferença.",
+  "ouvido": "Seis dias depois, essa combinação ia fazer toda a diferença.",
+  "semelhanca": 1.0
+ }
+]
