@@ -12,7 +12,7 @@ MORADOR: Rua das Flores? Tu tá nela, rapaz.
 CAIO: Tô?
 MORADOR: Olha a placa ali em cima.
 CAIO: Eu nunca olhei pra cima nesse bairro.
-CAIO: Dona? Entrega de gelo. Rua das Flores, cento e doze.
+CAIO: Moço? Entrega de gelo. Rua das Flores, cento e doze.
 CLIENTE: Aqui é a Rua das Flores, cento e vinte.
 CAIO: E o cento e doze?
 CLIENTE: Tu passou. Volta três casas.

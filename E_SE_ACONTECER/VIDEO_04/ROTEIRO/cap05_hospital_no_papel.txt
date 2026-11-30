@@ -7,11 +7,11 @@ SONIA: E o sistema tá onde?
 ENFERMEIRA: Fora do ar desde segunda.
 SONIA: Então pega uma folha e uma caneta. A gente vai fazer como antigamente.
 NARRADOR: Hospitais usam sistemas conectados para receitas, exames e prontuários. Muitos têm planos de contingência em papel justamente para casos assim.
-HOMEM: Enfermeira! O meu pai tá passando mal. Ele toma remédio pra pressão.
+MORADOR: Enfermeira! O meu pai tá passando mal. Ele toma remédio pra pressão.
 SONIA: Qual remédio?
-HOMEM: Eu não sei o nome. Tava no aplicativo da farmácia.
+MORADOR: Eu não sei o nome. Tava no aplicativo da farmácia.
 SONIA: E a caixa do remédio?
-HOMEM: Ficou em casa.
+MORADOR: Ficou em casa.
 SONIA: Então senta ele aqui. Vamos medir a pressão e descobrir do jeito antigo.
 ENFERMEIRA: Sônia, tem gente chegando que nem sabe o nome do remédio que toma.
 SONIA: Por isso eu sempre digo: anota num papel o nome do remédio e a dose. E guarda na carteira.
