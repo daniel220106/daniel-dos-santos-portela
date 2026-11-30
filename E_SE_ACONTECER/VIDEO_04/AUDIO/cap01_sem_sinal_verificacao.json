@@ -1,0 +1,188 @@
+[
+ {
+  "personagem": "duda",
+  "texto": "Caio! A internet acabou.",
+  "ouvido": "Caio, a internet acabou.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Reinicia o roteador, Duda.",
+  "ouvido": "Reinicia o roteador, Duda.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Já reiniciei três vezes. E o quatro gê também sumiu.",
+  "ouvido": "Já reiniciei três vezes, e o 4G também sumiu.",
+  "semelhanca": 0.8421052631578947
+ },
+ {
+  "personagem": "caio",
+  "texto": "Deve ser a operadora. Daqui a pouco volta.",
+  "ouvido": "deve ser a operadora, daqui a pouco volta.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Ué. E qual o problema? Eu vivi setenta anos sem isso.",
+  "ouvido": "E qual o problema? Eu vivi 70 anos sem isso.",
+  "semelhanca": 0.8571428571428571
+ },
+ {
+  "personagem": "duda",
+  "texto": "Vó, eu tenho prova hoje. A matéria tá toda no aplicativo da escola.",
+  "ouvido": "Vó, eu tenho prova hoje, a matéria está toda no aplicativo da escola.",
+  "semelhanca": 0.923
+ },
+ {
+  "personagem": "nena",
+  "texto": "Então estuda pelo caderno.",
+  "ouvido": "Então, estuda pelo caderno.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Que caderno?",
+  "ouvido": "Que caderno!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Pois é.",
+  "ouvido": "Pois é.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Mãe? Mãe? Não completa nem ligação.",
+  "ouvido": "Mãe! Mãe! Não completa nem ligação!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Não era a operadora. Nesta simulação, os grandes cabos e centros de dados que ligam os países param ao mesmo tempo, e a causa nunca fica clara.",
+  "ouvido": "não era operadora.  Nesta simulação, os grandes cabos e centros de dados que ligam os países param ao mesmo  tempo e a causa nunca fica clara.",
+  "semelhanca": 0.981
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Sem internet, os celulares viram lanternas caras. Mensagens, mapas, bancos e aplicativos de trabalho deixam de funcionar.",
+  "ouvido": "Sem internet, os celulares viram lanternas caras.  Mensagens, mapas, bancos e aplicativos de trabalho deixam de funcionar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Vó, liga a televisão.",
+  "ouvido": "Vó, liga a televisão.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Ah, agora a televisão presta, né?",
+  "ouvido": "Ah, agora a televisão presta, né?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Mas a televisão aberta e o rádio continuam no ar. Eles não dependem da internet. Chegam por antenas, pelo ar.",
+  "ouvido": "Mas a televisão aberta e o rádio continuam no ar.  Eles não dependem da internet.  Chegam por antenas pelo ar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E foi pela televisão que o bairro ouviu a primeira orientação oficial, manter a calma, economizar o dinheiro que tiver em mãos e acompanhar os avisos pelo rádio.",
+  "ouvido": "E foi pela televisão que o bairro ouviu a primeira orientação oficial manter a calma,  economizar o dinheiro que tiver em mãos e acompanhar os avisos pelo rádio.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Dinheiro? Eu tenho tudo no banco.",
+  "ouvido": "Dinheiro? Eu tenho tudo no banco.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "E o banco tá onde, Caio?",
+  "ouvido": "E o banco está onde, Caio?",
+  "semelhanca": 0.833
+ },
+ {
+  "personagem": "caio",
+  "texto": "No celular.",
+  "ouvido": "no celular.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Então você tá sem dinheiro.",
+  "ouvido": "Então, você está sem dinheiro.",
+  "semelhanca": 0.8
+ },
+ {
+  "personagem": "caio",
+  "texto": "Vou trabalhar. Alguém deve estar pedindo comida.",
+  "ouvido": "Vou trabalhar, alguém deve estar pedindo comida.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Pedindo como, Caio? Pelo aplicativo?",
+  "ouvido": "pedindo como, Caio? Pelo aplicativo?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "É.",
+  "ouvido": "É.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Que não funciona.",
+  "ouvido": "que não funciona.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Eu vou mesmo assim.",
+  "ouvido": "Eu vou mesmo assim.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Caio! O teu wi-fi tá funcionando?",
+  "ouvido": "Caio, o teu Wi-Fi tá funcionando?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Não, Seu Valdir.",
+  "ouvido": "Não! Seu Valdir!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "O meu também não. Eu já tirei o roteador da tomada, botei de novo e até conversei com ele.",
+  "ouvido": "O meu também não.  Eu já tirei o roteador da tomada, botei de novo e até conversei com ele.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "E ele respondeu?",
+  "ouvido": "e ele respondeu.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Piscou uma luz vermelha.",
+  "ouvido": "piscou uma luz vermelha.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Então tá respondendo que não.",
+  "ouvido": "Então, está respondendo que não.",
+  "semelhanca": 0.8
+ }
+]
