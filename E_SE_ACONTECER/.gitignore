@@ -31,3 +31,6 @@ VIDEO_0*/TESTES/auditoria*/_final.wav
 VIDEO_03/EXPORTACAO/versao_anterior/*1080p*
 # 720p da 1ª versão: já está no histórico do Git (commit 51e1ed7)
 VIDEO_03/EXPORTACAO/versao_anterior/*720p_auditoria1*
+VIDEO_04/AUDIO/*.wav
+VIDEO_04/AUDIO/cache_falas/
+render/video04_*
