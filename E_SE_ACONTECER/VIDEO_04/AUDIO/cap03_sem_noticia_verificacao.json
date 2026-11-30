@@ -1,0 +1,158 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "No segundo dia, a falta de notícia virou o maior problema do prédio.",
+  "ouvido": "No segundo dia, a falta de notícia virou o maior problema do prédio.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Escutei na fila do pão que a internet não volta nunca mais.",
+  "ouvido": "escutei na fila do pão que a internet não volta nunca mais.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "E quem te falou isso?",
+  "ouvido": "E quem te falou isso?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Um rapaz.",
+  "ouvido": "Um rapaz.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Que rapaz?",
+  "ouvido": "Que rapaz!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Um rapaz de boné.",
+  "ouvido": "Um rapaz de boné.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Ah, bom. Se foi um rapaz de boné, tá confirmado.",
+  "ouvido": "Ah, bom. Se foi um rapaz de boné, tá confirmado.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Na escola disseram que vão cortar a luz também.",
+  "ouvido": "na escola, disseram que vão cortar a luz também.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Quem disse?",
+  "ouvido": "Quem disse?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Todo mundo.",
+  "ouvido": "Todo mundo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Sem internet, os boatos não acabam. Eles só mudam de lugar. Passam de boca em boca, e cada pessoa aumenta um pouco.",
+  "ouvido": "Sem internet, os boatos não acabam.  Eles só mudam de lugar.  Ação de boca em boca e cada pessoa aumenta um pouco.",
+  "semelhanca": 0.955
+ },
+ {
+  "personagem": "caio",
+  "texto": "O Seu Ademar tem rádio. Vamos lá.",
+  "ouvido": "O seu Ademar tem rádio. Vamos lá.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "ademar",
+  "texto": "Entra, entra. Às seis tem o jornal.",
+  "ouvido": "Entra, entra, a 6 tem o jornal.",
+  "semelhanca": 0.714
+ },
+ {
+  "personagem": "duda",
+  "texto": "Seu Ademar, o senhor ainda usa isso?",
+  "ouvido": "Seu Ademar, o senhor ainda usa isso?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "ademar",
+  "texto": "Menina, esse rádio já sobreviveu a três presidentes, duas enchentes e à minha ex-mulher.",
+  "ouvido": "Menina, esse rádio já sobreviveu a três presidentes, duas enchentes e a minha ex-mulher.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "O rádio a pilha virou o jornal do prédio. E a regra do Seu Ademar era simples, só valia o que fosse dito pela Defesa Civil ou pelo governo, no rádio ou na televisão.",
+  "ouvido": "o rádio Apilha virou o Jornal do Prédio.  E a regra do seu Ademar era simples,  só valia o que fosse dito pela Defesa Civil ou pelo governo,  no rádio ou na televisão.",
+  "semelhanca": 0.955
+ },
+ {
+  "personagem": "ademar",
+  "texto": "O resto é conversa de fila.",
+  "ouvido": "O resto é conversa de fila.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Mas e o rapaz de boné?",
+  "ouvido": "Mas e o rapaz de boné?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "ademar",
+  "texto": "O rapaz de boné não tem rádio, Valdir.",
+  "ouvido": "O rapaz de boné não tem rádio.  Valdir.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "atendente",
+  "texto": "Atenção. Comunicado da Defesa Civil. Os serviços de emergência continuam funcionando.",
+  "ouvido": "Atenção Comunicado da Defesa Civil  Os serviços de emergência continuam funcionando",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "atendente",
+  "texto": "Se não conseguir telefonar, procure diretamente o posto de saúde, o hospital, o quartel dos bombeiros ou a delegacia mais próxima.",
+  "ouvido": "Se não conseguir telefonar, procure diretamente o posto de saúde, o hospital, o quartel dos  bombeiros ou a delegacia mais próxima.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "ademar",
+  "texto": "Ouviu, Duda? Tem que saber onde fica cada um desses lugares.",
+  "ouvido": "Ouviu Duda? Tem que saber onde fica cada um desses lugares.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "O posto de saúde é perto da praça.",
+  "ouvido": "O posto de saúde é perto da praça.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "E a UPA é depois do viaduto.",
+  "ouvido": "E a UPA é depois do viaduto.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Tá vendo? Já sabem mais que o rapaz de boné.",
+  "ouvido": "vendo já sabem mais que o rapaz de boné",
+  "semelhanca": 0.947
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Saber onde ficam o posto de saúde, a UPA e o quartel dos bombeiros mais perto da sua casa é uma informação que não depende de internet.",
+  "ouvido": "Saber onde fica o posto de saúde, a UPA e o quartel dos bombeiros mais perto da sua  casa é uma informação que não depende de internet.",
+  "semelhanca": 0.963
+ }
+]
