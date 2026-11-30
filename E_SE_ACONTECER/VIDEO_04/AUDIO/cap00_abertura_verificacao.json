@@ -1,0 +1,74 @@
+[
+ {
+  "personagem": "caio",
+  "texto": "Duda! Duda!",
+  "ouvido": "Duda, Duda!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Caio! Que foi, moleque?",
+  "ouvido": "Caio, que foi, moleque?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "A Duda não voltou da escola. Saiu às cinco. Já são quase oito.",
+  "ouvido": "A Duda não voltou da escola, saiu as 5, já são quase 8.",
+  "semelhanca": 0.846
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Liga pra ela.",
+  "ouvido": "Liga pra ela!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Ligar como, Tião? Não tem mais sinal. Não tem mais nada.",
+  "ouvido": "Ligar como? Tião não tem mais sinal, não tem mais nada.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Calma. Onde ela costuma ir?",
+  "ouvido": "Calma, onde ela costuma ir...",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Eu não sei. Antes eu via tudo no aplicativo. Agora eu não sei de nada.",
+  "ouvido": "Eu não sei, antes eu via tudo no aplicativo, agora eu não sei de nada.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Nove dias antes, ninguém naquele bairro imaginava que a internet pudesse simplesmente acabar.",
+  "ouvido": "Nove dias antes, ninguém naquele bairro imaginava que a internet pudesse simplesmente acabar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Esta é uma simulação. Um cenário hipotético.",
+  "ouvido": "Esta é uma simulação, um cenário hipotético.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Zona Norte do Rio de Janeiro. Segunda-feira, sete e dez da manhã.",
+  "ouvido": "Zona Norte do Rio de Janeiro, segunda-feira, 7h10 da manhã.",
+  "semelhanca": 0.833
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Este é o Caio. Vinte e seis anos, entregador de aplicativo. Tudo o que ele ganha passa por um celular.",
+  "ouvido": "Este é o Caio, 26 anos, entregador de aplicativo, tudo o que ele ganha passa por um celular.",
+  "semelhanca": 0.895
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E naquela manhã, o celular parou de servir para quase tudo.",
+  "ouvido": "E naquela manhã, o celular parou de servir para quase tudo.",
+  "semelhanca": 1.0
+ }
+]
