@@ -1,0 +1,146 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Às nove e meia, a feira da rua de baixo estava cheia. Mas quase ninguém conseguia pagar.",
+  "ouvido": "Às nove e meia a feira da rua de baixo estava cheia, mas quase ninguém conseguia pagar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "feirante",
+  "texto": "Pix não, minha senhora. Não tá passando.",
+  "ouvido": "Não, minha senhora, não tá passando.",
+  "semelhanca": 0.923
+ },
+ {
+  "personagem": "mulher",
+  "texto": "E o cartão?",
+  "ouvido": "e o cartão.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "feirante",
+  "texto": "A maquininha morreu às sete da manhã. Hoje, só dinheiro vivo.",
+  "ouvido": "A maquininha morreu às 7 da manhã, hoje só dinheiro vivo.",
+  "semelhanca": 0.909
+ },
+ {
+  "personagem": "caio",
+  "texto": "Moço, aceita cartão?",
+  "ouvido": "Moço, aceita cartão?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "feirante",
+  "texto": "Ô, garoto, tu não ouviu? Só dinheiro vivo.",
+  "ouvido": "Ô garoto, tu não ouviu? Só dinheiro vivo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Eu não tenho um real em papel.",
+  "ouvido": "Eu não tenho um real em papel.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "feirante",
+  "texto": "Então hoje tu é turista.",
+  "ouvido": "Então hoje tu é turista.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Sem internet, o Pix e a maior parte das máquinas de cartão param. Os caixas eletrônicos também dependem da rede dos bancos.",
+  "ouvido": "Sem internet, o Pix e a maior parte das máquinas de cartão param.  Os caixas eletrônicos também dependem da rede dos bancos.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "O caixa do banco tá fechado! Tem fila até a esquina!",
+  "ouvido": "O caixa do banco está fechado, tem fila até a esquina.",
+  "semelhanca": 0.909
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Em poucas horas, quem tinha dinheiro em espécie passou a ditar as regras.",
+  "ouvido": "Em poucas horas quem tinha dinheiro em espécie passou a ditar as regras.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Caio! Vem cá.",
+  "ouvido": "Caio, vem cá!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Tião, tu tem dinheiro em papel?",
+  "ouvido": "Tião, tu tem dinheiro em papel?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Moleque, eu vendo gelo há vinte anos. Eu sempre tenho dinheiro em papel.",
+  "ouvido": "Moleque, eu vendo gelo há 20 anos. Eu sempre tenho dinheiro em papel.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Me empresta cinquenta?",
+  "ouvido": "Me empresta 50?",
+  "semelhanca": 0.667
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Empresto. Mas tu vai trabalhar comigo até pagar.",
+  "ouvido": "empresto, mas tu vai trabalhar comigo até pagar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Trabalhar de quê?",
+  "ouvido": "Trabalhar de quê?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "De entregador, ué. Só que sem aplicativo.",
+  "ouvido": "de entregador Ué, só que sem aplicativo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "E outra coisa. Aqui tem o caderno do fiado.",
+  "ouvido": "E outra coisa, aqui tem o caderno do fiado.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Caderno do fiado?",
+  "ouvido": "caderno do fiado?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Quem não tem dinheiro hoje, leva e paga depois. Fica anotado aqui. Nome, dia e valor.",
+  "ouvido": "Quem não tem dinheiro hoje leva e paga depois.  Fica anotado aqui, nome, dia e valor.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "E se a pessoa não pagar?",
+  "ouvido": "E se a pessoa não pagar...",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Aí eu não vendo mais pra ela. No bairro todo mundo se conhece, Caio. O nome da pessoa vale mais que o cartão.",
+  "ouvido": "Aí eu não vendo mais pra ela. No bairro todo mundo se conhece, Caio. O nome da pessoa vale mais que o cartão.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Por isso, para emergências, costuma-se recomendar guardar em casa uma pequena reserva em dinheiro, em notas e moedas.",
+  "ouvido": "Por isso, para emergências, costuma-se recomendar guardar em casa uma pequena reserva em dinheiro,  em notas e moedas.",
+  "semelhanca": 1.0
+ }
+]
