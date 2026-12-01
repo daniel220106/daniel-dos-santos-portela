@@ -1,0 +1,74 @@
+[
+ {
+  "personagem": "duda",
+  "texto": "Caio! Ele tá mudando de cor!",
+  "ouvido": "Caio, ele tá mudando de cor.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Duda, sai da beirada. Agora.",
+  "ouvido": "Duda, sai da beirada, agora!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Gente, ele nunca fez isso. Quatro dias parado e nunca fez isso.",
+  "ouvido": "Gente, ele nunca fez isso.  Quatro dias parado e nunca fez isso.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Desce todo mundo. Desce todo mundo, eu tô mandando!",
+  "ouvido": "Desce todo mundo, desce todo mundo, eu tô mandando",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Olha lá! Tá acendendo!",
+  "ouvido": "Olha lá, tá acendendo!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Caio, tá vindo luz pra cá!",
+  "ouvido": "Caio, tá vindo luz pra cá.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Vó, segura a minha mão.",
+  "ouvido": "Vó, segura minha mão.",
+  "semelhanca": 0.889
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Quatro dias antes, aquela coisa não estava ali.",
+  "ouvido": "Quatro dias antes, aquela coisa não estava ali.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Esta é uma simulação. Um cenário hipotético e fictício.",
+  "ouvido": "Esta é uma simulação.  Um cenário hipotético e fictício.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Zona Norte do Rio de Janeiro. Terça-feira, cinco e quarenta da manhã.",
+  "ouvido": "Zona norte do Rio de Janeiro, terça-feira, 5h40 da manhã.",
+  "semelhanca": 0.833
+ },
+ {
+  "personagem": "narrador",
+  "texto": "O Caio, entregador, saía cedo para pegar as primeiras entregas do dia.",
+  "ouvido": "O Caio, entregador, saía cedo para pegar as primeiras entregas do dia.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E foi ele o primeiro do prédio a ver.",
+  "ouvido": "E foi ele o primeiro do prédio a ver.",
+  "semelhanca": 1.0
+ }
+]
