@@ -1,9 +1,14 @@
 # CONTINUIDADE DO PROJETO: E SE ACONTECER?
 
-Atualizado em 30/11/2026, no fim da sessão `session_0176vtWdHsDHoiEjZ5iFUeLW`.
+Atualizado em 01/12/2026, no fim da sessão `session_0176vtWdHsDHoiEjZ5iFUeLW`.
 Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel220106/daniel-dos-santos-portela`.
 **Leia este arquivo e o `CLAUDE.md` antes de fazer qualquer coisa.**
 
+> **ATUALIZAÇÃO (01/12, ~08h UTC): VÍDEO 4 LONGO PRONTO E AUDITADO ("E se a internet acabasse", 15:28).**
+> - `VIDEO_04/EXPORTACAO/E_SE_ACONTECER_VIDEO_04_youtube_1080p.mp4` (fora do Git) e `_720p.mp4` (47 MB, no Git); thumbnail em `VIDEO_04/EXPORTACAO/thumbnail/`; SRT `VIDEO_04/LEGENDAS/video04_pt-BR.srt`; descrição `VIDEO_04/EXPORTACAO/video04_descricao_youtube.txt`.
+> - 1ª auditoria (`TESTES/auditoria_final1/`): 5 falas reais corrigidas (Sônia aparada com `scripts/aparar_cauda.py`; Tião, Valdir, homem e Nena regravados com `regravar_fala.py --ouvido_alvo/--encolher/--f0max`). Pipeline de reconstrução: `scripts/video04_refazer.sh`.
+> - 2ª auditoria (`TESTES/auditoria_final/`): -14,4 LUFS, sincronia 0,011 s, precisão 96,2%. Os 21 alertas restantes são falsos (números em dígitos, "pro"→"para o", trilha sob a fala); os de Sônia "Cheguei!", Duda "Mãe!" e "Agora eu vejo mesmo" dão 100% na faixa só de vozes.
+> - **Vídeo 5 (OVNI sobre o Rio):** roteiro, cenas e som prontos; vozes até o cap06, pausadas no cap07 (`scripts/vozes_video05.sh` retoma). Em espera: o usuário pediu formato novo com personagem novo de cabeça redonda (pesquisa em `PESQUISA/2026-12-01_canais_e_se.md`); proposta "E se o seu salário DOBRASSE todo dia?" aguardando aprovação.
 
 > **ATUALIZAÇÃO (28/11, ~02h30 UTC): o VÍDEO 3 ESTÁ PRONTO E AUDITADO.**
 > - Arquivos: `VIDEO_03/EXPORTACAO/E_SE_ACONTECER_VIDEO_03_youtube_1080p.mp4` (768 MB, fora do Git) e `E_SE_ACONTECER_VIDEO_03_720p.mp4` (55 MB, no Git). Duração 16:58, -14,6 LUFS, pico -1,3 dBFS, sincronia A/V 0,014 s, decodificação integral sem erros.

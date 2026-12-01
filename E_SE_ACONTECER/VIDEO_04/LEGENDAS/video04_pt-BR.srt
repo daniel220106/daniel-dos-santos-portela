@@ -592,7 +592,7 @@ quase todo mundo depende
 só da agenda do celular.
 
 135
-00:06:23,704 --> 00:06:27,450
+00:06:23,704 --> 00:06:27,490
 Eu tenho a minha caderneta. Desde 1989.
 
 136
@@ -742,7 +742,7 @@ Perguntei. Foi estranho.
 As pessoas responderam.
 
 168
-00:07:59,805 --> 00:08:03,832
+00:07:59,805 --> 00:08:01,525
 Bem-vindo ao mundo, meu filho.
 
 169
@@ -1041,7 +1041,7 @@ Fechada. O porteiro disse
 que ela saiu com as amigas.
 
 237
-00:11:09,222 --> 00:11:10,223
+00:11:09,222 --> 00:11:10,263
 Que amigas?
 
 238
@@ -1162,7 +1162,7 @@ Boa tarde! Internet por
 satélite! Instalação hoje mesmo!
 
 264
-00:12:30,481 --> 00:12:32,139
+00:12:30,481 --> 00:12:32,178
 Internet? Funciona mesmo?
 
 265
@@ -1175,7 +1175,7 @@ reais adiantado. Em dinheiro.
 Quinhentos? Eu só tenho 300.
 
 267
-00:12:38,181 --> 00:12:39,470
+00:12:38,181 --> 00:12:39,509
 Pro senhor, 300.
 
 268
