@@ -1,0 +1,152 @@
+[
+ {
+  "personagem": "caio",
+  "texto": "Tião, ela sai às cinco. Sempre chega às seis.",
+  "ouvido": "de 1, ela sai às 5, sempre chega às 6.",
+  "semelhanca": 0.632
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Já foi na escola?",
+  "ouvido": "Já foi na escola?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Fechada. O porteiro disse que ela saiu com as amigas.",
+  "ouvido": "Fechada. O porteiro disse que ela saiu com as amigas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Que amigas?",
+  "ouvido": "Que amigas!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Eu não sei! Antes eu via tudo no celular dela!",
+  "ouvido": "Eu não sei, antes eu via tudo no celular dela.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Sem celular, uma simples demora vira angústia. E a angústia faz a gente esquecer o que já tinha combinado.",
+  "ouvido": "Sem celular, uma simples demora vira angústia.  E a angústia faz a gente esquecer o que já tinha combinado.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Caio. Respira. Vocês não tinham combinado um lugar?",
+  "ouvido": "Caio, respira, vocês não tinham combinado um lugar?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "A igreja. A igreja da praça!",
+  "ouvido": "A igreja, a igreja da praça.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "mulher",
+  "texto": "Tá procurando alguém, moço?",
+  "ouvido": "tá procurando alguém moço?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Uma menina de doze anos, camiseta amarela.",
+  "ouvido": "Uma menina de 12 anos, camiseta amarela.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "mulher",
+  "texto": "Passou uma menina assim faz meia hora, indo pra praça.",
+  "ouvido": "passou uma menina, assim faz meia hora, indo para a praça.",
+  "semelhanca": 0.857
+ },
+ {
+  "personagem": "caio",
+  "texto": "Duda!",
+  "ouvido": "Duda!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Caio! Eu tô aqui faz uma hora!",
+  "ouvido": "Caio, eu tô aqui faz uma hora.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Por que tu não foi pra casa?",
+  "ouvido": "Por que tu não foi pra casa?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "O ônibus quebrou no meio do caminho. Eu não sabia voltar a pé. Aí eu lembrei da reunião. Ponto de encontro, igreja da praça.",
+  "ouvido": "O ônibus quebrou no meio do caminho, eu não sabia voltar a pé.  Aí eu lembrei da reunião.  Ponto de encontro.  Igreja da Praça.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Tu lembrou.",
+  "ouvido": "Tu lembrou?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "E agora eu sei o telefone da mãe de cabeça. Mas não adianta, porque não tem sinal.",
+  "ouvido": "E agora eu sei o telefone da mãe de cabeça, mas não adianta, porque não tem sinal.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Adianta, sim. Um dia vai adiantar.",
+  "ouvido": "Adianta, sim, um dia vai adiantar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "O ponto de encontro funcionou porque foi combinado antes. Em emergências, os planos mais simples são os que a gente consegue lembrar.",
+  "ouvido": "O ponto de encontro funcionou porque foi combinado antes.  Em emergências, os planos mais simples são os que a gente consegue lembrar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Duda! Onde é que tu tava, menina?",
+  "ouvido": "Duda, onde é que tu tava, menina?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Na igreja, vó. No ponto de encontro.",
+  "ouvido": "Na Igreja Vó, no ponto de encontro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Então quem combinou fui eu, e quem lembrou foi você.",
+  "ouvido": "Então quem combinou fui eu, e quem lembrou foi você.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Daqui pra frente, ninguém sai sem dizer pra onde vai. Combinado?",
+  "ouvido": "Daqui pra frente, ninguém sai sem dizer pra onde vai. Combinado?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Combinado. Mas a senhora também.",
+  "ouvido": "Combinado, mas a senhora também.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Eu também.",
+  "ouvido": "Eu também.",
+  "semelhanca": 1.0
+ }
+]
