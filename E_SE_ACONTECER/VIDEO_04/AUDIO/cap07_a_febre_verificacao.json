@@ -1,0 +1,140 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "No oitavo dia, às três da manhã, alguém bateu na porta.",
+  "ouvido": "No oitavo dia, às três da manhã, alguém bateu na porta.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Caio! Caio, acorda! O meu filho tá queimando de febre.",
+  "ouvido": "Caio! Caio! Acorda! O meu filho tá queimando de febre!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Desde quando?",
+  "ouvido": "Desde quando?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Desde a noite. Agora ele tá molinho. Quase não chora.",
+  "ouvido": "desde a noite. Agora ele tá molinho, quase não chora.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Tu tentou ligar pro SAMU?",
+  "ouvido": "Tu tentou ligar pro Samu?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Não dá! Não tem linha! Não tem nada!",
+  "ouvido": "Não dá, não tem linha, não tem nada.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Lembra do rádio? Se não dá pra ligar, vai direto.",
+  "ouvido": "Lembra do rádio, se não dá para ligar, vai direto.",
+  "semelhanca": 0.9
+ },
+ {
+  "personagem": "caio",
+  "texto": "A UPA. Depois do viaduto.",
+  "ouvido": "a UPA, depois do viaduto.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Eu levo. O carro tem gasolina.",
+  "ouvido": "Eu levo. O carro tem gasolina.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Sem telefone, não dá para chamar socorro. Nesses casos, a orientação é ir direto ao serviço de saúde mais próximo, sem esperar a situação piorar.",
+  "ouvido": "Sem telefone, não dá para chamar socorro.  Nesses casos, a orientação é ir direto ao serviço de saúde mais próximo sem esperar  a situação piorar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Segura firme o menino, Zica.",
+  "ouvido": "Segura firme o menino.  Zica.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Eu tô segurando. Ele tá muito quente, Seu Valdir.",
+  "ouvido": "Eu tô segurando. Ele tá muito quente seu Valdir.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Já tamo chegando. Respira.",
+  "ouvido": "Já estamos chegando. Respira.",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "enfermeira",
+  "texto": "Quantos meses ele tem?",
+  "ouvido": "Quantos meses ele tem?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Oito.",
+  "ouvido": "oito.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "enfermeira",
+  "texto": "Febre desde quando?",
+  "ouvido": "Febre desde quando?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Desde a noite.",
+  "ouvido": "desde a noite.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "enfermeira",
+  "texto": "Fizeram bem em vir agora. Bebê pequeno com febre e molinho precisa ser avaliado logo.",
+  "ouvido": "Fizeram bem em vir agora. Bebê pequeno, com febre e molhinho, precisa ser avaliado logo.",
+  "semelhanca": 0.933
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Bebês com febre, principalmente quando ficam muito sonolentos, molinhos ou mamam pouco, devem ser avaliados por um profissional de saúde o quanto antes.",
+  "ouvido": "Bebês com febre, principalmente quando ficam muito sonolentos, molinhos ou manam pouco,  devem ser avaliados por um profissional de saúde o quanto antes.",
+  "semelhanca": 0.957
+ },
+ {
+  "personagem": "zica",
+  "texto": "Seu Valdir, obrigada.",
+  "ouvido": "Seu Valdir. Obrigada!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Agradece à Dona Nena. Foi ela que lembrou do rádio.",
+  "ouvido": "Agradece a Dona Nena. Foi ela que lembrou do rádio.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Foi o senhor que dirigiu às três da manhã.",
+  "ouvido": "Foi o senhor que dirigiu as três da manhã.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "É. Às vezes eu sirvo pra alguma coisa.",
+  "ouvido": "É. Às vezes, eu sirvo para alguma coisa.",
+  "semelhanca": 0.875
+ }
+]
