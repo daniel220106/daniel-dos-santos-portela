@@ -1,0 +1,164 @@
+[
+ {
+  "personagem": "duda",
+  "texto": "Caio, olha esse vídeo. Ele soltou uns raios em cima da Ponte!",
+  "ouvido": "Caio, olha esse vídeo, ele soltou uns raios em cima da ponte.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Que raio, Duda? Eu tô olhando pra ele agora. Não soltou nada.",
+  "ouvido": "Que raio, Duda!  Eu tô olhando pra ele agora, não soltou nada.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Mas tá com dois milhões de visualizações.",
+  "ouvido": "mas está com 2 milhões de visualizações.",
+  "semelhanca": 0.857
+ },
+ {
+  "personagem": "nena",
+  "texto": "E isso prova o quê?",
+  "ouvido": "E isso prova o quê?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Que muita gente viu.",
+  "ouvido": "que muita gente viu.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Muita gente viu um vídeo, minha filha. Não viu o raio.",
+  "ouvido": "Muita gente viu um vídeo, minha filha, não viu o raio.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Esse outro aqui diz que é um teste secreto do governo.",
+  "ouvido": "Esse outro aqui diz que é um teste secreto do governo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "De qual governo?",
+  "ouvido": "de qual governo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Não diz.",
+  "ouvido": "Não diz.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Então não diz nada.",
+  "ouvido": "Então não diz nada.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Junto com os vídeos verdadeiros, vieram os falsos. Montagens, imagens feitas por inteligência artificial e gravações antigas de outros lugares.",
+  "ouvido": "Junto com os vídeos verdadeiros, vieram os falsos.  Montagens, imagens feitas por inteligência artificial e gravações antidas de outros  lugares.",
+  "semelhanca": 0.95
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E cada vídeo falso deixava a cidade um pouco mais assustada.",
+  "ouvido": "e cada vídeo falso deixava a cidade um pouco mais assustada.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Caio! Caio! Tu viu? É o fim do mundo!",
+  "ouvido": "Caio, Caio, tu viu?  É o fim do mundo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Bom dia, Seu Valdir.",
+  "ouvido": "Bom dia, seu Valdir.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Bom dia nada! Meu primo mandou um áudio. Disse que vão evacuar a cidade inteira.",
+  "ouvido": "Bom dia nada, meu primo mandou um áudio, disse que vão evacuar a cidade inteira.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Teu primo trabalha onde, Valdir?",
+  "ouvido": "Teu primo trabalha onde, Valdir?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Na oficina dele.",
+  "ouvido": "na oficina dele.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Então ele sabe de carro. De disco voador ele não sabe nada.",
+  "ouvido": "Então ele sabe de carro, de disco voador ele não sabe nada.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Dona Nena, a senhora não tá com medo?",
+  "ouvido": "Dona Nena, a senhora não tá com medo?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Tô. Mas medo não é motivo pra acreditar em qualquer coisa.",
+  "ouvido": "mas medo não é motivo para acreditar em qualquer coisa.",
+  "semelhanca": 0.857
+ },
+ {
+  "personagem": "duda",
+  "texto": "Vó, liga a televisão. Vai ter pronunciamento.",
+  "ouvido": "Vó, liga a televisão. Vai ter pronunciamento.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Às nove horas, a Defesa Civil falou pela primeira vez.",
+  "ouvido": "Às 9 horas, a Defesa Civil falou pela primeira vez.",
+  "semelhanca": 0.9
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Nesta simulação, a orientação foi clara. Não havia ordem de evacuação. O objeto não tinha se movido nem feito contato.",
+  "ouvido": "Nesta simulação, a orientação foi clara, não havia ordem de evacuação, o objeto  não tinha se movido nem feito contato.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "O espaço aéreo sobre a baía foi fechado, e os voos foram desviados.",
+  "ouvido": "O espaço aéreo sobre a Bahia foi fechado e os voos foram desviados.",
+  "semelhanca": 0.923
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E o pedido mais importante, buscar informação só nos canais oficiais.",
+  "ouvido": "E o pedido mais importante, buscar informação só nos canais oficiais.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Viu? Eles não vão contar a verdade.",
+  "ouvido": "viu? Eles não vão contar a verdade.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Valdir, eles acabaram de contar que não sabem. Isso é a verdade.",
+  "ouvido": "Valdir. Eles acabaram de contar que não sabem. Isso é a verdade.",
+  "semelhanca": 1.0
+ }
+]
