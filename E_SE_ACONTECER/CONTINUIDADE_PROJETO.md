@@ -4,6 +4,12 @@ Atualizado em 01/12/2026, no fim da sessão `session_0176vtWdHsDHoiEjZ5iFUeLW`.
 Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel220106/daniel-dos-santos-portela`.
 **Leia este arquivo e o `CLAUDE.md` antes de fazer qualquer coisa.**
 
+> **ATUALIZAÇÃO (01/12, ~20h UTC): VÍDEO 6 EM PRODUÇÃO: "E se o seu salário DOBRASSE todo dia?"** (formato novo aprovado pelo usuário).
+> - Elenco novo de cabeça redonda (aprovado: "Amei tudo os personagens"): Juninho, Dona Lurdes, Tavinho, Seu Moacir. Desenho em `projeto/video06/bonecos.js`; o motor usa `atores06.js`. Folha: `VIDEO_06/PERSONAGENS/`.
+> - Roteiro: `VIDEO_06/ROTEIRO/` (12 capítulos, ~15:30); contas e fontes em `FATOS_CONFERIDOS.md`. Vozes novas (CML-TTS) em `VIDEO_06/PROJETO/elenco_video06.json`.
+> - Rodando: `scripts/vozes_video06.sh` (log `logs/vozes_video06.log`) e, encadeado, `scripts/video06_final.sh` (linha do tempo → render → som → exportação → legenda/descrição → auditoria; log `logs/video06_final.log`). Se o container reiniciar: rode de novo os dois (as vozes pulam o que já tem).
+> - Depois: revisar a auditoria, folha de quadros final, CONTINUIDADE e entregar 720p + thumbnail + SRT + descrição. Título: "E se o seu salário DOBRASSE todo dia?" (thumb "R$ 26 BILHÕES").
+
 > **ATUALIZAÇÃO (01/12, ~08h UTC): VÍDEO 4 LONGO PRONTO E AUDITADO ("E se a internet acabasse", 15:28).**
 > - `VIDEO_04/EXPORTACAO/E_SE_ACONTECER_VIDEO_04_youtube_1080p.mp4` (fora do Git) e `_720p.mp4` (47 MB, no Git); thumbnail em `VIDEO_04/EXPORTACAO/thumbnail/`; SRT `VIDEO_04/LEGENDAS/video04_pt-BR.srt`; descrição `VIDEO_04/EXPORTACAO/video04_descricao_youtube.txt`.
 > - 1ª auditoria (`TESTES/auditoria_final1/`): 5 falas reais corrigidas (Sônia aparada com `scripts/aparar_cauda.py`; Tião, Valdir, homem e Nena regravados com `regravar_fala.py --ouvido_alvo/--encolher/--f0max`). Pipeline de reconstrução: `scripts/video04_refazer.sh`.
