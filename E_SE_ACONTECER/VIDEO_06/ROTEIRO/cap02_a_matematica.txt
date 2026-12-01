@@ -1,0 +1,26 @@
+# CAP. 2 — DIAS 4 A 9: A MATEMÁTICA. Tavinho faz a conta no guardanapo; a folha de papel até a Lua.
+NARRADOR: Dia quatro: quatrocentos reais. Dia cinco: oitocentos.
+LURDES: Oitocentos reais? De onde, Juninho?
+JUNINHO: Eu não sei, mãe. Mas paguei a sua conta de luz.
+LURDES: Pagou a atrasada também?
+JUNINHO: As duas.
+LURDES: Hum. Continua sendo golpe. Mas é um golpe educado.
+NARRADOR: No dia seis, mil e seiscentos. No dia sete, três mil e duzentos.
+[Lanchonete. Tavinho com um guardanapo e uma caneta.]
+TAVINHO: Peraí. Peraí. Me dá esse guardanapo.
+JUNINHO: Pra quê?
+TAVINHO: Se dobra todo dia, eu quero ver onde isso termina.
+TAVINHO: Dia oito, seis mil e quatrocentos. Dia nove, doze mil e oitocentos. Dia dez, vinte e cinco mil e seiscentos.
+JUNINHO: Vinte e cinco mil num dia só?
+TAVINHO: Calma, que piora. Dia vinte: vinte e seis milhões.
+JUNINHO: Para de inventar, Tavinho.
+TAVINHO: Eu não tô inventando. Eu tô multiplicando por dois.
+NARRADOR: É assim que funciona um crescimento exponencial. No começo, parece que nada acontece.
+NARRADOR: Uma folha de papel tem só um décimo de milímetro de espessura. Dobrada ao meio, fica com o dobro.
+NARRADOR: Se fosse possível dobrar a mesma folha quarenta e duas vezes, ela chegaria até a Lua.
+TAVINHO: Juninho. No dia trinta, você ganha vinte e seis bilhões.
+JUNINHO: Por mês?
+TAVINHO: Por dia.
+[pausa 0.6]
+JUNINHO: Tavinho, isso não existe.
+TAVINHO: Até semana passada, cinquenta reais caindo do nada também não existiam.
