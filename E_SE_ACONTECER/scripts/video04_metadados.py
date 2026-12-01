@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Vídeo 4 — legenda .srt (para enviar ao YouTube como legenda/CC) e descrição com capítulos, a partir de projeto/video04/linha_tempo.json."""
 import json, os, re
+def nome_cap(t):
+    t = t.capitalize()
+    for a, b in (('pix', 'Pix'), ('duda', 'Duda')): t = t.replace(a, b)
+    return t
+
+
 def ts(s, srt=True):
     h, m, x = int(s // 3600), int(s % 3600 // 60), s % 60
     return f'{h:02d}:{m:02d}:{int(x):02d},{int((x % 1) * 1000):03d}' if srt else (f'{h}:{m:02d}:{int(x):02d}' if h else f'{m}:{int(x):02d}')
@@ -54,7 +60,7 @@ print('legenda:', i, 'blocos')
 
 caps = ['0:00 Dia 9, 19:40: cadê a Duda?']
 for b in L['blocos']:
-    if b['tipo'] == 'cartela': caps.append(f"{ts(b['a'], False)} {b['dia'].title()}, {b['hora']}: {b['titulo'].capitalize()}")
+    if b['tipo'] == 'cartela': caps.append(f"{ts(b['a'], False)} {b['dia'].title()}, {b['hora']}: {nome_cap(b['titulo'])}")
 enc = next(b for b in L['blocos'] if b['tipo'] == 'cap' and b['cap'] == 11); caps.append(f"{ts(enc['a'], False)} Encerramento")
 desc = f"""A Internet Acabou: 30 Dias Sem Rede
 
