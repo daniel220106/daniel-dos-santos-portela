@@ -1,0 +1,134 @@
+[
+ {
+  "personagem": "morador",
+  "texto": "Ô Caio! Me ajuda aqui. Eu vou subir com esse drone até lá.",
+  "ouvido": "Caio, me ajuda aqui. Eu vou subir com esse drone até lá.",
+  "semelhanca": 0.96
+ },
+ {
+  "personagem": "caio",
+  "texto": "Até lá onde?",
+  "ouvido": "Até lá onde?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Até o disco! Imagina o vídeo. Eu vou ficar famoso.",
+  "ouvido": "até o disco, imagina o vídeo, eu vou ficar famoso.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Cara, o espaço aéreo tá fechado.",
+  "ouvido": "Cara, o espaço aéreo tá fechado.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Fechado pra avião. Isso aqui é um brinquedo.",
+  "ouvido": "fechado para avião. Isso aqui é um brinquedo.",
+  "semelhanca": 0.875
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Brinquedo que bate num helicóptero, rapaz.",
+  "ouvido": "Brinquedo que bate num helicóptero, rapaz.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Que helicóptero?",
+  "ouvido": "que helicóptero.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Aquele. E aquele outro ali. Tem helicóptero da Marinha e dos bombeiros voando em volta desde ontem.",
+  "ouvido": "aquele e aquele outro ali tem helicóptero da marinha e dos bombeiros voando em volta desde ontem",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Nesta simulação, o céu da baía estava cheio de aeronaves de vigilância e de resgate.",
+  "ouvido": "Nesta simulação, o céu da Bahia estava cheio de aeronaves de vigilância e de resgate.",
+  "semelhanca": 0.933
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Um drone de dois quilos, batendo num helicóptero, pode derrubar a aeronave inteira.",
+  "ouvido": "Um drone de dois quilos batendo num helicóptero pode derrubar a aeronave inteira.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Por isso, quando o espaço aéreo é fechado, ele é fechado para tudo. Inclusive para drones.",
+  "ouvido": "Por isso, quando o espaço aéreo é fechado, ele é fechado para tudo, inclusive para drones.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Tá, mas e se eu subir só um pouquinho?",
+  "ouvido": "tá? Mas e se eu subir só um pouquinho?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "E se o disco não gostar do teu drone?",
+  "ouvido": "E se o disco não gostar do teu drone...",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Como assim?",
+  "ouvido": "Como assim?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Ninguém sabe o que é aquilo. Tu quer ser o primeiro a cutucar?",
+  "ouvido": "Ninguém sabe o que é aquilo.  Tu quer ser o primeiro a cutucar?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Pensando assim.",
+  "ouvido": "pensando assim.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Caio, posso usar o drone pra filmar a laje? Só a laje.",
+  "ouvido": "Caio, posso usar o drone para filmar a laje?  Só a laje.",
+  "semelhanca": 0.917
+ },
+ {
+  "personagem": "caio",
+  "texto": "Não.",
+  "ouvido": "Não.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Só um minuto.",
+  "ouvido": "Só um minuto.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Duda, o rapaz quase cutucou um disco voador agora. Hoje ninguém voa nada.",
+  "ouvido": "Duda, o rapaz quase cutucou um disco voador agora, hoje ninguém voa nada.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Mesmo assim, naquele dia, a polícia apreendeu dezenas de drones pela cidade.",
+  "ouvido": "Mesmo assim, naquele dia a polícia apreendeu dezenas de drones pela cidade.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Um deles chegou a obrigar um helicóptero de resgate a mudar de rota.",
+  "ouvido": "Um deles chegou a obrigar um helicóptero de resgate a mudar de rota.",
+  "semelhanca": 1.0
+ }
+]
