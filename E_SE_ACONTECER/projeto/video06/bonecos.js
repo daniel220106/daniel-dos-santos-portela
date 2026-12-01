@@ -167,7 +167,7 @@ function cabecaBoneco(c, P, {expr = 'normal', olhar = [0, 0], boca = 0, piscar =
 
 function boneco(c, x, y, s, op = {}) {
   const P = typeof op.quem === 'string' ? ELENCO[op.quem] : (op.quem || ELENCO.juninho);
-  const pose = POSES[op.pose || 'lado'];
+  const pose = op.bracos ? { d: op.bracos.d, e: op.bracos.e || null, celular: op.bracos.celular } : POSES[op.pose || 'lado'];
   const roupa = op.roupa || 'moletom';
   const terno = roupa === 'terno';
   const corTronco = terno ? '#23232e' : P.moletom;
@@ -239,6 +239,7 @@ function boneco(c, x, y, s, op = {}) {
     c.restore();
     c.fillStyle = P.pele; c.strokeStyle = CONTORNO; c.lineWidth = 4.5; c.beginPath(); c.arc(maoE[0], maoE[1], 17, 0, 7); c.fill(); c.stroke();
   }
+  if (op.naMao) op.naMao(c, maoD[0], maoD[1], maoE[0], maoE[1]);
   // cabeça (grande: raio 115, centro 105 px acima dos ombros)
   c.save(); c.translate(0, -395); c.rotate(op.inclinar || 0);
   cabecaBoneco(c, P, op);

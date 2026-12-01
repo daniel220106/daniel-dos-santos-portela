@@ -1,0 +1,80 @@
+{
+ "narrador": {
+  "motor": "piper",
+  "voz": "../VOZES/piper/pt_BR-faber-medium.onnx",
+  "velocidade": 1.2,
+  "pan": 0.0
+ },
+ "juninho": {
+  "voz": "../VOZES/referencias/ref_2959.wav",
+  "exaggeration": 0.65,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": -0.1,
+  "seed": 301,
+  "velocidade": 1.15
+ },
+ "tavinho": {
+  "voz": "../VOZES/referencias/ref_10107.wav",
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.15,
+  "seed": 303,
+  "velocidade": 1.15
+ },
+ "lurdes": {
+  "voz": "../VOZES/referencias/ref_7028.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.1,
+  "seed": 307,
+  "velocidade": 1.12
+ },
+ "moacir": {
+  "voz": "../VOZES/referencias/ref_5677.wav",
+  "exaggeration": 0.5,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.12,
+  "seed": 311,
+  "velocidade": 1.1
+ },
+ "seguranca": {
+  "voz": "../VOZES/referencias/ref_4367.wav",
+  "exaggeration": 0.5,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": -0.12,
+  "seed": 313,
+  "velocidade": 1.1
+ },
+ "golpista": {
+  "voz": "../VOZES/referencias/ref_9351.wav",
+  "exaggeration": 0.55,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 317,
+  "velocidade": 1.15
+ },
+ "vizinha": {
+  "voz": "../VOZES/referencias/ref_12249.wav",
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": -0.12,
+  "seed": 319,
+  "velocidade": 1.15
+ },
+ "reporter": {
+  "voz": "../VOZES/referencias/ref_5103.wav",
+  "exaggeration": 0.5,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 323,
+  "velocidade": 1.15
+ }
+}
