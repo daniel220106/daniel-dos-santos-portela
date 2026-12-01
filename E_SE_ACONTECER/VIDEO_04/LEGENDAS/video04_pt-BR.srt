@@ -1,0 +1,1427 @@
+1
+00:00:01,000 --> 00:00:02,088
+Duda! Duda!
+
+2
+00:00:02,169 --> 00:00:04,230
+Caio! Que foi, moleque?
+
+3
+00:00:04,310 --> 00:00:07,912
+A Duda não voltou da escola.
+Saiu às cinco. Já são quase oito.
+
+4
+00:00:07,993 --> 00:00:09,323
+Liga pra ela.
+
+5
+00:00:09,403 --> 00:00:12,796
+Ligar como, Tião? Não tem
+mais sinal. Não tem mais nada.
+
+6
+00:00:12,877 --> 00:00:14,702
+Calma. Onde ela costuma ir?
+
+7
+00:00:14,782 --> 00:00:18,954
+Eu não sei. Antes eu via tudo no
+aplicativo. Agora eu não sei de nada.
+
+8
+00:00:19,903 --> 00:00:23,467
+Nove dias antes, ninguém naquele
+bairro imaginava que a internet pudesse
+
+9
+00:00:23,467 --> 00:00:24,557
+simplesmente acabar.
+
+10
+00:00:24,907 --> 00:00:27,537
+Esta é uma simulação.
+Um cenário hipotético.
+
+11
+00:00:27,887 --> 00:00:31,738
+Zona Norte do Rio de Janeiro.
+Segunda-feira, sete e dez da manhã.
+
+12
+00:00:32,088 --> 00:00:36,510
+Este é o Caio. Vinte e seis anos,
+entregador de aplicativo. Tudo o que ele ganha
+
+13
+00:00:36,510 --> 00:00:37,771
+passa por um celular.
+
+14
+00:00:38,121 --> 00:00:40,963
+E naquela manhã, o celular
+parou de servir para quase tudo.
+
+15
+00:00:52,143 --> 00:00:53,992
+Caio! A internet acabou.
+
+16
+00:00:54,072 --> 00:00:56,407
+Reinicia o roteador, Duda.
+
+17
+00:00:56,487 --> 00:01:00,276
+Já reiniciei três vezes.
+E o 4G também sumiu.
+
+18
+00:01:00,356 --> 00:01:03,001
+Deve ser a operadora. Daqui a pouco volta.
+
+19
+00:01:03,081 --> 00:01:07,722
+Ué. E qual o problema?
+Eu vivi 70 anos sem isso.
+
+20
+00:01:07,802 --> 00:01:11,724
+Vó, eu tenho prova hoje. A matéria
+tá toda no aplicativo da escola.
+
+21
+00:01:11,805 --> 00:01:13,813
+Então estuda pelo caderno.
+
+22
+00:01:13,894 --> 00:01:14,954
+Que caderno?
+
+23
+00:01:15,034 --> 00:01:15,902
+Pois é.
+
+24
+00:01:15,981 --> 00:01:18,706
+Mãe? Mãe? Não completa nem ligação.
+
+25
+00:01:19,057 --> 00:01:23,454
+Não era a operadora. Nesta simulação,
+os grandes cabos e centros de dados que ligam
+
+26
+00:01:23,454 --> 00:01:26,680
+os países param ao mesmo tempo,
+e a causa nunca fica clara.
+
+27
+00:01:27,031 --> 00:01:30,823
+Sem internet, os celulares viram
+lanternas caras. Mensagens,
+
+28
+00:01:30,823 --> 00:01:34,715
+mapas, bancos e aplicativos de
+trabalho deixam de funcionar.
+
+29
+00:01:35,066 --> 00:01:37,153
+Vó, liga a televisão.
+
+30
+00:01:37,233 --> 00:01:39,923
+Ah, agora a televisão presta, né?
+
+31
+00:01:40,274 --> 00:01:44,820
+Mas a televisão aberta e o rádio continuam
+no ar. Eles não dependem da internet.
+
+32
+00:01:44,820 --> 00:01:46,512
+Chegam por antenas, pelo ar.
+
+33
+00:01:46,861 --> 00:01:50,111
+E foi pela televisão que o bairro
+ouviu a primeira orientação oficial,
+
+34
+00:01:50,111 --> 00:01:53,733
+manter a calma, economizar o dinheiro
+que tiver em mãos e acompanhar os avisos
+
+35
+00:01:53,733 --> 00:01:54,343
+pelo rádio.
+
+36
+00:01:54,694 --> 00:01:57,025
+Dinheiro? Eu tenho tudo no banco.
+
+37
+00:01:57,105 --> 00:01:59,025
+E o banco tá onde, Caio?
+
+38
+00:01:59,105 --> 00:02:00,064
+No celular.
+
+39
+00:02:00,144 --> 00:02:02,021
+Então você tá sem dinheiro.
+
+40
+00:02:02,102 --> 00:02:04,878
+Vou trabalhar. Alguém
+deve estar pedindo comida.
+
+41
+00:02:04,957 --> 00:02:07,941
+Pedindo como, Caio? Pelo aplicativo?
+
+42
+00:02:08,021 --> 00:02:08,625
+É.
+
+43
+00:02:08,705 --> 00:02:09,891
+Que não funciona.
+
+44
+00:02:09,972 --> 00:02:11,195
+Eu vou mesmo assim.
+
+45
+00:02:11,276 --> 00:02:13,871
+Caio! O teu wi-fi tá funcionando?
+
+46
+00:02:13,951 --> 00:02:15,377
+Não, Seu Valdir.
+
+47
+00:02:15,457 --> 00:02:18,637
+O meu também não. Eu já
+tirei o roteador da tomada,
+
+48
+00:02:18,637 --> 00:02:21,105
+botei de novo e até conversei com ele.
+
+49
+00:02:21,186 --> 00:02:22,811
+E ele respondeu?
+
+50
+00:02:22,891 --> 00:02:24,335
+Piscou uma luz vermelha.
+
+51
+00:02:24,414 --> 00:02:26,615
+Então tá respondendo que não.
+
+52
+00:02:33,665 --> 00:02:38,566
+Às nove e meia, a feira da rua de
+baixo estava cheia. Mas quase ninguém
+
+53
+00:02:38,566 --> 00:02:39,770
+conseguia pagar.
+
+54
+00:02:40,121 --> 00:02:42,115
+Pix não, minha senhora. Não tá passando.
+
+55
+00:02:42,195 --> 00:02:43,121
+E o cartão?
+
+56
+00:02:43,201 --> 00:02:46,287
+A maquininha morreu às sete da
+manhã. Hoje, só dinheiro vivo.
+
+57
+00:02:46,367 --> 00:02:47,865
+Moço, aceita cartão?
+
+58
+00:02:47,945 --> 00:02:50,537
+Ô, garoto, tu não ouviu? Só dinheiro vivo.
+
+59
+00:02:50,616 --> 00:02:52,037
+Eu não tenho um real em papel.
+
+60
+00:02:52,117 --> 00:02:53,435
+Então hoje tu é turista.
+
+61
+00:02:53,784 --> 00:02:57,670
+Sem internet, o Pix e a maior parte
+das máquinas de cartão param. Os caixas
+
+62
+00:02:57,670 --> 00:03:00,204
+eletrônicos também dependem
+da rede dos bancos.
+
+63
+00:03:00,555 --> 00:03:04,115
+O caixa do banco tá fechado!
+Tem fila até a esquina!
+
+64
+00:03:04,466 --> 00:03:07,758
+Em poucas horas, quem tinha dinheiro
+em espécie passou a ditar as regras.
+
+65
+00:03:08,109 --> 00:03:09,176
+Caio! Vem cá.
+
+66
+00:03:09,257 --> 00:03:11,411
+Tião, tu tem dinheiro em papel?
+
+67
+00:03:11,491 --> 00:03:16,245
+Moleque, eu vendo gelo há vinte anos.
+Eu sempre tenho dinheiro em papel.
+
+68
+00:03:16,325 --> 00:03:18,147
+Me empresta cinquenta?
+
+69
+00:03:18,228 --> 00:03:21,264
+Empresto. Mas tu vai
+trabalhar comigo até pagar.
+
+70
+00:03:21,344 --> 00:03:22,329
+Trabalhar de quê?
+
+71
+00:03:22,408 --> 00:03:25,537
+De entregador, ué. Só que sem aplicativo.
+
+72
+00:03:25,617 --> 00:03:28,805
+E outra coisa. Aqui
+tem o caderno do fiado.
+
+73
+00:03:28,885 --> 00:03:30,099
+Caderno do fiado?
+
+74
+00:03:30,180 --> 00:03:35,491
+Quem não tem dinheiro hoje, leva e paga
+depois. Fica anotado aqui. Nome, dia
+
+75
+00:03:35,491 --> 00:03:36,150
+e valor.
+
+76
+00:03:36,230 --> 00:03:37,745
+E se a pessoa não pagar?
+
+77
+00:03:37,825 --> 00:03:41,676
+Aí eu não vendo mais pra ela.
+No bairro todo mundo se conhece,
+
+78
+00:03:41,676 --> 00:03:44,632
+Caio. O nome da pessoa
+vale mais que o cartão.
+
+79
+00:03:44,983 --> 00:03:48,754
+Por isso, para emergências, costuma-se
+recomendar guardar em casa uma pequena
+
+80
+00:03:48,754 --> 00:03:50,763
+reserva em dinheiro, em notas e moedas.
+
+81
+00:03:56,163 --> 00:03:59,429
+No segundo dia, a falta de notícia
+virou o maior problema do prédio.
+
+82
+00:03:59,778 --> 00:04:02,792
+Escutei na fila do pão que a
+internet não volta nunca mais.
+
+83
+00:04:02,872 --> 00:04:04,337
+E quem te falou isso?
+
+84
+00:04:04,418 --> 00:04:05,211
+Um rapaz.
+
+85
+00:04:05,292 --> 00:04:06,094
+Que rapaz?
+
+86
+00:04:06,175 --> 00:04:07,310
+Um rapaz de boné.
+
+87
+00:04:07,389 --> 00:04:11,061
+Ah, bom. Se foi um rapaz
+de boné, tá confirmado.
+
+88
+00:04:11,141 --> 00:04:14,032
+Na escola disseram que
+vão cortar a luz também.
+
+89
+00:04:14,112 --> 00:04:14,973
+Quem disse?
+
+90
+00:04:15,054 --> 00:04:16,019
+Todo mundo.
+
+91
+00:04:16,369 --> 00:04:20,976
+Sem internet, os boatos não acabam. Eles
+só mudam de lugar. Passam de boca em boca,
+
+92
+00:04:20,976 --> 00:04:22,798
+e cada pessoa aumenta um pouco.
+
+93
+00:04:23,148 --> 00:04:25,802
+O Seu Ademar tem rádio. Vamos lá.
+
+94
+00:04:25,882 --> 00:04:28,787
+Entra, entra. Às seis tem o jornal.
+
+95
+00:04:28,867 --> 00:04:31,536
+Seu Ademar, o senhor ainda usa isso?
+
+96
+00:04:31,615 --> 00:04:34,837
+Menina, esse rádio já
+sobreviveu a três presidentes,
+
+97
+00:04:34,837 --> 00:04:37,105
+duas enchentes e à minha ex-mulher.
+
+98
+00:04:37,456 --> 00:04:41,550
+O rádio a pilha virou o jornal do prédio.
+E a regra do Seu Ademar era simples,
+
+99
+00:04:41,550 --> 00:04:44,700
+só valia o que fosse dito pela
+Defesa Civil ou pelo governo,
+
+100
+00:04:44,700 --> 00:04:46,112
+no rádio ou na televisão.
+
+101
+00:04:46,463 --> 00:04:48,220
+O resto é conversa de fila.
+
+102
+00:04:48,300 --> 00:04:49,622
+Mas e o rapaz de boné?
+
+103
+00:04:49,701 --> 00:04:52,616
+O rapaz de boné não tem rádio, Valdir.
+
+104
+00:04:52,696 --> 00:04:57,143
+Atenção. Comunicado da Defesa
+Civil. Os serviços de emergência
+
+105
+00:04:57,143 --> 00:04:58,821
+continuam funcionando.
+
+106
+00:04:58,901 --> 00:05:03,135
+Se não conseguir telefonar,
+procure diretamente o posto de saúde,
+
+107
+00:05:03,135 --> 00:05:07,405
+o hospital, o quartel dos bombeiros
+ou a delegacia mais próxima.
+
+108
+00:05:07,485 --> 00:05:11,060
+Ouviu, Duda? Tem que saber onde
+fica cada um desses lugares.
+
+109
+00:05:11,139 --> 00:05:13,459
+O posto de saúde é perto da praça.
+
+110
+00:05:13,538 --> 00:05:15,530
+E a UPA é depois do viaduto.
+
+111
+00:05:15,610 --> 00:05:18,968
+Tá vendo? Já sabem mais
+que o rapaz de boné.
+
+112
+00:05:19,317 --> 00:05:23,571
+Saber onde ficam o posto de saúde, a UPA e
+o quartel dos bombeiros mais perto da sua
+
+113
+00:05:23,571 --> 00:05:26,204
+casa é uma informação que
+não depende de internet.
+
+114
+00:05:31,603 --> 00:05:34,462
+No terceiro dia, sem mapa,
+sem mensagem e sem notícia,
+
+115
+00:05:34,462 --> 00:05:36,891
+o prédio voltou a fazer
+uma coisa esquecida.
+
+116
+00:05:37,242 --> 00:05:39,915
+Reunião na escada! Hoje, às sete!
+
+117
+00:05:39,995 --> 00:05:41,103
+Reunião de quê?
+
+118
+00:05:41,182 --> 00:05:45,645
+De vizinho, menina. Era assim
+que a gente sabia das coisas.
+
+119
+00:05:45,725 --> 00:05:49,260
+Primeiro assunto. A Zica
+precisa de leite em pó pro bebê.
+
+120
+00:05:49,339 --> 00:05:51,920
+Eu tenho dinheiro no banco,
+mas não consigo tirar.
+
+121
+00:05:52,000 --> 00:05:54,866
+Eu tenho duas latas. Depois tu me paga.
+
+122
+00:05:54,946 --> 00:05:55,855
+Paga como?
+
+123
+00:05:55,935 --> 00:05:57,997
+Lavando a minha louça por um mês.
+
+124
+00:05:58,076 --> 00:05:58,802
+Fechado.
+
+125
+00:05:58,882 --> 00:06:01,321
+Outro assunto. Quem vai buscar notícia?
+
+126
+00:06:01,401 --> 00:06:04,257
+Eu escuto o rádio às
+seis e escrevo num papel.
+
+127
+00:06:04,336 --> 00:06:06,122
+E eu colo o papel no hall.
+
+128
+00:06:06,201 --> 00:06:06,870
+E eu?
+
+129
+00:06:06,949 --> 00:06:08,922
+Tu fica de olho no rapaz de boné.
+
+130
+00:06:09,002 --> 00:06:12,973
+Segundo assunto. Ninguém aqui sabe
+o telefone de ninguém de cabeça.
+
+131
+00:06:13,052 --> 00:06:14,034
+Eu sei o meu.
+
+132
+00:06:14,113 --> 00:06:16,054
+Isso não ajuda, Seu Valdir.
+
+133
+00:06:16,403 --> 00:06:20,672
+Antigamente, as famílias tinham uma
+caderneta com os telefones importantes. Hoje,
+
+134
+00:06:20,672 --> 00:06:23,354
+quase todo mundo depende
+só da agenda do celular.
+
+135
+00:06:23,704 --> 00:06:27,450
+Eu tenho a minha caderneta. Desde 1989.
+
+136
+00:06:27,529 --> 00:06:30,756
+Vó. eu não sei o telefone
+da minha mãe de cabeça.
+
+137
+00:06:30,836 --> 00:06:33,737
+Então hoje você aprende. Anota aí.
+
+138
+00:06:33,817 --> 00:06:36,213
+E mais uma coisa. Se
+alguém se perder na rua,
+
+139
+00:06:36,213 --> 00:06:38,443
+a gente se encontra num lugar combinado.
+
+140
+00:06:38,523 --> 00:06:39,260
+Que lugar?
+
+141
+00:06:39,339 --> 00:06:42,936
+Na igreja da praça.
+Todo mundo sabe onde é.
+
+142
+00:06:43,286 --> 00:06:46,880
+Combinar um ponto de encontro com a família
+é uma das recomendações mais simples
+
+143
+00:06:46,880 --> 00:06:49,721
+para emergências, quando celulares
+e mensagens não funcionam.
+
+144
+00:06:50,071 --> 00:06:53,260
+Seis dias depois, essa combinação
+ia fazer toda a diferença.
+
+145
+00:07:00,310 --> 00:07:03,539
+Do outro lado da cidade, a mãe do
+Caio enfrentava outro problema.
+
+146
+00:07:03,889 --> 00:07:05,586
+Cadê o prontuário do leito sete?
+
+147
+00:07:05,665 --> 00:07:06,712
+Tá no sistema.
+
+148
+00:07:06,793 --> 00:07:08,480
+E o sistema tá onde?
+
+149
+00:07:08,560 --> 00:07:10,462
+Fora do ar desde segunda.
+
+150
+00:07:10,541 --> 00:07:14,253
+Então pega uma folha e uma caneta.
+A gente vai fazer como antigamente.
+
+151
+00:07:14,603 --> 00:07:18,853
+Hospitais usam sistemas conectados para
+receitas, exames e prontuários. Muitos têm
+
+152
+00:07:18,853 --> 00:07:22,064
+planos de contingência em papel
+justamente para casos assim.
+
+153
+00:07:22,413 --> 00:07:26,296
+Enfermeira! O meu pai tá passando
+mal. Ele toma remédio pra pressão.
+
+154
+00:07:26,375 --> 00:07:27,263
+Qual remédio?
+
+155
+00:07:27,343 --> 00:07:30,311
+Eu não sei o nome. Tava
+no aplicativo da farmácia.
+
+156
+00:07:30,391 --> 00:07:31,653
+E a caixa do remédio?
+
+157
+00:07:31,733 --> 00:07:32,762
+Ficou em casa.
+
+158
+00:07:32,841 --> 00:07:37,387
+Então senta ele aqui. Vamos medir a
+pressão e descobrir do jeito antigo.
+
+159
+00:07:37,466 --> 00:07:41,411
+Sônia, tem gente chegando que nem
+sabe o nome do remédio que toma.
+
+160
+00:07:41,490 --> 00:07:45,659
+Por isso eu sempre digo, anota num papel
+o nome do remédio e a dose. E guarda
+
+161
+00:07:45,659 --> 00:07:46,409
+na carteira.
+
+162
+00:07:46,488 --> 00:07:47,090
+Mãe!
+
+163
+00:07:47,170 --> 00:07:49,516
+Caio? Como é que tu chegou até aqui?
+
+164
+00:07:49,596 --> 00:07:52,004
+De ônibus. E perguntando.
+Sem mapa no celular,
+
+165
+00:07:52,004 --> 00:07:54,408
+eu perguntei o caminho
+pra umas dez pessoas.
+
+166
+00:07:54,487 --> 00:07:56,718
+Tu perguntou o caminho pra alguém? Tu?
+
+167
+00:07:56,798 --> 00:07:59,725
+Perguntei. Foi estranho.
+As pessoas responderam.
+
+168
+00:07:59,805 --> 00:08:03,832
+Bem-vindo ao mundo, meu filho.
+
+169
+00:08:03,911 --> 00:08:05,379
+Trouxe a marmita da vó.
+
+170
+00:08:05,459 --> 00:08:06,357
+Tem feijão?
+
+171
+00:08:06,437 --> 00:08:07,540
+É quarta-feira.
+
+172
+00:08:07,620 --> 00:08:08,691
+Então tem feijão.
+
+173
+00:08:14,091 --> 00:08:17,812
+No sétimo dia, o Caio voltou a
+trabalhar. Só que do jeito antigo.
+
+174
+00:08:18,161 --> 00:08:23,301
+Olha aqui. Pedido escrito no
+papel. Endereço, quantidade e nome.
+
+175
+00:08:23,380 --> 00:08:25,568
+E como eu acho o endereço sem mapa?
+
+176
+00:08:25,648 --> 00:08:28,528
+Perguntando. E olhando o número na parede.
+
+177
+00:08:28,608 --> 00:08:31,962
+Tião, eu não sei andar no meu
+próprio bairro sem o celular.
+
+178
+00:08:32,042 --> 00:08:34,691
+Então hoje tu vai conhecer o teu bairro.
+
+179
+00:08:35,841 --> 00:08:39,545
+A primeira entrega levou quarenta
+minutos. Para um endereço a três ruas
+
+180
+00:08:39,545 --> 00:08:40,324
+de distância.
+
+181
+00:08:40,673 --> 00:08:43,024
+Moço, a Rua das Flores é pra que lado?
+
+182
+00:08:43,104 --> 00:08:45,468
+Rua das Flores? Tu tá nela, rapaz.
+
+183
+00:08:45,548 --> 00:08:46,093
+Tô?
+
+184
+00:08:46,173 --> 00:08:47,595
+Olha a placa ali em cima.
+
+185
+00:08:47,674 --> 00:08:49,601
+Eu nunca olhei pra cima nesse bairro.
+
+186
+00:08:49,682 --> 00:08:53,133
+Moço? Entrega de gelo.
+Rua das Flores, 112.
+
+187
+00:08:53,212 --> 00:08:55,505
+Aqui é a Rua das Flores, 120.
+
+188
+00:08:55,586 --> 00:08:56,560
+E o 112?
+
+189
+00:08:56,639 --> 00:08:58,700
+Tu passou. Volta três casas.
+
+190
+00:08:58,779 --> 00:08:59,557
+Valeu!
+
+191
+00:08:59,636 --> 00:09:02,714
+Ô, moço! Avaliação de cinco estrelas!
+
+192
+00:09:02,793 --> 00:09:03,894
+Como é que é?
+
+193
+00:09:03,975 --> 00:09:06,600
+Tô brincando. Toma aqui,
+dois reais pra ti.
+
+194
+00:09:06,950 --> 00:09:10,752
+Sem os aplicativos, o trabalho de muita
+gente voltaria a depender de pedidos
+
+195
+00:09:10,752 --> 00:09:14,004
+anotados, de dinheiro em espécie
+e da confiança entre vizinhos.
+
+196
+00:09:14,355 --> 00:09:16,070
+E aí, quantas entregas?
+
+197
+00:09:16,149 --> 00:09:17,985
+Onze. E ninguém me deu nota.
+
+198
+00:09:18,065 --> 00:09:22,178
+Melhor assim. Nota é coisa de
+aplicativo. Aqui é palavra.
+
+199
+00:09:22,259 --> 00:09:24,807
+Caio! Me vê dois sacos de gelo.
+
+200
+00:09:24,888 --> 00:09:26,220
+Pra quê, Seu Valdir?
+
+201
+00:09:26,299 --> 00:09:27,404
+Pra cerveja.
+
+202
+00:09:27,485 --> 00:09:28,649
+O senhor tem dinheiro?
+
+203
+00:09:28,730 --> 00:09:30,894
+Anota no caderno do fiado.
+
+204
+00:09:30,975 --> 00:09:34,375
+Seu Valdir, o senhor tá
+no caderno desde terça.
+
+205
+00:09:34,456 --> 00:09:36,779
+Então anota na página de trás.
+
+206
+00:09:43,830 --> 00:09:46,817
+No oitavo dia, às três da
+manhã, alguém bateu na porta.
+
+207
+00:09:47,167 --> 00:09:50,158
+Caio! Caio, acorda! O meu
+filho tá queimando de febre.
+
+208
+00:09:50,238 --> 00:09:51,234
+Desde quando?
+
+209
+00:09:51,313 --> 00:09:54,548
+Desde a noite. Agora ele tá
+molinho. Quase não chora.
+
+210
+00:09:54,628 --> 00:09:56,638
+Tu tentou ligar pro SAMU?
+
+211
+00:09:56,717 --> 00:09:59,293
+Não dá! Não tem linha! Não tem nada!
+
+212
+00:09:59,373 --> 00:10:03,009
+Lembra do rádio? Se não
+dá pra ligar, vai direto.
+
+213
+00:10:03,090 --> 00:10:05,234
+A UPA. Depois do viaduto.
+
+214
+00:10:05,313 --> 00:10:07,359
+Eu levo. O carro tem gasolina.
+
+215
+00:10:07,708 --> 00:10:10,817
+Sem telefone, não dá para
+chamar socorro. Nesses casos,
+
+216
+00:10:10,817 --> 00:10:14,094
+a orientação é ir direto ao
+serviço de saúde mais próximo,
+
+217
+00:10:14,094 --> 00:10:15,889
+sem esperar a situação piorar.
+
+218
+00:10:17,169 --> 00:10:19,552
+Segura firme o menino, Zica.
+
+219
+00:10:19,633 --> 00:10:22,503
+Eu tô segurando. Ele tá
+muito quente, Seu Valdir.
+
+220
+00:10:22,582 --> 00:10:24,755
+Já tamo chegando. Respira.
+
+221
+00:10:26,035 --> 00:10:27,324
+Quantos meses ele tem?
+
+222
+00:10:27,403 --> 00:10:28,091
+Oito.
+
+223
+00:10:28,172 --> 00:10:29,489
+Febre desde quando?
+
+224
+00:10:29,568 --> 00:10:30,619
+Desde a noite.
+
+225
+00:10:30,698 --> 00:10:35,160
+Fizeram bem em vir agora. Bebê pequeno
+com febre e molinho precisa ser
+
+226
+00:10:35,160 --> 00:10:36,153
+avaliado logo.
+
+227
+00:10:36,503 --> 00:10:39,644
+Bebês com febre, principalmente
+quando ficam muito sonolentos,
+
+228
+00:10:39,644 --> 00:10:43,444
+molinhos ou mamam pouco, devem ser
+avaliados por um profissional de saúde o
+
+229
+00:10:43,444 --> 00:10:44,202
+quanto antes.
+
+230
+00:10:44,552 --> 00:10:46,480
+Seu Valdir, obrigada.
+
+231
+00:10:46,559 --> 00:10:49,944
+Agradece à Dona Nena. Foi
+ela que lembrou do rádio.
+
+232
+00:10:50,024 --> 00:10:52,590
+Foi o senhor que dirigiu às três da manhã.
+
+233
+00:10:52,669 --> 00:10:55,668
+É. Às vezes eu sirvo pra alguma coisa.
+
+234
+00:11:01,068 --> 00:11:04,363
+Tião, ela sai às cinco.
+Sempre chega às seis.
+
+235
+00:11:04,442 --> 00:11:05,979
+Já foi na escola?
+
+236
+00:11:06,058 --> 00:11:09,143
+Fechada. O porteiro disse
+que ela saiu com as amigas.
+
+237
+00:11:09,222 --> 00:11:10,223
+Que amigas?
+
+238
+00:11:10,302 --> 00:11:13,225
+Eu não sei! Antes eu via
+tudo no celular dela!
+
+239
+00:11:13,575 --> 00:11:17,899
+Sem celular, uma simples demora vira
+angústia. E a angústia faz a gente esquecer o
+
+240
+00:11:17,899 --> 00:11:19,211
+que já tinha combinado.
+
+241
+00:11:19,562 --> 00:11:22,824
+Caio. Respira. Vocês não
+tinham combinado um lugar?
+
+242
+00:11:22,903 --> 00:11:25,124
+A igreja. A igreja da praça!
+
+243
+00:11:25,203 --> 00:11:26,853
+Tá procurando alguém, moço?
+
+244
+00:11:26,932 --> 00:11:30,081
+Uma menina de doze anos, camiseta amarela.
+
+245
+00:11:30,160 --> 00:11:33,625
+Passou uma menina assim faz
+meia hora, indo pra praça.
+
+246
+00:11:34,905 --> 00:11:35,595
+Duda!
+
+247
+00:11:35,674 --> 00:11:37,800
+Caio! Eu tô aqui faz uma hora!
+
+248
+00:11:37,879 --> 00:11:39,404
+Por que tu não foi pra casa?
+
+249
+00:11:39,485 --> 00:11:43,742
+O ônibus quebrou no meio do caminho. Eu
+não sabia voltar a pé. Aí eu lembrei da
+
+250
+00:11:43,742 --> 00:11:46,213
+reunião. Ponto de encontro,
+igreja da praça.
+
+251
+00:11:46,293 --> 00:11:47,086
+Tu lembrou.
+
+252
+00:11:47,167 --> 00:11:51,697
+E agora eu sei o telefone da mãe de cabeça.
+Mas não adianta, porque não tem sinal.
+
+253
+00:11:51,777 --> 00:11:54,518
+Adianta, sim. Um dia vai adiantar.
+
+254
+00:11:54,868 --> 00:11:58,547
+O ponto de encontro funcionou porque
+foi combinado antes. Em emergências,
+
+255
+00:11:58,547 --> 00:12:01,620
+os planos mais simples são os
+que a gente consegue lembrar.
+
+256
+00:12:01,971 --> 00:12:04,658
+Duda! Onde é que tu tava, menina?
+
+257
+00:12:04,739 --> 00:12:07,199
+Na igreja, vó. No ponto de encontro.
+
+258
+00:12:07,278 --> 00:12:11,033
+Então quem combinou fui eu,
+e quem lembrou foi você.
+
+259
+00:12:11,114 --> 00:12:14,848
+Daqui pra frente, ninguém sai sem
+dizer pra onde vai. Combinado?
+
+260
+00:12:14,927 --> 00:12:16,802
+Combinado. Mas a senhora também.
+
+261
+00:12:16,881 --> 00:12:17,509
+Eu também.
+
+262
+00:12:22,909 --> 00:12:26,935
+No décimo quarto dia, apareceu no
+prédio alguém que dizia ter a solução.
+
+263
+00:12:27,284 --> 00:12:30,402
+Boa tarde! Internet por
+satélite! Instalação hoje mesmo!
+
+264
+00:12:30,481 --> 00:12:32,139
+Internet? Funciona mesmo?
+
+265
+00:12:32,219 --> 00:12:35,803
+Funciona. Só preciso de 500
+reais adiantado. Em dinheiro.
+
+266
+00:12:35,884 --> 00:12:38,100
+Quinhentos? Eu só tenho 300.
+
+267
+00:12:38,181 --> 00:12:39,470
+Pro senhor, 300.
+
+268
+00:12:39,549 --> 00:12:43,398
+Valdir. Pergunta pra
+ele onde fica a antena.
+
+269
+00:12:43,477 --> 00:12:46,235
+A antena? A antena fica no
+satélite, minha senhora.
+
+270
+00:12:46,315 --> 00:12:49,392
+E o satélite tá ligado em quê, meu filho?
+
+271
+00:12:49,471 --> 00:12:50,719
+Na. internet.
+
+272
+00:12:50,798 --> 00:12:51,617
+Que acabou.
+
+273
+00:12:51,697 --> 00:12:53,118
+Eu volto outro dia.
+
+274
+00:12:53,197 --> 00:12:55,630
+Eu quase dei 300 reais pro rapaz.
+
+275
+00:12:55,711 --> 00:12:58,601
+Será que era o rapaz de boné, Valdir?
+
+276
+00:12:58,682 --> 00:12:59,843
+Era o rapaz de boné!
+
+277
+00:13:00,192 --> 00:13:02,761
+Em toda crise aparecem golpes,
+soluções milagrosas,
+
+278
+00:13:02,761 --> 00:13:06,839
+falsos funcionários, cobranças adiantadas.
+Desconfie de quem pede dinheiro antes,
+
+279
+00:13:06,839 --> 00:13:09,961
+com pressa, prometendo o que
+mais ninguém consegue oferecer.
+
+280
+00:13:10,311 --> 00:13:14,799
+Dona Nena, apareceu outro lá na rua. Dizia
+que era do banco e queria o cartão das
+
+281
+00:13:14,799 --> 00:13:16,617
+pessoas pra liberar o dinheiro.
+
+282
+00:13:16,697 --> 00:13:20,446
+Banco não manda ninguém na
+tua casa buscar cartão. Nunca.
+
+283
+00:13:20,525 --> 00:13:21,651
+Nem com internet?
+
+284
+00:13:21,730 --> 00:13:23,750
+Nem com internet, Valdir.
+
+285
+00:13:29,150 --> 00:13:33,378
+Trinta dias depois, a internet não tinha
+voltado. Mas o prédio tinha mudado.
+
+286
+00:13:33,727 --> 00:13:38,216
+No hall, um quadro de avisos de papel.
+Quem precisa de remédio. Quem tem dinheiro
+
+287
+00:13:38,216 --> 00:13:40,034
+para trocar. Quem mora sozinho.
+
+288
+00:13:40,384 --> 00:13:44,428
+Dona Nena, a senhora escreveu o meu
+nome na lista de quem mora sozinho?
+
+289
+00:13:44,509 --> 00:13:48,908
+Escrevi. Morar sozinho também
+é uma informação, Valdir.
+
+290
+00:13:48,989 --> 00:13:50,659
+Eu não preciso de ninguém.
+
+291
+00:13:50,740 --> 00:13:54,364
+Então por que tu desce toda noite
+pra ouvir o rádio do Ademar?
+
+292
+00:13:54,443 --> 00:13:55,673
+Por causa do jornal.
+
+293
+00:13:55,753 --> 00:13:57,053
+Ele vem pelo bolo.
+
+294
+00:13:58,333 --> 00:14:00,738
+Caio, olha. Tem criança brincando na rua.
+
+295
+00:14:00,817 --> 00:14:02,389
+Igual quando eu era pequeno.
+
+296
+00:14:02,469 --> 00:14:03,667
+Tu brincava de quê?
+
+297
+00:14:03,746 --> 00:14:07,072
+De pique-esconde. Sem
+localização em tempo real.
+
+298
+00:14:07,152 --> 00:14:07,771
+Cheguei!
+
+299
+00:14:07,850 --> 00:14:08,481
+Mãe!
+
+300
+00:14:08,562 --> 00:14:13,234
+Trouxe uma coisa. Uma carta da tua
+tia de Minas. Chegou pelo correio.
+
+301
+00:14:13,313 --> 00:14:14,918
+Uma carta? De papel?
+
+302
+00:14:14,999 --> 00:14:17,798
+De papel. Ela escreveu
+que tá todo mundo bem.
+
+303
+00:14:17,878 --> 00:14:21,418
+Tá vendo? Demorou dez dias. Mas chegou.
+
+304
+00:14:22,697 --> 00:14:24,437
+Caio, tu sente falta do quê?
+
+305
+00:14:24,517 --> 00:14:27,205
+Do mapa. De música. De
+ver vídeo antes de dormir.
+
+306
+00:14:27,284 --> 00:14:29,513
+Eu sinto falta das minhas amigas.
+
+307
+00:14:29,592 --> 00:14:31,868
+Mas tu vê elas todo dia na escola.
+
+308
+00:14:31,947 --> 00:14:33,468
+É. Agora eu vejo mesmo.
+
+309
+00:14:33,548 --> 00:14:39,119
+Esse é o problema de vocês. Achavam
+que estar junto era estar conectado.
+
+310
+00:14:40,918 --> 00:14:45,186
+Esta foi uma simulação. Uma queda total e
+permanente da internet no mundo inteiro é
+
+311
+00:14:45,186 --> 00:14:47,137
+considerada extremamente improvável.
+
+312
+00:14:47,486 --> 00:14:51,863
+Mas quedas de internet, de energia e de
+sistemas de pagamento acontecem de verdade.
+
+313
+00:14:51,863 --> 00:14:53,966
+Às vezes por horas, às vezes por dias.
+
+314
+00:14:54,317 --> 00:14:56,997
+E as lições deste prédio
+valem para qualquer uma delas.
+
+315
+00:14:57,346 --> 00:14:59,753
+Ter um pouco de dinheiro em
+espécie guardado em casa.
+
+316
+00:15:00,102 --> 00:15:03,276
+Um rádio a pilha, para
+ouvir os avisos oficiais.
+
+317
+00:15:03,625 --> 00:15:05,760
+Os telefones importantes
+anotados no papel,
+
+318
+00:15:05,760 --> 00:15:08,045
+junto com o nome dos
+remédios que você toma.
+
+319
+00:15:08,394 --> 00:15:10,486
+Um ponto de encontro
+combinado com a família.
+
+320
+00:15:10,836 --> 00:15:13,766
+E desconfiar de boatos e de
+quem pede dinheiro com pressa.
+
+321
+00:15:14,115 --> 00:15:18,742
+E você? Do que você sentiria mais falta
+se a internet acabasse amanhã? Conta
+
+322
+00:15:18,742 --> 00:15:19,816
+nos comentários.
+
