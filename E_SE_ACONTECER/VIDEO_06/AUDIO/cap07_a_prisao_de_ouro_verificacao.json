@@ -1,0 +1,98 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Dia vinte e um. Cinquenta e dois milhões de reais.",
+  "ouvido": "Dia 21, 52 milhões de reais.",
+  "semelhanca": 0.5
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Agora, o Brasil inteiro sabia o nome do Juninho. E sabia onde ele morava.",
+  "ouvido": "Agora o Brasil inteiro sabia o nome do Juninho, e sabia onde ele morava.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "seguranca",
+  "texto": "Senhor Juninho, a partir de hoje o senhor não sai sem a gente.",
+  "ouvido": "Senhor Juninho, a partir de hoje o Senhor não sai sem a gente.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Nem pra padaria?",
+  "ouvido": "Nem pra padaria.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "seguranca",
+  "texto": "Principalmente pra padaria. É o lugar onde todo mundo sabe que o senhor vai.",
+  "ouvido": "principalmente para padaria. É o lugar onde todo mundo sabe que o senhor vai.",
+  "semelhanca": 0.929
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Quem fica rico de repente, como um ganhador de loteria, costuma ouvir os mesmos conselhos, discrição, rotina variada e cuidado com o que publica.",
+  "ouvido": "Quem fica rico de repente, como um ganhador de loteria, costuma ouvir os mesmos conselhos.  Descrição, rotina variada e cuidado com o que publica.",
+  "semelhanca": 0.958
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Mas, para o Juninho, já era tarde. Tinha gente acampada na frente da casa.",
+  "ouvido": "Mas para o Juninho, já era tarde, tinha gente acampada na frente da casa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Juninho, tem trinta pessoas no portão. Uma delas trouxe um bolo.",
+  "ouvido": "Juninho. Tem 30 pessoas no portão. Uma delas trouxe um bolo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Não abre, mãe.",
+  "ouvido": "Não abre, mãe.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Eu não ia abrir. Mas o bolo parece bom.",
+  "ouvido": "Eu não ia abrir, mas o bolo parece bom.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No dia vinte e dois, ele recebeu cento e quatro milhões. E não saiu de casa nenhuma vez.",
+  "ouvido": "No dia 22, ele recebeu 104 milhões e não saiu de casa nenhuma vez.",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, eu tenho mais de cem milhões e não posso nem comer um pastel na feira.",
+  "ouvido": "Mãe, eu tenho mais de 100 milhões e não posso nem comer um pastel na feira.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "A feira continua lá. Quem mudou foi você.",
+  "ouvido": "A feira continua lá, quem mudou foi você.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No dia vinte e três, um helicóptero pousou no campinho do bairro. Era para levar o Juninho a uma reunião com banqueiros.",
+  "ouvido": "No dia 23, um helicóptero pousou no campinho do bairro.  Era para levar o Juninho a uma reunião com banqueiros.",
+  "semelhanca": 0.905
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, se o Tavinho aparecer, fala que eu liguei.",
+  "ouvido": "Mãe, se o Tavinho aparecer, fala que eu liguei.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Liga de novo. Uma ligação não paga vinte anos de amizade.",
+  "ouvido": "Liga de novo.  Uma ligação não paga 20 anos de amizade.",
+  "semelhanca": 1.0
+ }
+]
