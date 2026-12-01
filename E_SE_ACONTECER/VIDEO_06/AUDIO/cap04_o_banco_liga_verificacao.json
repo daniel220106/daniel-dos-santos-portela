@@ -1,0 +1,128 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Dia treze. Às nove da manhã, o aplicativo do banco mostrou um aviso novo.",
+  "ouvido": "Dia 13.  Às 9 da manhã, o aplicativo do banco mostrou um aviso novo.",
+  "semelhanca": 0.857
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Conta em análise. Compareça à sua agência. Mãe, bloquearam a minha conta!",
+  "ouvido": "Conta em análise, compareça a sua agência.  Mãe, bloquearam a minha conta.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Eu falei que era golpe.",
+  "ouvido": "Eu falei que era golpe.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Golpe que deposita, mãe?",
+  "ouvido": "Golpe que deposita, mãe!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Senhor Juninho, sente, por favor. Eu sou o Moacir, gerente da sua conta.",
+  "ouvido": "Senhor Juninho, sente, por favor, eu sou Moacir, gerente da sua conta.",
+  "semelhanca": 0.96
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Seu Moacir, eu não fiz nada de errado.",
+  "ouvido": "Seu Moacir, eu não fiz nada de errado.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Eu não disse que fez. Mas a sua conta recebia mil e poucos reais por mês. E agora recebeu mais de quatrocentos mil em treze dias.",
+  "ouvido": "Eu não disse que fez, mas a sua conta recebia mil e poucos reais por mês, e agora recebeu  mais de 400 mil em treze dias.",
+  "semelhanca": 0.962
+ },
+ {
+  "personagem": "juninho",
+  "texto": "É que tá dobrando.",
+  "ouvido": "é que tá dobrando.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Dobrando o quê?",
+  "ouvido": "Dobrando o quê?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Tudo. Todo dia.",
+  "ouvido": "tudo, todo dia.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No Brasil, os bancos são obrigados por lei a comunicar movimentações fora do padrão ao COAF, o órgão de inteligência financeira que combate a lavagem de dinheiro.",
+  "ouvido": "No Brasil, os bancos são obrigados por lei a comunicar movimentações fora do padrão  ao COAF, o órgão de inteligência financeira que combate a lavagem de dinheiro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Isso não quer dizer que a pessoa é culpada. Quer dizer que ela vai precisar explicar de onde o dinheiro veio.",
+  "ouvido": "Isso não quer dizer que a pessoa é culpada, quer dizer que ela vai precisar explicar  de onde o dinheiro veio.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "O senhor sabe quem está mandando esse dinheiro?",
+  "ouvido": "O senhor sabe quem está mandando esse dinheiro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Sei não, senhor. Chega uma mensagem e depois chega o dinheiro.",
+  "ouvido": "Sei não, senhor.  Chega uma mensagem e depois chega o dinheiro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Então a primeira coisa que o senhor vai fazer é guardar todas essas mensagens. Todas.",
+  "ouvido": "Então, a primeira coisa que o senhor vai fazer é guardar todas essas mensagens, todas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "A segunda é arrumar um contador. Dinheiro que entra precisa ser declarado no imposto de renda.",
+  "ouvido": "A segunda é arrumar um contador.  Dinheiro que entra precisa ser declarado no imposto de renda.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Imposto até de milagre?",
+  "ouvido": "Imposto até de milagre?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Principalmente de milagre, Senhor Juninho.",
+  "ouvido": "principalmente de milagre, Senhor Juninho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "A conta foi liberada no dia seguinte, depois de muitos documentos.",
+  "ouvido": "A conta foi liberada no dia seguinte depois de muitos documentos.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E, no dia catorze, caíram mais quatrocentos e nove mil reais.",
+  "ouvido": "e, no dia 14, caíram mais 409 mil reais.",
+  "semelhanca": 0.7
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Senhor Juninho? É o Moacir de novo. O senhor tem um minutinho?",
+  "ouvido": "Senhor Juninho? É o Moacir de novo? O senhor tem um minutinho?",
+  "semelhanca": 1.0
+ }
+]
