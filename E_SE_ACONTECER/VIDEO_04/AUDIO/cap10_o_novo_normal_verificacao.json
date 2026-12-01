@@ -1,0 +1,146 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Trinta dias depois, a internet não tinha voltado. Mas o prédio tinha mudado.",
+  "ouvido": "20 dias depois, a internet não tinha voltado, mas o prédio tinha mudado.",
+  "semelhanca": 0.923
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No hall, um quadro de avisos de papel. Quem precisa de remédio. Quem tem dinheiro para trocar. Quem mora sozinho.",
+  "ouvido": "No hall, um quadro de avisos de papel.  Quem precisa de remédio?  Quem tem dinheiro para trocar?  Quem mora sozinho?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Dona Nena, a senhora escreveu o meu nome na lista de quem mora sozinho?",
+  "ouvido": "Dona Nena, a senhora escreveu o meu nome na lista de quem mora sozinho?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Escrevi. Morar sozinho também é uma informação, Valdir.",
+  "ouvido": "Escrevi.  Morar sozinho também é uma informação.  Valdir.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Eu não preciso de ninguém.",
+  "ouvido": "Eu não preciso de ninguém.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Então por que tu desce toda noite pra ouvir o rádio do Ademar?",
+  "ouvido": "Então por que tu desce toda noite para ouvir o rádio do Ademar?",
+  "semelhanca": 0.923
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Por causa do jornal.",
+  "ouvido": "por causa do jornal.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "ademar",
+  "texto": "Ele vem pelo bolo.",
+  "ouvido": "Ele vem pelo bolo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Caio, olha. Tem criança brincando na rua.",
+  "ouvido": "Caio, olha, tem criança brincando na rua.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Igual quando eu era pequeno.",
+  "ouvido": "igual quando eu era pequeno.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Tu brincava de quê?",
+  "ouvido": "Tu brincava de quê?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "De pique-esconde. Sem localização em tempo real.",
+  "ouvido": "de pique-esconde, sem localização, em tempo real.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Cheguei!",
+  "ouvido": "Cheguei.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Mãe!",
+  "ouvido": "Mãe.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Trouxe uma coisa. Uma carta da tua tia de Minas. Chegou pelo correio.",
+  "ouvido": "trouxe uma coisa. Uma carta da tua tia de Minas. Chegou pelo correio.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Uma carta? De papel?",
+  "ouvido": "uma carta de papel.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "De papel. Ela escreveu que tá todo mundo bem.",
+  "ouvido": "de papel. Ela escreveu que está todo mundo bem?",
+  "semelhanca": 0.889
+ },
+ {
+  "personagem": "nena",
+  "texto": "Tá vendo? Demorou dez dias. Mas chegou.",
+  "ouvido": "está vendo, demorou 10 dias, mas chegou.",
+  "semelhanca": 0.714
+ },
+ {
+  "personagem": "duda",
+  "texto": "Caio, tu sente falta do quê?",
+  "ouvido": "Caio, tu sente falta do que?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Do mapa. De música. De ver vídeo antes de dormir.",
+  "ouvido": "do mapa, de música, de ver vídeo antes de dormir.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Eu sinto falta das minhas amigas.",
+  "ouvido": "Eu sinto falta das minhas amigas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Mas tu vê elas todo dia na escola.",
+  "ouvido": "Mas tu vê elas todo dia na escola.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "É. Agora eu vejo mesmo.",
+  "ouvido": "É, agora eu vejo mesmo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Esse é o problema de vocês. Achavam que estar junto era estar conectado.",
+  "ouvido": "Esse é o problema de vocês, achavam que estar junto, era estar conectado.",
+  "semelhanca": 1.0
+ }
+]
