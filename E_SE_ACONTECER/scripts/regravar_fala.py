@@ -9,6 +9,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dialogo import ChatterboxMultilingualTTS, WhisperModel, torch, aparar, limpar, tratar, semelhanca, ler_roteiro, SR_OUT
 
 ap = argparse.ArgumentParser(); ap.add_argument('cap'); ap.add_argument('texto'); ap.add_argument('--tentativas', type=int, default=12)
+ap.add_argument('--ouvido_alvo', default='', help='como o Whisper escreve a fala certa (ex.: números em algarismos)')
+ap.add_argument('--f0max', type=float, default=0, help='rejeita tentativas com tom mediano acima disto (Hz)')
+ap.add_argument('--encolher', type=float, default=1.0, help='aceita acelerar a fala até este fator para caber no espaço')
 ap.add_argument('--elenco', default='VIDEO_03/PROJETO/elenco_video03.json'); ap.add_argument('--roteiro_dir', default='VIDEO_03/ROTEIRO')
 a = ap.parse_args()
 nome_cap = os.path.basename(a.cap)
@@ -32,12 +35,17 @@ for t in range(200, 200 + a.tentativas):
     w = aparar(m.generate(a.texto, language_id='pt', exaggeration=p.get('exaggeration', 0.5), cfg_weight=p.get('cfg', 0.4), temperature=p.get('temp', 0.75))[0].numpy(), m.sr)
     aud = tratar(w, m.sr, tel, p.get('velocidade', 1.0)); dur = len(aud) / SR_OUT
     # confere duas vezes (beam diferente não existe no faster-whisper sem custo; usa o áudio final tratado)
-    o = ouv(aud, SR_OUT); s = semelhanca(a.texto, o)
+    if limite < dur <= limite * a.encolher:  # acelera um pouco (sem mudar o tom) para caber
+        aud = librosa.effects.time_stretch(aud, rate=dur / (limite - 0.02)); dur = len(aud) / SR_OUT
+    o = ouv(aud, SR_OUT); s = max(semelhanca(a.texto, o), semelhanca(a.ouvido_alvo, o) if a.ouvido_alvo else 0)
     cabe = dur <= limite
+    if a.f0max:
+        f0, v, _ = librosa.pyin(librosa.resample(aud, orig_sr=SR_OUT, target_sr=16000), fmin=60, fmax=500, sr=16000); tom = float(np.nanmedian(f0[v])) if v.any() else 999
+        if tom > a.f0max: print(f'tentativa {t}: tom {tom:.0f} Hz acima de {a.f0max:.0f}; descartada'); continue
     print(f'tentativa {t}: {s:.0%} {dur:.2f}s (limite {limite:.2f}s) {"" if cabe else "NÃO CABE "}→ {o}', flush=True)
     if cabe and (melhor is None or s > melhor[0]): melhor = (s, aud, o)
     if cabe and s >= 0.99: break
-if melhor is None or melhor[0] < 0.95: sys.exit(f'nenhuma tentativa boa o bastante (melhor: {melhor and melhor[0]:.0%}); nada foi alterado')
+if melhor is None or melhor[0] < 0.95: sys.exit(f'nenhuma tentativa boa o bastante (melhor: {(melhor[0] if melhor else 0):.0%}); nada foi alterado')
 s, aud, o = melhor; dur_antes = f["fim"] - f["inicio"]
 y, sr = sf.read(a.cap + '.wav', dtype='float32'); assert sr == SR_OUT
 i0, i1 = int(f['inicio'] * sr), int(f['fim'] * sr)

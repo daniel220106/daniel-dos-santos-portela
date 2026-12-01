@@ -122,8 +122,8 @@
  {
   "personagem": "sonia",
   "texto": "Bem-vindo ao mundo, meu filho.",
-  "ouvido": "Bem-vindo ao mundo, meu filho.  Is entenderus sin tostris.",
-  "semelhanca": 0.75
+  "ouvido": "Bem-vindo ao mundo, meu filho!",
+  "semelhanca": 1.0
  },
  {
   "personagem": "caio",

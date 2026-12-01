@@ -14,7 +14,7 @@
  {
   "personagem": "valdir",
   "texto": "Internet? Funciona mesmo?",
-  "ouvido": "Internet funciona mesmo?",
+  "ouvido": "Internet? Funciona mesmo?",
   "semelhanca": 1.0
  },
  {
@@ -32,8 +32,8 @@
  {
   "personagem": "homem",
   "texto": "Pro senhor, trezentos.",
-  "ouvido": "pro senhor presidente.",
-  "semelhanca": 0.667
+  "ouvido": "para o Senhor 300.",
+  "semelhanca": 1.0
  },
  {
   "personagem": "nena",
