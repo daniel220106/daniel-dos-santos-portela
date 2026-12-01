@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Folha de personagens</title>
+<style>
+@font-face{font-family:Oswald;font-weight:700;src:url(../fontes/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:400;src:url(../fontes/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../fontes/inter-latin-600-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="tela" width="1920" height="1080"></canvas>
+<script src="bonecos.js"></script>
+<script>
+// Folha de personagens do Vídeo 6 ("E se o seu salário DOBRASSE todo dia?"), para aprovação do usuário.
+async function desenhar() {
+  await document.fonts.load('700 40px Oswald'); await document.fonts.load('600 20px Inter'); await document.fonts.load('400 20px Inter');
+  const c = document.getElementById('tela').getContext('2d');
+  c.fillStyle = '#f3ede2'; c.fillRect(0, 0, 1920, 1080);
+  const painel = (x, y, w, h, cor) => { c.fillStyle = cor; c.beginPath(); c.roundRect(x, y, w, h, 26); c.fill(); };
+  const rot = (t, x, y, tam = 26, cor = '#2a2230', peso = 600, fam = 'Inter') => { c.fillStyle = cor; c.font = `${peso} ${tam}px ${fam}`; c.textAlign = 'center'; c.fillText(t, x, y); };
+  c.fillStyle = '#2a2230'; c.font = '700 50px Oswald'; c.textAlign = 'left';
+  c.fillText('FOLHA DE PERSONAGENS · VÍDEO 6', 50, 72);
+  c.font = '400 26px Inter'; c.fillText('"E se o seu salário DOBRASSE todo dia?"  ·  personagens originais do E SE ACONTECER?', 52, 112);
+
+  // Protagonista grande
+  painel(40, 140, 520, 900, '#dff2e6');
+  boneco(c, 300, 930, 1.32, {quem: 'juninho', expr: 'normal', pose: 'aceno'});
+  rot('JUNINHO', 300, 985, 44, '#1d6b42', 700, 'Oswald');
+  rot('24 anos · entregador de app · mora com a mãe', 300, 1020, 21);
+
+  // Expressões
+  painel(590, 140, 1290, 300, '#fff');
+  rot('EXPRESSÕES', 1235, 180, 28, '#2a2230', 700, 'Oswald');
+  const ex = [['normal', 'normal'], ['feliz', 'feliz'], ['choque', 'choque'], ['preocupado', 'preocupado'], ['convencido', 'convencido'], ['panico', 'pânico']];
+  ex.forEach(([e, nome], i) => {
+    const x = 700 + i * 213;
+    c.save(); c.translate(x, 300); c.scale(0.72, 0.72); cabecaBoneco(c, ELENCO.juninho, {expr: e, boca: e === 'choque' ? 0.6 : 0}); c.restore();
+    rot(nome, x, 425, 22);
+  });
+
+  // Evolução ao longo dos dias
+  painel(590, 465, 760, 575, '#fff3d6');
+  rot('A ESCALADA', 970, 505, 28, '#2a2230', 700, 'Oswald');
+  const ev = [
+    ['DIA 1', 'R$ 50', {expr: 'feliz', pose: 'celular', roupa: 'moletom'}],
+    ['DIA 20', 'R$ 26 MILHÕES', {expr: 'convencido', pose: 'bracos_cruzados', roupa: 'terno', oculosEscuros: true}],
+    ['DIA 30', 'R$ 26 BILHÕES', {expr: 'panico', pose: 'maos_cabeca', roupa: 'terno'}],
+  ];
+  ev.forEach(([d, v, op], i) => {
+    const x = 720 + i * 250;
+    boneco(c, x, 960, 0.78, Object.assign({quem: 'juninho'}, op));
+    rot(d, x, 1000, 30, '#2a2230', 700, 'Oswald');
+    rot(v, x, 1030, 22, '#1d6b42', 600);
+  });
+
+  // Elenco de apoio
+  painel(1375, 465, 505, 575, '#e8e2f3');
+  rot('ELENCO DE APOIO', 1627, 505, 28, '#2a2230', 700, 'Oswald');
+  const ap = [['lurdes', 'DONA LURDES', 'a mãe', {expr: 'bravo', pose: 'bracos_cruzados'}],
+              ['tavinho', 'TAVINHO', 'o amigo', {expr: 'feliz', pose: 'aceno', virado: true}],
+              ['gerente', 'SEU MOACIR', 'o gerente', {expr: 'choque', pose: 'lado', boca: 0.5}]];
+  ap.forEach(([q, n, d, op], i) => {
+    const x = 1460 + i * 168;
+    boneco(c, x, 960, 0.6, Object.assign({quem: q}, op));
+    rot(n, x, 1000, 24, '#2a2230', 700, 'Oswald');
+    rot(d, x, 1028, 19);
+  });
+}
+window.desenhar = desenhar;
+</script></body></html>
