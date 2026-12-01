@@ -83,11 +83,11 @@ function gentePortao6(c, T, x0, x1, y, n = 10) {
 
 // ---------- palcos (fundos) ----------
 function cozinha06(c, T, { noite = 0, maquina = 0, escuro = 0 } = {}) {
-  c.fillStyle = noite ? '#6e6a52' : '#f6dc8f'; c.fillRect(0, 0, W, H);
+  c.fillStyle = noite ? '#6e6a52' : '#f6dc8f'; c.fillRect(-800, -600, W + 1600, H + 1200);
   c.fillStyle = noite ? '#5d5a46' : '#efcf74'; for (let x = 0; x < W; x += 120) c.fillRect(x, 0, 60, 600);
-  c.fillStyle = noite ? '#55606b' : '#cfe3ec'; c.fillRect(0, 600, W, 330);
+  c.fillStyle = noite ? '#55606b' : '#cfe3ec'; c.fillRect(-800, 600, W + 1600, 330);
   c.strokeStyle = noite ? 'rgba(0,0,0,0.15)' : 'rgba(80,120,140,0.25)'; c.lineWidth = 3; for (let x = 0; x < W; x += 80) { c.beginPath(); c.moveTo(x, 600); c.lineTo(x, CH6); c.stroke(); } for (let y = 600; y < CH6; y += 80) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
-  c.fillStyle = noite ? '#4a3a32' : '#b9825a'; c.fillRect(0, CH6, W, H - CH6); c.fillStyle = 'rgba(0,0,0,0.12)'; for (let x = 0; x < W; x += 160) c.fillRect(x, CH6, 4, H - CH6);
+  c.fillStyle = noite ? '#4a3a32' : '#b9825a'; c.fillRect(-800, CH6, W + 1600, 900); c.fillStyle = 'rgba(0,0,0,0.12)'; for (let x = 0; x < W; x += 160) c.fillRect(x, CH6, 4, H - CH6);
   janela6(c, 820, 150, 360, 300, noite, T);
   geladeira6(c, 120, CH6, 1);
   fogao6(c, 1480, CH6, 1);
@@ -96,11 +96,11 @@ function cozinha06(c, T, { noite = 0, maquina = 0, escuro = 0 } = {}) {
   // relógio de parede
   c.fillStyle = '#fff'; c.beginPath(); c.arc(1340, 220, 50, 0, 7); c.fill(); c.stroke(); c.lineWidth = 5; c.beginPath(); c.moveTo(1340, 220); c.lineTo(1340 + 30 * Math.sin(T * 0.1), 220 - 30 * Math.cos(T * 0.1)); c.moveTo(1340, 220); c.lineTo(1362, 228); c.stroke();
   if (maquina) { caixa6(c, 1180, CH6 - 170, 240, 170, '#9a6634', 6); maquinaCostura6(c, 1300, CH6 - 170, 0.8); if (maquina === 2) laco6(c, 1300, CH6 - 330, 0.8); }
-  if (noite) { c.fillStyle = 'rgba(10,14,40,0.25)'; c.fillRect(0, 0, W, H); }
-  if (escuro) { c.fillStyle = `rgba(6,8,20,${0.62 * escuro})`; c.fillRect(0, 0, W, H); }
+  if (noite) { c.fillStyle = 'rgba(10,14,40,0.25)'; c.fillRect(-800, -600, W + 1600, H + 1200); }
+  if (escuro) { c.fillStyle = `rgba(6,8,20,${0.62 * escuro})`; c.fillRect(-800, -600, W + 1600, H + 1200); }
 }
 function lanchonete06(c, T) {
-  c.fillStyle = '#e8574a'; c.fillRect(0, 0, W, H);
+  c.fillStyle = '#e8574a'; c.fillRect(-800, -600, W + 1600, H + 1200);
   c.fillStyle = '#fff3e0'; c.fillRect(0, 520, W, 410); c.fillStyle = '#d64236'; for (let x = 0; x < W; x += 80) c.fillRect(x, 520, 40, 40);
   caixa6(c, 560, 90, 800, 300, '#2b2b33', 14, 8);
   texto6(c, 'LANCHONETE DO BAIRRO', 960, 140, 50, '#ffd54a');
@@ -109,28 +109,28 @@ function lanchonete06(c, T) {
   c.fillStyle = '#b5332a'; c.fillRect(0, 760, W, 170); c.strokeStyle = TRACO; c.lineWidth = 6; c.strokeRect(-10, 760, W + 20, 170);
   caixa6(c, -10, 740, W + 20, 34, '#f1f1f1', 4);
   for (const x of [420, 1500]) { caixa6(c, x - 50, 640, 100, 100, '#ffd54a', 50); }
-  c.fillStyle = '#b9825a'; c.fillRect(0, CH6, W, H - CH6);
+  c.fillStyle = '#b9825a'; c.fillRect(-800, CH6, W + 1600, 900);
 }
 function agencia06(c, T) {
-  c.fillStyle = '#dfe9f5'; c.fillRect(0, 0, W, H);
-  c.fillStyle = '#c7d7ea'; c.fillRect(0, 640, W, 290);
+  c.fillStyle = '#dfe9f5'; c.fillRect(-800, -600, W + 1600, H + 1200);
+  c.fillStyle = '#c7d7ea'; c.fillRect(-800, 640, W + 1600, 290);
   caixa6(c, 90, 80, 460, 140, '#1e4f8f', 14, 6); texto6(c, 'BANCO AURORA', 320, 135, 56, '#fff'); texto6(c, 'banco fictício', 320, 190, 24, '#bcd3f0', 400, 'Inter');
   c.fillStyle = '#f5c542'; c.beginPath(); c.arc(1660, 160, 60, Math.PI, 0); c.fill(); c.strokeStyle = TRACO; c.lineWidth = 5; c.stroke();
   for (let i = 0; i < 3; i++) { caixa6(c, 620 + i * 300, 250, 240, 300, '#9cc6ea', 8); c.fillStyle = 'rgba(255,255,255,0.5)'; c.fillRect(640 + i * 300, 270, 30, 260); }
-  c.fillStyle = '#8fa3bf'; c.fillRect(0, CH6, W, H - CH6);
+  c.fillStyle = '#8fa3bf'; c.fillRect(-800, CH6, W + 1600, 900);
   // senhas
   caixa6(c, 1560, 300, 220, 120, '#14171f', 10); texto6(c, 'SENHA', 1670, 335, 26, '#ff6b5a'); texto6(c, '042', 1670, 385, 50, '#ff6b5a');
 }
 function mesaGerente06(c, x = 1300) {
-  caixa6(c, x - 330, CH6 - 250, 660, 40, '#7c5a3a', 8);
-  caixa6(c, x - 300, CH6 - 212, 600, 212, '#94704c', 4);
-  caixa6(c, x + 60, CH6 - 400, 200, 140, '#222', 8); c.fillStyle = '#7fd0ff'; c.fillRect(x + 72, CH6 - 388, 176, 112); c.fillStyle = '#222'; c.fillRect(x + 150, CH6 - 262, 20, 14);
-  c.fillStyle = '#e9e4d8'; c.save(); c.translate(x - 160, CH6 - 262); c.rotate(-0.1); c.fillRect(-60, -6, 120, 8); c.fillRect(-56, -14, 120, 8); c.restore();
+  caixa6(c, x - 330, CH6 - 170, 660, 36, '#7c5a3a', 8);
+  caixa6(c, x - 300, CH6 - 136, 600, 136, '#94704c', 4);
+  caixa6(c, x + 150, CH6 - 300, 180, 124, '#222', 8); c.fillStyle = '#7fd0ff'; c.fillRect(x + 162, CH6 - 288, 156, 98); c.fillStyle = '#222'; c.fillRect(x + 230, CH6 - 176, 20, 8);
+  c.fillStyle = '#e9e4d8'; c.save(); c.translate(x - 160, CH6 - 180); c.rotate(-0.1); c.fillRect(-60, -6, 120, 8); c.fillRect(-56, -14, 120, 8); c.restore();
 }
 function rua06(c, T, { noite = 0, gente = 0, carro = 0, portao = 1 } = {}) {
-  c.fillStyle = noite ? '#1a2142' : '#8fd3f4'; c.fillRect(0, 0, W, H);
+  c.fillStyle = noite ? '#1a2142' : '#8fd3f4'; c.fillRect(-800, -600, W + 1600, H + 1200);
   if (!noite) { c.fillStyle = '#ffe17a'; c.beginPath(); c.arc(1700, 140, 70, 0, 7); c.fill(); }
-  const casas = [['#f2a65a', 0, 300], ['#7fc6a4', 340, 360], ['#e8697a', 720, 320], ['#f6d365', 1060, 380], ['#8aa6e0', 1460, 470]];
+  const casas = [['#e8697a', -700, 340], ['#7fc6a4', -360, 360], ['#f2a65a', 0, 300], ['#7fc6a4', 340, 360], ['#e8697a', 720, 320], ['#f6d365', 1060, 380], ['#8aa6e0', 1460, 470], ['#f2a65a', 1930, 360], ['#7fc6a4', 2290, 400]];
   for (const [cor, x, w] of casas) {
     caixa6(c, x, 300, w, 620, noite ? shade(cor, -0.45) : cor, 0, 6);
     c.fillStyle = noite ? '#ffd77a' : '#cbe9f7'; c.strokeStyle = TRACO; c.lineWidth = 5; c.beginPath(); c.rect(x + 40, 380, 90, 90); c.fill(); c.stroke(); c.beginPath(); c.rect(x + w - 130, 380, 90, 90); c.fill(); c.stroke();
@@ -140,11 +140,11 @@ function rua06(c, T, { noite = 0, gente = 0, carro = 0, portao = 1 } = {}) {
   c.strokeStyle = '#2a2a2a'; c.lineWidth = 4; for (let i = 0; i < 3; i++) { c.beginPath(); c.moveTo(0, 220 + i * 18); c.quadraticCurveTo(W / 2, 270 + i * 18, W, 210 + i * 18); c.stroke(); }
   c.fillStyle = '#6b6b70'; c.fillRect(1330, 160, 22, 770);
   if (portao) { caixa6(c, 760, 640, 260, 290, '#2f6fbf', 4, 6); c.strokeStyle = TRACO; c.lineWidth = 5; for (let x = 790; x < 1010; x += 34) { c.beginPath(); c.moveTo(x, 650); c.lineTo(x, 920); c.stroke(); } texto6(c, '127', 890, 610, 36, noite ? '#fff' : TRACO); }
-  c.fillStyle = '#bdb6aa'; c.fillRect(0, 920, W, 40); c.fillStyle = '#5a5a62'; c.fillRect(0, 960, W, 120);
+  c.fillStyle = '#bdb6aa'; c.fillRect(-800, 920, W + 1600, 40); c.fillStyle = '#5a5a62'; c.fillRect(-800, 960, W + 1600, 900);
   c.fillStyle = '#e8e2c8'; for (let x = 0; x < W; x += 200) c.fillRect(x + 40, 1015, 100, 10);
   if (carro) carroImportado6(c, 1500, 1050, 1.0, -1);
   if (gente) gentePortao6(c, T, 600, 1200, 930, 12);
-  if (noite) { c.fillStyle = 'rgba(8,12,40,0.3)'; c.fillRect(0, 0, W, H); }
+  if (noite) { c.fillStyle = 'rgba(8,12,40,0.3)'; c.fillRect(-800, -600, W + 1600, H + 1200); }
 }
 function campinho06(c, T, { heli = 1, pousado = 1 } = {}) {
   c.fillStyle = '#9fd8f5'; c.fillRect(0, 0, W, H);
@@ -157,6 +157,7 @@ function campinho06(c, T, { heli = 1, pousado = 1 } = {}) {
 function hamburgueria06(c, T, { aberta = 1 } = {}) {
   rua06(c, T, { portao: 0 });
   caixa6(c, 560, 380, 800, 550, '#2b2b33', 6, 8);
+  if (!aberta) { c.fillStyle = '#9aa0a8'; c.fillRect(580, 400, 760, 520); c.strokeStyle = '#6b7078'; c.lineWidth = 4; for (let y = 410; y < 920; y += 26) { c.beginPath(); c.moveTo(580, y); c.lineTo(1340, y); c.stroke(); } caixa6(c, 760, 560, 400, 130, '#fff', 8, 5); texto6(c, 'ALUGA-SE', 960, 625, 80, '#d7262e'); return; }
   caixa6(c, 520, 300, 880, 130, '#f2a321', 16, 8); texto6(c, 'TAVINHO BURGER', 960, 368, 80, TRACO);
   caixa6(c, 620, 480, 680, 300, '#fff3d6', 10, 6);
   texto6(c, 'LANCHE DO DIA:', 960, 540, 44, '#d7262e'); texto6(c, '"DOBROU"', 960, 620, 92, TRACO); texto6(c, '2 hambúrgueres, 2 queijos... e dobra a batata', 960, 710, 30, TRACO, 400, 'Inter');
@@ -284,8 +285,8 @@ function tv06(c, T, titulo, sub) {
   boneco(c, 640, 900, 0.95, { quem: ELENCO.reporter, expr: 'normal', pose: 'lado', boca: fala('reporter', T) });
   caixa6(c, 1000, 240, 640, 380, '#fff', 12, 6); c.save(); c.translate(1320, 600); c.scale(0.55, 0.55); boneco(c, 0, 0, 1, { quem: 'juninho', expr: 'feliz', pose: 'celular', roupa: 'moletom' }); c.restore();
   texto6(c, '?', 1560, 330, 120, '#d7262e');
-  c.fillStyle = '#d7262e'; c.fillRect(190, 760, 1540, 100); texto6(c, titulo, 960, 810, 54, '#fff');
-  c.fillStyle = '#111'; c.fillRect(190, 860, 1540, 60); texto6(c, sub, 960, 890, 30, '#ffd54a', 600, 'Inter');
+  c.fillStyle = '#d7262e'; c.fillRect(190, 660, 1540, 100); texto6(c, titulo, 960, 710, 54, '#fff');
+  c.fillStyle = '#111'; c.fillRect(190, 760, 1540, 60); texto6(c, sub, 960, 790, 30, '#ffd54a', 600, 'Inter');
   texto6(c, 'TV FICTÍCIA · SIMULAÇÃO', 380, 170, 28, '#fff', 600, 'Inter');
   c.restore();
 }
@@ -294,10 +295,10 @@ function graficoPIB06(c, T, t0) {
   texto6(c, 'SE ELE CONTINUASSE…', 960, 120, 72, '#fff');
   const barras = [['PIB DO BRASIL EM 2024\n(o ano inteiro)', 11.7, '#4b8bd6', 'R$ 11,7 TRILHÕES'], ['JUNINHO NO DIA 39\n(um dia só)', 13.74, '#2fb36b', 'R$ 13,7 TRILHÕES']];
   barras.forEach(([n, v, cor, rot], i) => {
-    const a = easeOut(sstep(0.3 + i * 1.2, 1.6 + i * 1.2, t)), hh = 620 * v / 14 * a, x = 620 + i * 520;
-    caixa6(c, x - 150, 940 - hh, 300, hh, cor, 10, 6);
-    if (a > 0.9) texto6(c, rot, x, 900 - hh, 44, '#fff');
-    n.split('\n').forEach((l, j) => texto6(c, l, x, 990 + j * 40, j ? 28 : 34, j ? '#bcd' : '#fff', j ? 400 : 700, j ? 'Inter' : 'Oswald'));
+    const a = easeOut(sstep(0.3 + i * 1.2, 1.6 + i * 1.2, t)), hh = 520 * v / 14 * a, x = 620 + i * 520;
+    caixa6(c, x - 150, 800 - hh, 300, hh, cor, 10, 6);
+    if (a > 0.9) texto6(c, rot, x, 760 - hh, 44, '#fff');
+    n.split('\n').forEach((l, j) => texto6(c, l, x, 845 + j * 40, j ? 28 : 34, j ? '#bcd' : '#fff', j ? 400 : 700, j ? 'Inter' : 'Oswald'));
   });
   texto6(c, 'Fonte do PIB: IBGE', 1700, 1050, 22, 'rgba(255,255,255,0.6)', 400, 'Inter');
 }
@@ -316,4 +317,11 @@ function chuvaDinheiro06(c, T, n = 30) {
     const x = (hash(i) * W + Math.sin(T + i) * 40), y = ((T * (120 + hash(i * 5) * 140) + hash(i * 9) * H) % (H + 200)) - 100;
     c.save(); c.translate(x, y); c.rotate(Math.sin(T * 2 + i) * 0.6); caixa6(c, -50, -24, 100, 48, '#7cc98a', 4, 3); c.fillStyle = '#2f7a44'; c.beginPath(); c.arc(0, 0, 12, 0, 7); c.fill(); c.restore();
   }
+}
+
+function cenaMoto06(c, T, { noite = 0, expr = 'feliz' } = {}) {
+  rua06(c, T, { noite, portao: 1 });
+  moto(c, 1120, 960, 1.15, -1, { rodaGira: 0 });
+  boneco(c, 760, 960, 0.85, { quem: 'juninho', expr, pose: 'lado', roupa: 'moletom', virado: false, olhar: [0.6, 0],
+    naMao: (c, xd, yd) => { c.fillStyle = '#1f3a5a'; c.strokeStyle = TRACO; c.lineWidth = 5; c.beginPath(); c.arc(xd + 20, yd - 10, 48, Math.PI, 0); c.lineTo(xd + 68, yd + 18); c.lineTo(xd - 28, yd + 18); c.closePath(); c.fill(); c.stroke(); c.fillStyle = 'rgba(160,200,230,0.8)'; c.fillRect(xd + 26, yd - 22, 38, 22); } });
 }

@@ -1,7 +1,7 @@
 // E SE ACONTECER? — Vídeo 6: "E se o seu salário DOBRASSE todo dia?". Direção das tomadas.
 // Elenco novo de cabeça redonda (bonecos.js + atores06.js). As falas são achadas pelo começo do texto (K).
 const CH = 930;
-const PALCO = (fundo, atores, extra = {}) => ({ fundo, chao: CH, atores, luz: LUZ_CASA, ...extra });
+const PALCO = (fundo, atores, extra = {}) => ({ fundo, chao: CH, atores, luz: LUZ_CASA, aberto: [1.0, 960, 540], ...extra });
 const K = (q, s) => { const i = q.f.findIndex(f => f.texto.startsWith(s)); if (i < 0) throw new Error(`cap ${q.cap}: fala não encontrada: ${s}`); return i; };
 const LK = (q, s, d = 0) => q.L(K(q, s)) + d;
 const ver = (z, x, y, P, dz = 0.01) => tom(z, x, y, (c, T) => desenhaPalco(c, T, P), dz);
@@ -141,7 +141,7 @@ DIR[5] = q => {
   return [
     [q.a, DEP(819200, 'Dia quinze')],
     [LK(q, 'E foi nesse dia'), CEL({ tipo: 'video', views: 100000, fundo: ['#8d6ac9', '#6b4fa8'] })],
-    [LK(q, 'Juninho, apaga'), ver(1.0, 960, 540, R)],
+    [LK(q, 'Tavinho, apaga'), ver(1.0, 960, 540, R)],
     ...cobertura(q, K(q, 'Já tem cinquenta'), K(q, 'Cem mil'), R, { abre: false }),
     [LK(q, 'Em poucas horas'), tom(1.0, 960, 540, (c, T) => rua06(c, T, { gente: 1 }), 0.02)],
     [LK(q, 'Juninho, meu querido'), ver(1.0, 960, 540, V)],
@@ -162,7 +162,7 @@ DIR[6] = q => {
   const C2 = COZ({ lurdes: { x: 620, dir: 1, repouso: 'preocupado' }, juninho: { x: 1060, dir: -1, ...J_TERNO } }, { maquina: 1, noite: 1 });
   return [
     [q.a, DEP(6553600, 'Dia dezoito')],
-    [LK(q, 'O Juninho largou'), tom(1.0, 960, 540, (c, T) => { rua06(c, T, {}); moto(c, 900, 1000, 1.0, 1); texto6(c, 'VENDE-SE', 900, 760, 50, '#d7262e'); }, 0.02)],
+    [LK(q, 'O Juninho largou'), tom(1.0, 960, 540, (c, T) => { rua06(c, T, {}); moto(c, 1000, 960, 1.15, -1); caixa6(c, 880, 700, 240, 80, '#fff', 8, 5); texto6(c, 'VENDE-SE', 1000, 742, 50, '#d7262e'); }, 0.02)],
     [LK(q, 'Mãe, olha. Terno'), ver(1.0, 960, 540, C)],
     ...cobertura(q, K(q, 'Tá parecendo cantor'), K(q, 'Então é um cantor'), C, { abre: false }),
     [LK(q, 'No dia dezenove'), tom(1.0, 960, 540, (c, T) => rua06(c, T, { carro: 1 }), 0.02)],
@@ -215,7 +215,7 @@ DIR[9] = q => {
   const C = COZ({ lurdes: { x: 500, dir: 1 }, tavinho: { x: 820, dir: 1 }, juninho: { x: 1140, dir: -1, ...J_MOL }, moacir: { x: 1460, dir: -1 } }, { maquina: 1, noite: 1 });
   return [
     [q.a, DEP(3355443200, 'Dia vinte e sete')],
-    [LK(q, 'Naquela noite'), tom(1.3, 820, 560, (c, T, t0) => { rua06(c, T, { noite: 1 }); moto(c, 760, 990, 1.0, 1, { rodaGira: T * 12 }); boneco(c, 720, 1000, 0.75, { quem: 'juninho', expr: 'preocupado', pose: 'lado', roupa: 'moletom' }); capacete(c, 735, 690, 0.9); }, 0.01)],
+    [LK(q, 'Naquela noite'), tom(1.0, 960, 540, (c, T) => cenaMoto06(c, T, { noite: 1, expr: 'preocupado' }), 0.02)],
     [LK(q, 'Tavinho.'), ver(1.0, 960, 540, R)],
     ...cobertura(q, K(q, 'Olha só'), K(q, 'Então você fica'), R, { abre: false }),
     ...cobertura(q, K(q, 'Com o meu nome'), K(q, 'Com o seu nome'), R2, { abre: false }),
@@ -256,7 +256,7 @@ DIR[11] = q => {
     [LK(q, 'Com a ajuda de contadores'), tom(1.0, 960, 540, (c, T) => { rua06(c, T, {}); caixa6(c, 1080, 520, 420, 120, '#fff', 14, 6); texto6(c, 'POSTO DE SAÚDE', 1290, 580, 50, '#1d6b42'); caixa6(c, 360, 520, 360, 120, '#fff', 14, 6); texto6(c, 'ESCOLA', 540, 580, 54, '#1e4f8f'); }, 0.02)],
     [LK(q, 'A hamburgueria do Tavinho'), ver(1.0, 960, 540, H)],
     ...cobertura(q, K(q, 'E o lanche do dia'), K(q, 'Tem sim'), H, { abre: false }),
-    [LK(q, 'E o Juninho? Às vezes'), tom(1.3, 820, 560, (c, T) => { rua06(c, T, {}); moto(c, 760, 990, 1.0, 1, { rodaGira: T * 12 }); boneco(c, 720, 1000, 0.75, { quem: 'juninho', expr: 'feliz', pose: 'lado', roupa: 'moletom' }); capacete(c, 735, 690, 0.9); }, 0.01)],
+    [LK(q, 'E o Juninho? Às vezes'), tom(1.0, 960, 540, (c, T) => cenaMoto06(c, T, { expr: 'feliz' }), 0.02)],
     [LK(q, 'Esta foi uma simulação'), tom(1.0, 960, 540, (c, T) => { fundoCor6(c, T, '#1e2a4a', '#162039'); texto6(c, 'SIMULAÇÃO', 960, 420, 150, '#fff'); texto6(c, 'cenário hipotético e fictício', 960, 560, 54, '#ffd54a'); }, 0.01, 0.4)],
     [LK(q, 'Mas o crescimento exponencial'), tom(1.0, 960, 540, (c, T, t0) => graficoExp06(c, T, t0), 0.004, 0.3)],
     [LK(q, 'Desconfie de qualquer'), tom(1.0, 960, 540, (c, T) => { fundoCor6(c, T, '#c23b3b', '#8f2a2a'); texto6(c, 'DINHEIRO FÁCIL? DESCONFIE.', 960, 380, 90, '#fff'); texto6(c, 'SENHA É SÓ SUA.', 960, 540, 90, '#ffd54a'); }, 0.01, 0.4)],
