@@ -1,0 +1,158 @@
+[
+ {
+  "personagem": "valdir",
+  "texto": "Dona Nena! Dona Nena, compra iodo! Tá saindo radiação daquele troço!",
+  "ouvido": "Dona Nena, Dona Nena, compra iodo, tá saindo radiação daquele troço.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Radiação, Valdir? Quem disse?",
+  "ouvido": "Radiação, Valdir, quem disse?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Um médico. No vídeo ele tava de jaleco.",
+  "ouvido": "um médico. No vídeo, ele tava de jaleco.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Jaleco eu também tenho. Uso pra fazer salgado.",
+  "ouvido": "Jaleco eu também tenho, uso para fazer salgado.",
+  "semelhanca": 0.875
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Mas a farmácia já tá com fila na porta.",
+  "ouvido": "mas a farmácia já está com fila na porta.",
+  "semelhanca": 0.889
+ },
+ {
+  "personagem": "nena",
+  "texto": "Caio, será que é verdade?",
+  "ouvido": "Caio, será que é verdade?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Vó, a senhora toma remédio de pressão, de tireoide e de colesterol. Não toma nada sem perguntar.",
+  "ouvido": "Vó, a senhora toma remédio de pressão, de tireoide e de colesterol.  Não toma nada sem perguntar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No segundo dia, outro boato tomou conta da cidade. Dizia que o objeto soltava radiação e que todos deviam tomar comprimidos de iodo.",
+  "ouvido": "No segundo dia, outro boato tomou conta da cidade.  Dizia que o objeto soltava radiação e que todos deviam tomar comprimidos de iodo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "As farmácias tiveram filas. E as unidades de saúde começaram a receber gente que tinha tomado remédio por conta própria.",
+  "ouvido": "As farmácias tiveram filas, e as unidades de saúde começaram a receber gente que tinha tomado remédio por conta própria.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Dona Nena? O que a senhora tá fazendo aqui?",
+  "ouvido": "Dona Nena? O que a senhora tá fazendo aqui?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Vim perguntar se eu tomo esse comprimido de iodo, Sônia.",
+  "ouvido": "Vim perguntar se eu tomo esse comprimido de iodo, Sônia.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "A senhora já tomou?",
+  "ouvido": "A senhora já tomou?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Ainda não. O Caio não deixou.",
+  "ouvido": "Ainda não.  O Caio não deixou.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Graças a Deus. Hoje eu já atendi seis pessoas passando mal por causa disso.",
+  "ouvido": "graças a Deus. Hoje eu já atendi 6 pessoas passando mal por causa disso.",
+  "semelhanca": 0.929
+ },
+ {
+  "personagem": "caio",
+  "texto": "Mas tem radiação ou não tem?",
+  "ouvido": "Mas tem radiação ou não tem?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "A Defesa Civil mediu a cidade inteira ontem e hoje. Tá tudo normal.",
+  "ouvido": "A defesa civil mediu a cidade inteira ontem e hoje.  Tá tudo normal.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "E esse comprimido não é vitamina. Só se toma quando a autoridade de saúde manda, na dose certa.",
+  "ouvido": "E esse comprimido não é vitamina, só se toma quando a autoridade de saúde manda na  dose certa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Pra quem tem problema de tireoide, como a sua avó, pode fazer muito mal.",
+  "ouvido": "pra quem tem problema de tireoide, como a sua avó, pode fazer muito mal.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Ai, minha Nossa Senhora. E eu quase tomei.",
+  "ouvido": "Ai, minha Nossa Senhora, e eu quase tomei.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Nesta simulação, as medições oficiais não encontraram nenhuma radiação acima do normal.",
+  "ouvido": "Nesta simulação, as medições oficiais não encontraram nenhuma radiação acima do normal.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Mas o boato fez estrago de verdade. Gente com dor de barriga, enjoo e pressão alterada.",
+  "ouvido": "Mas o boato fez estrago de verdade.  Gente com dor de barrida, enjoo e pressão alterada.",
+  "semelhanca": 0.938
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Remédio, mesmo o que parece inofensivo, só com orientação de um profissional de saúde.",
+  "ouvido": "Remédio, mesmo que parece inofensivo, só com orientação de um profissional de saúde.",
+  "semelhanca": 0.963
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Dona Nena, e aí? Tomou o iodo?",
+  "ouvido": "Dona Nena, e aí, tomou o iodo?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Não tomei, e você também não vai tomar. Me dá essa caixa aqui.",
+  "ouvido": "Não tomei e você também não vai tomar. Me dá essa caixa aqui.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Eu paguei oitenta reais nessa caixa!",
+  "ouvido": "Eu paguei 80 reais nessa caixa.",
+  "semelhanca": 0.833
+ },
+ {
+  "personagem": "nena",
+  "texto": "Então aprendeu uma lição de oitenta reais.",
+  "ouvido": "Então, aprendeu uma lição de R$ 80,00.",
+  "semelhanca": 0.667
+ }
+]
