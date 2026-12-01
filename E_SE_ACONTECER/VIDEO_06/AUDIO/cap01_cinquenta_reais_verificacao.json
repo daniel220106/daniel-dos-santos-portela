@@ -1,0 +1,140 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Zona Leste de São Paulo. Segunda-feira, seis e meia da manhã.",
+  "ouvido": "zona leste de São Paulo, segunda-feira, seis e meia da manhã.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "O Juninho tinha vinte e quatro anos, uma moto financiada e um aplicativo de entregas no celular.",
+  "ouvido": "O Juninho tinha 24 anos, uma moto financiada e um aplicativo de entregas no celular.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Juninho, o café tá na mesa. E a conta de luz tá na geladeira.",
+  "ouvido": "Juninho, o café tá na mesa, e a conta de luz tá na geladeira.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Eu vi, mãe. Sexta eu pago.",
+  "ouvido": "Eu vi, mãe.  Sexta eu pago.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Sexta já venceu duas vezes.",
+  "ouvido": "Sexta já venceu duas vezes.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Foi aí que o celular vibrou.",
+  "ouvido": "Foi aí que o celular vibrou.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Ué. Mensagem sem número.",
+  "ouvido": "mensagem sem número.",
+  "semelhanca": 0.857
+ },
+ {
+  "personagem": "juninho",
+  "texto": "A partir de hoje, o que você ganha por dia vai dobrar. Todo dia. Durante trinta dias.",
+  "ouvido": "A partir de hoje, o que você ganha por dia vai dobrar, todo dia, durante 30 dias.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "É golpe. Apaga isso.",
+  "ouvido": "É golpe? Apaga isso.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Não tem link, mãe. Não pede nada.",
+  "ouvido": "Não tem link, mãe.  Não pede nada.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Ainda. Golpe bom não pede nada no primeiro dia.",
+  "ouvido": "Ainda, golpe bom não pede nada no primeiro dia.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Naquele dia, o Juninho fez as entregas de sempre. E, às onze da noite, caíram cinquenta reais a mais na conta dele.",
+  "ouvido": "Naquele dia o Juninho fez as entregas de sempre, e às 11 da noite caíram 50 reais a mais  na conta dele.",
+  "semelhanca": 0.909
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Cinquenta reais. Remetente, Dia um.",
+  "ouvido": "50 reais, remetente dia 1.",
+  "semelhanca": 0.8
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Cinquenta conto? Isso aí é o que você tira num dia ruim.",
+  "ouvido": "50 conto?  Isso aí é o que você tira num dia ruim?",
+  "semelhanca": 0.917
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mas o aplicativo já tinha me pagado. Esse veio a mais.",
+  "ouvido": "Mas o aplicativo já tinha me pagado.  Esse veio a mais?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Então tá. Amanhã vem cem e depois de amanhã vem duzentos.",
+  "ouvido": "Então tá, amanhã vem 100 e depois de amanhã vem 200.",
+  "semelhanca": 0.909
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Foi o que a mensagem disse.",
+  "ouvido": "Foi o que a mensagem disse.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Juninho, ninguém dobra o salário de ninguém. Nem uma vez.",
+  "ouvido": "Juninho, ninguém dobra o salário de ninguém.",
+  "semelhanca": 0.824
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No segundo dia, caíram cem reais. No terceiro, duzentos.",
+  "ouvido": "No segundo dia, caíram R$100,00. No terceiro, R$200,00.",
+  "semelhanca": 0.667
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Tavinho. Caiu.",
+  "ouvido": "Tavinho caiu.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Duzentos?",
+  "ouvido": "duzentos.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Duzentos. Certinho.",
+  "ouvido": "200, certinho.",
+  "semelhanca": 0.5
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Tá. Isso aí paga uma pizza e meia. Me chama quando der pra comprar uma moto.",
+  "ouvido": "Tá, isso aí paga uma pizza e meia.  Me chama quando der pra comprar uma moto.",
+  "semelhanca": 1.0
+ }
+]
