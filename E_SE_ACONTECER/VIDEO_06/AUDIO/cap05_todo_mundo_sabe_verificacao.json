@@ -1,0 +1,146 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Dia quinze. Oitocentos e dezenove mil reais.",
+  "ouvido": "Dia 15, 819 mil reais.",
+  "semelhanca": 0.5
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E foi nesse dia que o Tavinho postou um vídeo.",
+  "ouvido": "E foi nesse dia que o Tavinho postou um vídeo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Galera, esse aqui é o meu parceiro Juninho. O salário dele dobra todo dia. Não é piada!",
+  "ouvido": "Galera, esse aqui é o meu parceiro Juninho, o salário dele dobra todo dia.  Não é piada?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Tavinho, apaga isso!",
+  "ouvido": "Tavinho! Apaga isso!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Já tem cinquenta mil visualizações.",
+  "ouvido": "já tem 50 mil visualizações.",
+  "semelhanca": 0.8
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Apaga!",
+  "ouvido": "Apaga!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Cem mil.",
+  "ouvido": "100 mil.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Em poucas horas, o Juninho tinha primos que ele nem conhecia.",
+  "ouvido": "Em poucas horas o Juninho tinha primos que ele nem conhecia.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "vizinha",
+  "texto": "Juninho, meu querido! Lembra de mim? Eu trocava a sua fralda!",
+  "ouvido": "Juninho, meu querido, lembra de mim?  Eu trocava a sua fralda.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "A senhora mudou pra cá no ano passado.",
+  "ouvido": "A senhora mudou para cá no ano passado.",
+  "semelhanca": 0.875
+ },
+ {
+  "personagem": "vizinha",
+  "texto": "Mas a fralda eu trocava antes. Escuta, o meu sobrinho tem um projeto.",
+  "ouvido": "Mas a fralda eu trocava antes.  Escuta, o meu sobrinho tem um projeto.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No dia dezesseis, o celular tocou de novo.",
+  "ouvido": "No dia 16, o celular tocou de novo.",
+  "semelhanca": 0.875
+ },
+ {
+  "personagem": "golpista",
+  "texto": "Senhor Juninho? Aqui é da central de segurança do seu banco. Detectamos uma invasão na sua conta.",
+  "ouvido": "Senhor Juninho, aqui é da central de segurança do seu banco, detectamos uma invasão na sua conta.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "De novo? O Seu Moacir sabe disso?",
+  "ouvido": "De novo? O seu Moacir sabe disso?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "golpista",
+  "texto": "Para proteger o seu dinheiro, eu preciso que o senhor confirme a sua senha e o código que vai chegar por mensagem.",
+  "ouvido": "Para proteger o seu dinheiro, eu preciso que o senhor confirme a sua senha e o código que vai chegar por mensagem.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "A minha senha?",
+  "ouvido": "a minha senha.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Desliga esse telefone, Juninho.",
+  "ouvido": "Desliga esse telefone. Juninho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mas e se for verdade, mãe?",
+  "ouvido": "Mas e se for verdade, mãe?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Banco não pede senha. Nunca. Desliga e liga você pro número que tá atrás do cartão.",
+  "ouvido": "Banco não pede senha. Nunca. Desliga e liga você para o número que está atrás do cartão.",
+  "semelhanca": 0.848
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Ele desligou e ligou para o número oficial do banco, impresso no cartão. Não havia invasão nenhuma.",
+  "ouvido": "Ele desligou e ligou para o número oficial do banco, impresso no cartão.  Não havia invasão nenhuma.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Quem fica conhecido por ter dinheiro vira alvo de golpe. E o golpista muitas vezes já sabe o nome, o banco e até o bairro da vítima.",
+  "ouvido": "Quem fica conhecido por ter dinheiro vira alvo de golpe.  E o golpista muitas vezes já sabe o nome, o banco e até o bairro da vítima.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, como a senhora sabia?",
+  "ouvido": "Mãe, como a senhora sabia?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Porque a sua tia Neide caiu nesse mesmo golpe.",
+  "ouvido": "porque a sua tia Neide caiu nesse mesmo golpe.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No dia dezessete, o Juninho recebeu três milhões e duzentos mil reais. E ainda não sabia o que fazer com eles.",
+  "ouvido": "No dia 17, o Juninho recebeu R$ 3.200.000 e ainda não sabia o que fazer com eles.",
+  "semelhanca": 0.75
+ }
+]
