@@ -1,0 +1,188 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "No sétimo dia, o Caio voltou a trabalhar. Só que do jeito antigo.",
+  "ouvido": "No sétimo dia, o Caio voltou a trabalhar, só que do jeito antigo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Olha aqui. Pedido escrito no papel. Endereço, quantidade e nome.",
+  "ouvido": "Olha aqui, pedido escrito no papel, endereço, quantidade e nome.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "E como eu acho o endereço sem mapa?",
+  "ouvido": "E como eu acho o endereço sem mapa?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Perguntando. E olhando o número na parede.",
+  "ouvido": "perguntando e olhando o número na parede",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Tião, eu não sei andar no meu próprio bairro sem o celular.",
+  "ouvido": "Tião, eu não sei andar no meu próprio bairro sem o celular.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Então hoje tu vai conhecer o teu bairro.",
+  "ouvido": "Então hoje tu vai conhecer o teu bairro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "A primeira entrega levou quarenta minutos. Para um endereço a três ruas de distância.",
+  "ouvido": "A primeira entrega levou 40 minutos para um endereço a três ruas de distância.",
+  "semelhanca": 0.9285714285714286
+ },
+ {
+  "personagem": "caio",
+  "texto": "Moço, a Rua das Flores é pra que lado?",
+  "ouvido": "Moço, a rua das flores é pra que lado?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Rua das Flores? Tu tá nela, rapaz.",
+  "ouvido": "Rua das Flores? Tu tá nela, rapaz?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Tô?",
+  "ouvido": "Tô.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Olha a placa ali em cima.",
+  "ouvido": "Olha a placa ali em cima.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Eu nunca olhei pra cima nesse bairro.",
+  "ouvido": "Eu nunca olhei pra cima nesse bairro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Moço? Entrega de gelo. Rua das Flores, cento e doze.",
+  "ouvido": "Moço, entrega de gelo, rua das flores, sempre 12.",
+  "semelhanca": 0.8421052631578947
+ },
+ {
+  "personagem": "cliente",
+  "texto": "Aqui é a Rua das Flores, cento e vinte.",
+  "ouvido": "Aqui é a Rua das Flores, 120.",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "caio",
+  "texto": "E o cento e doze?",
+  "ouvido": "E o 112?",
+  "semelhanca": 0.5
+ },
+ {
+  "personagem": "cliente",
+  "texto": "Tu passou. Volta três casas.",
+  "ouvido": "Tu passou. Volta três casas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Valeu!",
+  "ouvido": "Valeu!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "cliente",
+  "texto": "Ô, moço! Avaliação de cinco estrelas!",
+  "ouvido": "O moço, avaliação de cinco estrelas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Como é que é?",
+  "ouvido": "Como é que é?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "cliente",
+  "texto": "Tô brincando. Toma aqui, dois reais pra ti.",
+  "ouvido": "Tô brincando. Toma aqui, dois reais pra ti.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Sem os aplicativos, o trabalho de muita gente voltaria a depender de pedidos anotados, de dinheiro em espécie e da confiança entre vizinhos.",
+  "ouvido": "Sem os aplicativos, o trabalho de muita gente voltaria a depender de pedidos anotados, de  dinheiro em espécie e da confiança entre vizinhos.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "E aí, quantas entregas?",
+  "ouvido": "E aí, quantas entregas!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Onze. E ninguém me deu nota.",
+  "ouvido": "e ninguém me deu nota.",
+  "semelhanca": 0.909
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Melhor assim. Nota é coisa de aplicativo. Aqui é palavra.",
+  "ouvido": "Melhor assim, nota é coisa de aplicativo, aqui é palavra.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Caio! Me vê dois sacos de gelo.",
+  "ouvido": "Caio, me vê dois sacos de gelo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Pra quê, Seu Valdir?",
+  "ouvido": "Pra que? Seu Valdir?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Pra cerveja.",
+  "ouvido": "pra cerveja.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "O senhor tem dinheiro?",
+  "ouvido": "O senhor tem dinheiro?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Anota no caderno do fiado.",
+  "ouvido": "Anota no caderno do fiado.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Seu Valdir, o senhor tá no caderno desde terça.",
+  "ouvido": "Seu Valdir, o senhor tá no caderno desde terça.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Então anota na página de trás.",
+  "ouvido": "Então, anota na página de trás.",
+  "semelhanca": 1.0
+ }
+]
