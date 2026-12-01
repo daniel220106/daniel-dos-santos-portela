@@ -1,0 +1,56 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Esta foi uma simulação. Uma queda total e permanente da internet no mundo inteiro é considerada extremamente improvável.",
+  "ouvido": "Esta foi uma simulação.  Uma queda total e permanente da internet no mundo inteiro é considerada extremamente  improvável.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Mas quedas de internet, de energia e de sistemas de pagamento acontecem de verdade. Às vezes por horas, às vezes por dias.",
+  "ouvido": "Mas quedas de internet, de energia e de sistemas de pagamento acontecem de verdade.  Às vezes por horas, às vezes por dias.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E as lições deste prédio valem para qualquer uma delas.",
+  "ouvido": "E as lições deste prédio valem para qualquer uma delas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Ter um pouco de dinheiro em espécie guardado em casa.",
+  "ouvido": "ter um pouco de dinheiro em espécie guardado em casa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Um rádio a pilha, para ouvir os avisos oficiais.",
+  "ouvido": "um rádio à pilha para ouvir os avisos oficiais.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Os telefones importantes anotados no papel, junto com o nome dos remédios que você toma.",
+  "ouvido": "os telefones importantes anotados no papel, junto com o nome dos remédios que você toma.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Um ponto de encontro combinado com a família.",
+  "ouvido": "um ponto de encontro combinado com a família.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E desconfiar de boatos e de quem pede dinheiro com pressa.",
+  "ouvido": "e desconfiar de boatos e de quem pede dinheiro com pressa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E você? Do que você sentiria mais falta se a internet acabasse amanhã? Conta nos comentários.",
+  "ouvido": "E você?  Do que você sentiria mais falta se a internet acabasse amanhã?  Conta nos comentários.",
+  "semelhanca": 1.0
+ }
+]
