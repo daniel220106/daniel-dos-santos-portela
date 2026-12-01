@@ -1,0 +1,152 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Mas nem todo mundo ouviu o pedido de calma.",
+  "ouvido": "Mas nem todo mundo ouviu o pedido de calma.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Licença! Licença! Esse fardo de água é meu!",
+  "ouvido": "Licença, licença, esse fardo de água é meu.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Dona Zica? Calma, a senhora vai cair.",
+  "ouvido": "Dona Zica, calma, a senhora vai cair.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Caio, pega aquele arroz pra mim. Pega os cinco.",
+  "ouvido": "Caio, pega aquele arroz pra mim. Pega os cinco.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Cinco pacotes de cinco quilos? A senhora mora sozinha.",
+  "ouvido": "cinco pacotes de cinco quilos, a senhora mora sozinha.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "E se eles ficarem um ano aí em cima?",
+  "ouvido": "E se eles ficarem um ano aí em cima?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "E se eles forem embora amanhã?",
+  "ouvido": "E se eles forem embora amanhã?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Aí eu como arroz até o Natal.",
+  "ouvido": "Aí eu como arroz até o Natal.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Em poucas horas, os supermercados da cidade ficaram lotados.",
+  "ouvido": "Em poucas horas os supermercados da cidade ficaram lotados.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Água, arroz, enlatados, pilhas e papel higiênico sumiram das prateleiras.",
+  "ouvido": "Água, arroz, enlatados, pilhas e papel higiênico sumiram das prateleiras.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Não porque faltasse comida no Rio. Mas porque todo mundo resolveu comprar tudo ao mesmo tempo.",
+  "ouvido": "Não porque faltasse comida no rio, mas porque todo mundo resolveu comprar tudo ao mesmo tempo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Caio, acabou o leite.",
+  "ouvido": "Caio, acabou o leite.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Acabou o leite às duas da tarde?",
+  "ouvido": "Acabou o leite às duas da tarde?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "E o pão. E o papel higiênico.",
+  "ouvido": "e o pão e o papel higiênico.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Papel higiênico? Pra quê papel higiênico num disco voador?",
+  "ouvido": "Papel higiênico? Pra que? Papel higiênico num disco voador?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Sei lá, Caio. Tá todo mundo levando.",
+  "ouvido": "Sei lá, Caio. Tá todo mundo levando.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Quando muitas pessoas estocam ao mesmo tempo, quem chega depois fica sem nada. Inclusive quem realmente precisa.",
+  "ouvido": "quando muitas pessoas estocam ao mesmo tempo, quem chega depois fica sem nada, inclusive  quem realmente precisa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "senhora",
+  "texto": "Moço, tem fralda geriátrica ainda?",
+  "ouvido": "Moço, tem fralda geriátrica ainda.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Acho que acabou, senhora.",
+  "ouvido": "Acho que acabou, senhora.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "senhora",
+  "texto": "É pro meu marido. Ele não sai da cama.",
+  "ouvido": "é pro meu marido. Ele não sai da cama.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Eu tenho dois pacotes aqui. Pode levar um.",
+  "ouvido": "Eu tenho dois pacotes aqui, pode levar um.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "senhora",
+  "texto": "Deus te abençoe, minha filha.",
+  "ouvido": "Deus te abençoe, minha filha.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Ai, Caio. Eu peguei sem nem precisar.",
+  "ouvido": "Aí, Caio, eu peguei sem nem precisar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "A senhora pode devolver o resto do arroz também.",
+  "ouvido": "A senhora pode devolver o resto do arroz também.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Não força, Caio.",
+  "ouvido": "Não força, Caio!",
+  "semelhanca": 1.0
+ }
+]
