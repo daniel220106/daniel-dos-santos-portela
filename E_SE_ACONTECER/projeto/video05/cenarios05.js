@@ -31,14 +31,14 @@ function ceuBaia(c, T, { hora = 'dia', ox = 960, oy = 260, os = 1, luz = 0, feix
   c.fillStyle = shade('#2c2f34', esc); c.fillRect(-800, 860, W + 1600, 600);
   if (luz > 0.3) { c.fillStyle = `rgba(220,235,255,${0.25 * luz})`; c.fillRect(-800, -400, W + 1600, 1900); }
 }
-function lajeBaia(c, T, { noite = 1, luz = 0, feixe = 0, ang = 0, zumbido = 0, semOvni = 0, ox = 1180, oy = 200, os = 0.7, hora } = {}) {
+function lajeBaia(c, T, { noite = 1, luz = 0, feixe = 0, ang = 0, zumbido = 0, semOvni = 0, ox = 1180, oy = 200, os = 0.7, hora, fio = 1 } = {}) {
   ceuBaia(c, T, { hora: hora || (noite ? 'noite' : 'dia'), ox, oy, os, luz, feixe, ang, zumbido, semOvni });
   const e = noite ? 0.4 : 1;
   c.fillStyle = shade('#6c6a64', e); c.fillRect(-800, 760, W + 1600, 600);
   c.fillStyle = shade('#55534d', e); c.fillRect(-800, 740, W + 1600, 30);
   c.fillStyle = shade('#4c4b47', e); c.fillRect(-380, 420, 320, 330); c.fillStyle = shade('#3d3c39', e); c.fillRect(-380, 420, 320, 40);
-  c.strokeStyle = shade('#3a3a3a', e); c.lineWidth = 3; c.beginPath(); c.moveTo(-800, 600); c.quadraticCurveTo(400, 640, 2600, 590); c.stroke();
-  if (noite) { c.fillStyle = 'rgba(255,190,110,0.5)'; c.beginPath(); c.arc(220, 610, 7, 0, 7); c.arc(900, 628, 7, 0, 7); c.arc(1600, 612, 7, 0, 7); c.fill(); }
+  if (fio) { c.strokeStyle = shade('#3a3a3a', e); c.lineWidth = 3; c.beginPath(); c.moveTo(-800, 600); c.quadraticCurveTo(400, 640, 2600, 590); c.stroke();
+  if (noite) { c.fillStyle = 'rgba(255,190,110,0.5)'; c.beginPath(); c.arc(220, 610, 7, 0, 7); c.arc(900, 628, 7, 0, 7); c.arc(1600, 612, 7, 0, 7); c.fill(); } }
 }
 function helicoptero(c, x, y, s, T, dir = 1, noite = 0) {
   c.save(); c.translate(x, y); c.scale(s * dir, s);
