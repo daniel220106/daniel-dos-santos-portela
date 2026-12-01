@@ -1,0 +1,152 @@
+[
+ {
+  "personagem": "caio",
+  "texto": "Mas o que é aquilo?",
+  "ouvido": "Mas o que é aquilo?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Bom dia, Caio. Que cara é essa?",
+  "ouvido": "Bom dia Caio, que cara é essa?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Tião, olha pro céu. Pra baía. Lá em cima.",
+  "ouvido": "Tião, olha pro céu, pra Bahia, lá em cima.",
+  "semelhanca": 0.889
+ },
+ {
+  "personagem": "tiao",
+  "texto": "É nuvem, moleque.",
+  "ouvido": "É nuvem, moleque.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Nuvem não fica parada com o vento desse jeito.",
+  "ouvido": "nuvem não fica parada com o vento desse jeito.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "É balão, então.",
+  "ouvido": "É balão, então.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Tião, aquilo é do tamanho do Maracanã.",
+  "ouvido": "Tião, aquilo é do tamanho do Maracanã.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Meu Deus do céu.",
+  "ouvido": "Meu Deus do céu!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Sobre a Baía de Guanabara, a uns dois quilômetros de altura, havia um objeto escuro, liso e completamente parado.",
+  "ouvido": "Sobre a baía de Guanabara, a uns dois quilômetros de altura havia um objeto escuro, liso e completamente  parado.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Sem barulho. Sem fumaça. Sem nenhuma luz.",
+  "ouvido": "Sem barulho, sem fumaça, sem nenhuma luz.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Nesta simulação, ninguém sabe dizer de onde ele veio. Às cinco da manhã, ele simplesmente estava lá.",
+  "ouvido": "Nesta simulação, ninguém sabe dizer de onde ele veio.  À cinco da manhã, ele simplesmente estava lá.",
+  "semelhanca": 0.941
+ },
+ {
+  "personagem": "caio",
+  "texto": "Vó! Vó, acorda!",
+  "ouvido": "Vó, vó, acorda!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Que foi, Caio? Quem morreu?",
+  "ouvido": "Que foi Caio? Quem morreu?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Ninguém. Vem ver na janela.",
+  "ouvido": "Ninguém! Vem ver na janela!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Eu não vou ver nada sem os meus óculos.",
+  "ouvido": "Eu não vou ver nada sem os meus óculos.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Que gritaria é essa?",
+  "ouvido": "Que gritaria é essa?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Duda, olha a baía.",
+  "ouvido": "Duda, olha a Bahia!",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "duda",
+  "texto": "Caramba. Caramba! Isso é um disco voador?",
+  "ouvido": "Caramba! Caramba! Isso é um disco voador?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Achei os óculos. Ai, meu Pai. Que troço é esse?",
+  "ouvido": "Achei os óculos.  Ai meu pai, que troço é esse?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Ninguém sabe, vó.",
+  "ouvido": "Ninguém sabe, vó.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "E você ia trabalhar com esse negócio no céu?",
+  "ouvido": "e você ia trabalhar com esse negócio no céu?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Eu ia. Agora eu não sei mais.",
+  "ouvido": "Eu ia, agora eu não sei mais.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "duda",
+  "texto": "Já tá todo mundo postando. Tem vídeo de Niterói, da Penha, de Copacabana.",
+  "ouvido": "Já tá todo mundo postando.  Tem vídeo de Niterói, da Penha, de Copacabana.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Em quinze minutos, o objeto era o assunto mais comentado do Brasil.",
+  "ouvido": "Em 15 minutos, o objeto era o assunto mais comentado do Brasil.",
+  "semelhanca": 0.917
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Em uma hora, do mundo.",
+  "ouvido": "em uma hora do mundo.",
+  "semelhanca": 1.0
+ }
+]
