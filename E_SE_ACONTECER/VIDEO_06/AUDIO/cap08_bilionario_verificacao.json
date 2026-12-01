@@ -1,0 +1,110 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Dia vinte e quatro. Quatrocentos e dezenove milhões de reais.",
+  "ouvido": "dia 24, 419 milhões de reais.",
+  "semelhanca": 0.778
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Dia vinte e cinco, oitocentos e trinta e oito milhões. Somando tudo, o Juninho passou de um bilhão e seiscentos milhões.",
+  "ouvido": "Dia 25, 838 milhões.  Somando tudo, o Juninho passou de 1 bilhão e 600 milhões.",
+  "semelhanca": 0.667
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Senhor Juninho, com todo o respeito. O senhor precisa de mais de um banco.",
+  "ouvido": "Senhor Juninho, com todo o respeito, o senhor precisa de mais de um banco?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Como assim, Seu Moacir?",
+  "ouvido": "Como assim, seu Moacir?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "O senhor virou um cliente que não cabe numa agência.",
+  "ouvido": "O senhor virou um cliente que não cabe numa agência.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "E se eu quiser sacar tudo?",
+  "ouvido": "E se eu quiser sacar tudo...",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Não existe esse dinheiro em nota aqui. Nem em lugar nenhum perto daqui.",
+  "ouvido": "Não existe esse dinheiro em nota aqui, nem em lugar nenhum perto daqui.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "A maior parte do dinheiro do mundo não existe em notas. São números guardados nos sistemas dos bancos.",
+  "ouvido": "A maior parte do dinheiro do mundo não existe em notas.  São números guardados nos sistemas dos bancos.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E aí começou a pergunta que ninguém conseguia responder.",
+  "ouvido": "E aí começou a pergunta que ninguém conseguia responder.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "reporter",
+  "texto": "Economistas querem saber, de onde vem o dinheiro que cai todo dia na conta do entregador da Zona Leste?",
+  "ouvido": "Economistas querem saber de onde vem o dinheiro que cai todo dia na conta do entregador da Zona Leste.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "reporter",
+  "texto": "Se for dinheiro novo, criado do nada, quanto mais ele cresce, mais ele pode fazer o real valer menos para todo mundo.",
+  "ouvido": "Se for dinheiro novo criado do nada, quanto mais ele cresce,  mais ele pode fazer o real valer menos para todo mundo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Quando uma quantidade enorme de dinheiro entra na economia sem que existam mais comida, mais casas e mais produtos, os preços tendem a subir. Isso é inflação.",
+  "ouvido": "Quando uma quantidade enorme de dinheiro entra na economia sem que existam mais comida, mais  casas e mais produtos, os preços tendem a subir.  Isso é inflação.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Juninho, a moça da feira falou que o tomate subiu por sua causa.",
+  "ouvido": "Juninho, a moça da feira falou que o tomate subiu por sua causa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, o tomate não é culpa minha.",
+  "ouvido": "Mãe, o tomate não é culpa minha.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Ela disse que é.",
+  "ouvido": "Ela disse que é.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Dia vinte e seis. Um bilhão, seiscentos e setenta e sete milhões de reais. Em um dia.",
+  "ouvido": "dia 26, R$ 1.677.7 milhões em um dia.",
+  "semelhanca": 0.444
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Seu Moacir, isso tá ficando grande demais.",
+  "ouvido": "Seu Moacir, isso tá ficando grande demais.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Senhor Juninho, isso ficou grande demais lá no dia vinte.",
+  "ouvido": "Senhor Juninho, isso ficou grande demais lá no dia 20.",
+  "semelhanca": 1.0
+ }
+]
