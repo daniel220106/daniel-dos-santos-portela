@@ -1,0 +1,152 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Do outro lado da cidade, a mãe do Caio enfrentava outro problema.",
+  "ouvido": "Do outro lado da cidade, a mãe do Caio enfrentava outro problema.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Cadê o prontuário do leito sete?",
+  "ouvido": "Cadê o prontuário do leito 7?",
+  "semelhanca": 0.833
+ },
+ {
+  "personagem": "enfermeira",
+  "texto": "Tá no sistema.",
+  "ouvido": "no sistema.",
+  "semelhanca": 0.8
+ },
+ {
+  "personagem": "sonia",
+  "texto": "E o sistema tá onde?",
+  "ouvido": "E o sistema está onde?",
+  "semelhanca": 0.8
+ },
+ {
+  "personagem": "enfermeira",
+  "texto": "Fora do ar desde segunda.",
+  "ouvido": "Fora do ar, desde segunda.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Então pega uma folha e uma caneta. A gente vai fazer como antigamente.",
+  "ouvido": "Então pega uma folha e uma caneta.  A gente vai fazer como antigamente.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Hospitais usam sistemas conectados para receitas, exames e prontuários. Muitos têm planos de contingência em papel justamente para casos assim.",
+  "ouvido": "Hospitais usam sistemas conectados para receitas, exames e prontuários.  Muitos têm planos de contingência em papel justamente para casos assim.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Enfermeira! O meu pai tá passando mal. Ele toma remédio pra pressão.",
+  "ouvido": "Enfermeira, o meu pai tá passando mal. Ele toma remédio pra pressão.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Qual remédio?",
+  "ouvido": "Qual remédio?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Eu não sei o nome. Tava no aplicativo da farmácia.",
+  "ouvido": "Eu não sei o nome, estava no aplicativo da farmácia.",
+  "semelhanca": 0.9
+ },
+ {
+  "personagem": "sonia",
+  "texto": "E a caixa do remédio?",
+  "ouvido": "e a caixa do remédio?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "morador",
+  "texto": "Ficou em casa.",
+  "ouvido": "Ficou em casa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Então senta ele aqui. Vamos medir a pressão e descobrir do jeito antigo.",
+  "ouvido": "Então, senta ele aqui. Vamos medir a pressão e descobrir do jeito antigo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "enfermeira",
+  "texto": "Sônia, tem gente chegando que nem sabe o nome do remédio que toma.",
+  "ouvido": "Sônia, tem gente chegando que nem sabe o nome do remédio que toma.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Por isso eu sempre digo, anota num papel o nome do remédio e a dose. E guarda na carteira.",
+  "ouvido": "Por isso eu sempre digo, anota num papel o nome do remédio e a dose e guarda na carteira.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Mãe!",
+  "ouvido": "Mãe!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Caio? Como é que tu chegou até aqui?",
+  "ouvido": "Caio, como é que tu chegou até aqui?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "De ônibus. E perguntando. Sem mapa no celular, eu perguntei o caminho pra umas dez pessoas.",
+  "ouvido": "de ônibus e perguntando, sem mapa no celular, eu perguntei o caminho para umas 10 pessoas.",
+  "semelhanca": 0.875
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Tu perguntou o caminho pra alguém? Tu?",
+  "ouvido": "Tu perguntou o caminho pra alguém?  Tu...",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Perguntei. Foi estranho. As pessoas responderam.",
+  "ouvido": "Perguntei.  Foi estranho.  As pessoas responderam.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Bem-vindo ao mundo, meu filho.",
+  "ouvido": "Bem-vindo ao mundo, meu filho.  Is entenderus sin tostris.",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "caio",
+  "texto": "Trouxe a marmita da vó.",
+  "ouvido": "trouxe a marmita da vó.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Tem feijão?",
+  "ouvido": "Tem feijão?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "É quarta-feira.",
+  "ouvido": "é quarta-feira.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "sonia",
+  "texto": "Então tem feijão.",
+  "ouvido": "Então tem feijão.",
+  "semelhanca": 1.0
+ }
+]
