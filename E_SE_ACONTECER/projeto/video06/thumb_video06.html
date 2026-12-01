@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Thumbnail Vídeo 6</title>
+<style>
+@font-face{font-family:Oswald;font-weight:700;src:url(../fontes/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../fontes/inter-latin-600-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="tela" width="1920" height="1080"></canvas>
+<script src="bonecos.js"></script>
+<script>
+// Thumbnail do Vídeo 6: escalada em 3 quadros (Dia 1 → Dia 18 → Dia 30) e "R$ 26 BILHÕES".
+// Texto no alto; o canto de baixo à direita fica livre para o selo de duração do YouTube.
+const W = 1920, H = 1080;
+async function desenhar() {
+  await document.fonts.load('700 40px Oswald'); await document.fonts.load('600 20px Inter');
+  const c = document.getElementById('tela').getContext('2d');
+  const quadros = [
+    { cor: ['#2fb36b', '#1d6b42'], dia: 'DIA 1', valor: 'R$ 50', op: { expr: 'feliz', pose: 'celular', roupa: 'moletom' } },
+    { cor: ['#f2a321', '#c97a10'], dia: 'DIA 18', valor: 'R$ 6,5 MILHÕES', op: { expr: 'convencido', pose: 'bracos_cruzados', roupa: 'terno', oculosEscuros: true } },
+    { cor: ['#d7262e', '#8f1a20'], dia: 'DIA 30', valor: '', op: { expr: 'panico', pose: 'maos_cabeca', roupa: 'terno' } },
+  ];
+  quadros.forEach((q, i) => {
+    const x0 = i * 640;
+    c.save(); c.beginPath(); c.rect(x0, 0, 640, H); c.clip();
+    const g = c.createRadialGradient(x0 + 320, 620, 40, x0 + 320, 620, 700); g.addColorStop(0, q.cor[0]); g.addColorStop(1, q.cor[1]); c.fillStyle = g; c.fillRect(x0, 0, 640, H);
+    if (i === 2) for (let k = 0; k < 26; k++) { const x = x0 + 30 + ((k * 97) % 600), y = 260 + ((k * 151) % 760); c.save(); c.translate(x, y); c.rotate((k % 7) * 0.5); c.fillStyle = '#7cc98a'; c.strokeStyle = '#2a2230'; c.lineWidth = 4; c.beginPath(); c.roundRect(-55, -26, 110, 52, 5); c.fill(); c.stroke(); c.fillStyle = '#2f7a44'; c.beginPath(); c.arc(0, 0, 13, 0, 7); c.fill(); c.restore(); }
+    const s = [0.95, 1.05, 1.25][i];
+    boneco(c, x0 + 320, 1160 + (i === 2 ? 120 : 0), s, Object.assign({ quem: 'juninho', boca: i === 2 ? 0.7 : 0 }, q.op));
+    c.restore();
+    // etiqueta do dia
+    c.fillStyle = 'rgba(20,16,28,0.85)'; c.beginPath(); c.roundRect(x0 + 40, 300, 230, 90, 18); c.fill();
+    c.fillStyle = '#fff'; c.font = '700 66px Oswald'; c.textAlign = 'center'; c.fillText(q.dia, x0 + 155, 370);
+    if (q.valor) { c.fillStyle = '#fff'; c.strokeStyle = '#2a2230'; c.lineWidth = 12; c.font = '700 62px Oswald'; c.textAlign = 'left'; c.strokeText(q.valor, x0 + 44, 460); c.fillText(q.valor, x0 + 44, 460); c.textAlign = 'center'; }
+  });
+  // divisórias
+  c.fillStyle = '#fff'; c.fillRect(634, 0, 12, H); c.fillRect(1274, 0, 12, H);
+  // setas de escalada
+  for (const x of [640, 1280]) { c.fillStyle = '#ffd54a'; c.strokeStyle = '#2a2230'; c.lineWidth = 8; c.beginPath(); c.moveTo(x - 40, 520); c.lineTo(x + 40, 580); c.lineTo(x - 40, 640); c.closePath(); c.fill(); c.stroke(); }
+  // texto principal (3 palavras) no alto
+  c.textAlign = 'center'; c.lineJoin = 'round';
+  c.font = '700 230px Oswald'; c.lineWidth = 30; c.strokeStyle = '#2a2230'; c.strokeText('R$ 26 BILHÕES', 960, 240);
+  c.fillStyle = '#ffd54a'; c.fillText('R$ 26 BILHÕES', 960, 240);
+  // selo SIMULAÇÃO discreto no canto de cima à esquerda
+  c.fillStyle = 'rgba(20,16,28,0.8)'; c.beginPath(); c.roundRect(24, 980, 230, 56, 10); c.fill(); c.fillStyle = '#fff'; c.font = '600 30px Inter'; c.fillText('SIMULAÇÃO', 139, 1018);
+}
+window.desenhar = desenhar;
+</script></body></html>
