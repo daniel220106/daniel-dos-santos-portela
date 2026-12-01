@@ -1,0 +1,146 @@
+[
+ {
+  "personagem": "tiao",
+  "texto": "Caio, me ajuda a botar essa mala no carro.",
+  "ouvido": "Caio me ajuda a botar essa mala no carro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Vai pra onde, Tião?",
+  "ouvido": "Vai pra onde, tião?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Pra casa da minha sogra, em Petrópolis. Tão dizendo que hoje à noite ele vai descer.",
+  "ouvido": "a casa da minha sogra em Petrópolis. Estão dizendo que hoje à noite ele vai descer.",
+  "semelhanca": 0.875
+ },
+ {
+  "personagem": "caio",
+  "texto": "Quem tá dizendo?",
+  "ouvido": "Quem tá dizendo?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Todo mundo! Tá em tudo que é grupo.",
+  "ouvido": "todo mundo está em tudo que é grupo.",
+  "semelhanca": 0.875
+ },
+ {
+  "personagem": "nena",
+  "texto": "Tião, a televisão falou o contrário agora há pouco.",
+  "ouvido": "Tião, a televisão falou o contrário, agora há pouco.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Dona Nena, eu não vou esperar pra ver quem tem razão.",
+  "ouvido": "Dona Nena, eu não vou esperar pra ver quem tem razão.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Às sete da noite, uma mensagem falsa se espalhou pelos grupos. Dizia que o objeto ia descer e que era preciso sair da cidade imediatamente.",
+  "ouvido": "À sete da noite, uma mensagem falsa se espalhou pelos grupos.  Dizia que o objeto ia descer e que era preciso sair da cidade imediatamente.",
+  "semelhanca": 0.96
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Ninguém sabia quem tinha escrito. Mas milhares de pessoas pegaram o carro ao mesmo tempo.",
+  "ouvido": "Ninguém sabia quem tinha escrito, mas milhares de pessoas pegaram o carro ao mesmo tempo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Duas horas e eu andei três quarteirões.",
+  "ouvido": "Duas horas e eu andei três quarteirões.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Tião? Tu voltou?",
+  "ouvido": "Tião, tu voltou?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "A Avenida Brasil tá parada. A Linha Vermelha tá parada. Tem gente andando a pé do lado dos carros.",
+  "ouvido": "A avenida Brasil tá parada, a linha vermelha tá parada, tem gente andando a pé do lado dos carros.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "E a tua sogra?",
+  "ouvido": "E a tua sogra?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Ligou dizendo pra eu não ir. Disse que em Petrópolis também tem gente querendo vir pro Rio.",
+  "ouvido": "ligou dizendo pra eu não ir, disse que em Petrópolis também tem gente querendo vir pro rio.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "caio",
+  "texto": "Pro Rio? Por quê?",
+  "ouvido": "pro Rio? Por que?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Porque lá tão dizendo que o disco vai descer em Petrópolis.",
+  "ouvido": "porque lá estão dizendo que o disco vai descer em Petrópolis.",
+  "semelhanca": 0.909
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Nesta simulação, as principais saídas da cidade ficaram paradas por horas.",
+  "ouvido": "Nesta simulação, as principais saídas da cidade ficaram paradas por horas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E uma rua travada é um problema real. Ambulância não passa. Bombeiro não passa. Quem passa mal no carro fica sem socorro.",
+  "ouvido": "e uma rua travada é um problema real. Ambulância não passa. Pombeiro não passa. Quem passa  mal no carro fica sem socorro.",
+  "semelhanca": 0.955
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Por isso, numa situação de emergência, o mais seguro é sair só quando houver ordem oficial. E pela rota que as autoridades indicarem.",
+  "ouvido": "Por isso, numa situação de emergência, o mais seguro é sair só quando houver ordem oficial, e pela rota que as autoridades indicarem.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Às dez da noite, a Defesa Civil confirmou, a mensagem era falsa. Nenhuma evacuação tinha sido pedida.",
+  "ouvido": "Às 10 da noite, a defesa civil confirmou a mensagem era falsa.  Nenhuma evacuação tinha sido pedida.",
+  "semelhanca": 0.941
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Falsa. Eu fiquei três horas num engarrafamento por causa de um áudio falso.",
+  "ouvido": "falsa. Eu fiquei três horas num engarrafamento por causa de um áudio falso.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Senta aí, Tião. Vou fazer um café pra você.",
+  "ouvido": "Senta aí. Tião, vou fazer um café pra você.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tiao",
+  "texto": "Obrigado, Dona Nena.",
+  "ouvido": "Obrigado, dona Nena.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "E da próxima vez, pergunta pra mim antes do grupo.",
+  "ouvido": "E, da próxima vez, pergunta pra mim antes do grupo.",
+  "semelhanca": 1.0
+ }
+]
