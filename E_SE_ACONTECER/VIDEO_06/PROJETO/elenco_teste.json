@@ -1,0 +1,102 @@
+{
+ "voza": {
+  "voz": "../VOZES/referencias/ref_10107.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 200,
+  "velocidade": 1.15,
+  "ref": "10107"
+ },
+ "vozb": {
+  "voz": "../VOZES/referencias/ref_12249.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 201,
+  "velocidade": 1.15,
+  "ref": "12249"
+ },
+ "vozc": {
+  "voz": "../VOZES/referencias/ref_13063.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 202,
+  "velocidade": 1.15,
+  "ref": "13063"
+ },
+ "vozd": {
+  "voz": "../VOZES/referencias/ref_13069.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 203,
+  "velocidade": 1.15,
+  "ref": "13069"
+ },
+ "voze": {
+  "voz": "../VOZES/referencias/ref_2959.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 204,
+  "velocidade": 1.15,
+  "ref": "2959"
+ },
+ "vozf": {
+  "voz": "../VOZES/referencias/ref_4367.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 205,
+  "velocidade": 1.15,
+  "ref": "4367"
+ },
+ "vozg": {
+  "voz": "../VOZES/referencias/ref_5103.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 206,
+  "velocidade": 1.15,
+  "ref": "5103"
+ },
+ "vozh": {
+  "voz": "../VOZES/referencias/ref_5677.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 207,
+  "velocidade": 1.15,
+  "ref": "5677"
+ },
+ "vozi": {
+  "voz": "../VOZES/referencias/ref_7028.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 208,
+  "velocidade": 1.15,
+  "ref": "7028"
+ },
+ "vozj": {
+  "voz": "../VOZES/referencias/ref_9351.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "temp": 0.75,
+  "pan": 0.0,
+  "seed": 209,
+  "velocidade": 1.15,
+  "ref": "9351"
+ }
+}
