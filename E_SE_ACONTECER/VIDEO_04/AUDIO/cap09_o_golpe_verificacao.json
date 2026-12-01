@@ -1,0 +1,122 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "No décimo quarto dia, apareceu no prédio alguém que dizia ter a solução.",
+  "ouvido": "No 14º dia apareceu no prédio alguém que dizia ter a solução.",
+  "semelhanca": 0.88
+ },
+ {
+  "personagem": "homem",
+  "texto": "Boa tarde! Internet por satélite! Instalação hoje mesmo!",
+  "ouvido": "Boa tarde, internet por satélite, instalação hoje mesmo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Internet? Funciona mesmo?",
+  "ouvido": "Internet funciona mesmo?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "homem",
+  "texto": "Funciona. Só preciso de quinhentos reais adiantado. Em dinheiro.",
+  "ouvido": "funciona, só preciso de R$ 500 adiantado em dinheiro.",
+  "semelhanca": 0.778
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Quinhentos? Eu só tenho trezentos.",
+  "ouvido": "500, eu só tenho 300.",
+  "semelhanca": 0.6
+ },
+ {
+  "personagem": "homem",
+  "texto": "Pro senhor, trezentos.",
+  "ouvido": "pro senhor presidente.",
+  "semelhanca": 0.667
+ },
+ {
+  "personagem": "nena",
+  "texto": "Valdir. Pergunta pra ele onde fica a antena.",
+  "ouvido": "Valdir. Pergunta pra ele onde fica a antena.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "homem",
+  "texto": "A antena? A antena fica no satélite, minha senhora.",
+  "ouvido": "a antena, a antena fica no satélite minha senhora.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "E o satélite tá ligado em quê, meu filho?",
+  "ouvido": "E o satélite tá ligado em quê, meu filho?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "homem",
+  "texto": "Na. internet.",
+  "ouvido": "na internet.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Que acabou.",
+  "ouvido": "que acabou.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "homem",
+  "texto": "Eu volto outro dia.",
+  "ouvido": "Eu volto outro dia.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Eu quase dei trezentos reais pro rapaz.",
+  "ouvido": "Eu quase dei 300 reais pro rapaz.",
+  "semelhanca": 0.857
+ },
+ {
+  "personagem": "nena",
+  "texto": "Será que era o rapaz de boné, Valdir?",
+  "ouvido": "Será que era o rapaz de boné, Valdir?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Era o rapaz de boné!",
+  "ouvido": "era o rapaz de boné.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Em toda crise aparecem golpes, soluções milagrosas, falsos funcionários, cobranças adiantadas. Desconfie de quem pede dinheiro antes, com pressa, prometendo o que mais ninguém consegue oferecer.",
+  "ouvido": "Em toda crise aparecem golpes, soluções milagrosas, falsos funcionários, cobranças  adiantadas.  Desconfie de quem pede dinheiro antes com pressa, prometendo o que mais ninguém consegue oferecer.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "zica",
+  "texto": "Dona Nena, apareceu outro lá na rua. Dizia que era do banco e queria o cartão das pessoas pra liberar o dinheiro.",
+  "ouvido": "Dona Nena apareceu outro lá na rua, dizia que era do banco e queria o cartão das pessoas  para liberar o dinheiro.",
+  "semelhanca": 0.955
+ },
+ {
+  "personagem": "nena",
+  "texto": "Banco não manda ninguém na tua casa buscar cartão. Nunca.",
+  "ouvido": "Banco não manda ninguém na tua casa buscar cartão. Nunca.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "valdir",
+  "texto": "Nem com internet?",
+  "ouvido": "nem com internet.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "nena",
+  "texto": "Nem com internet, Valdir.",
+  "ouvido": "nem com internet, Valdir.",
+  "semelhanca": 1.0
+ }
+]
