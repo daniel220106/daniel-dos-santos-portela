@@ -1,0 +1,164 @@
+[
+ {
+  "personagem": "juninho",
+  "texto": "No fim do dia trinta, você vai escolher. Continuar dobrando por mais trinta dias. Ou parar, e ficar com tudo o que já tem.",
+  "ouvido": "No fim do dia 30, você vai escolher continuar dobrando por mais 30 dias ou parar e ficar  com tudo que já tem.",
+  "semelhanca": 0.979
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Continua! É óbvio que continua!",
+  "ouvido": "Continua.  É óbvio que continua.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Dia vinte e nove. Treze bilhões e quatrocentos milhões de reais.",
+  "ouvido": "Dia 29, 13 bilhões e 400 milhões de reais.",
+  "semelhanca": 0.6
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Senhor Juninho, eu fiz as contas. Posso mostrar?",
+  "ouvido": "Senhor Juninho, eu fiz as contas, posso mostrar?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Se o senhor continuar, no dia trinta e nove o senhor vai ganhar, num único dia, mais do que o Brasil inteiro produz num ano.",
+  "ouvido": "Se o Senhor continuar, no dia 39, o Senhor vai ganhar, num único dia, mais do que o Brasil inteiro produz num ano.",
+  "semelhanca": 0.917
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Em dois mil e vinte e quatro, tudo o que o Brasil produziu, o PIB, somou cerca de onze trilhões e setecentos bilhões de reais. No dia trinta e nove, o Juninho receberia mais de treze trilhões.",
+  "ouvido": "Em 2024, tudo o que o Brasil produziu, o PIB, somou cerca de 11 trilhões e 700 bilhões de reais.  No dia 39, o Juninho receberia mais de 13 trilhões.",
+  "semelhanca": 0.746
+ },
+ {
+  "personagem": "moacir",
+  "texto": "E no dia sessenta, seria muito mais dinheiro do que existe no mundo inteiro, somando todos os países.",
+  "ouvido": "e no dia 60 seria muito mais dinheiro do que existe no mundo inteiro, somando todos os países.",
+  "semelhanca": 0.944
+ },
+ {
+  "personagem": "juninho",
+  "texto": "E o que acontece com todo mundo, se isso acontecer?",
+  "ouvido": "E o que acontece com todo mundo se isso acontecer?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Se esse dinheiro for de verdade e for gasto, os preços disparam. O dinheiro de todo mundo perde o valor. Inclusive o seu.",
+  "ouvido": "Se esse dinheiro for de verdade e for gasto, os preços disparam, o dinheiro de todo mundo  perde o valor, inclusive o seu.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Então, no fim, você ia ser o homem mais rico de um país onde ninguém consegue comprar arroz.",
+  "ouvido": "Então, no fim, você ia ser o homem mais rico de um país, onde ninguém consegue comprar  arroz.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Tá, falando assim fica feio.",
+  "ouvido": "Tá, falando assim fica feio.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Dia trinta. Vinte e seis bilhões e oitocentos milhões de reais. Somando os trinta dias, mais de cinquenta e três bilhões.",
+  "ouvido": "Dia 30. 26 bilhões e 800 milhões de reais. Somando os 30 dias, mais de 53 bilhões.",
+  "semelhanca": 0.737
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Onze e cinquenta da noite. Faltavam dez minutos.",
+  "ouvido": "11h50 da noite, faltavam 10 minutos.",
+  "semelhanca": 0.571
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Juninho, aperta! Aperta logo!",
+  "ouvido": "Juninho, aperta! Aperta logo!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Não aperta nada, menino!",
+  "ouvido": "Não aperta nada, menino!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, são cinquenta e três bilhões de reais.",
+  "ouvido": "Mãe, são 53 bilhões de reais.",
+  "semelhanca": 0.7142857142857143
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "E amanhã seriam cento e sete!",
+  "ouvido": "E amanhã seriam 107.",
+  "semelhanca": 0.6
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Juninho, se você continuar, o banco não aguenta. O país não aguenta.",
+  "ouvido": "Juninho, se você continuar, o banco não aguenta, o país não aguenta.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Faltam dez minutos. E eu preciso escolher.",
+  "ouvido": "Faltam 10 minutos e eu preciso escolher.",
+  "semelhanca": 0.8571428571428571
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe. Quanto custou a máquina de costura?",
+  "ouvido": "Mãe, quanto custou a máquina de costura?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Que pergunta é essa agora?",
+  "ouvido": "Que pergunta é essa agora?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Foi a melhor coisa que eu comprei. E custou o dinheiro de um dia.",
+  "ouvido": "foi a melhor coisa que eu comprei e custou o dinheiro de um dia.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Eu vou parar.",
+  "ouvido": "Eu vou parar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E ele apertou o botão.",
+  "ouvido": "e ele apertou o botão.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Você recusou trilhões de reais.",
+  "ouvido": "Você recusou trilhões de reais?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Eu recusei quebrar o país, Tavinho. Cinquenta e três bilhões tá bom.",
+  "ouvido": "Eu recusei quebrar o país, Tavinho.  Cinquenta e três bilhões tá bom.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Tá bom? Tá ótimo!",
+  "ouvido": "Tá bom?  Tá ótimo!",
+  "semelhanca": 1.0
+ }
+]
