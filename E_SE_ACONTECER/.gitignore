@@ -34,3 +34,4 @@ VIDEO_03/EXPORTACAO/versao_anterior/*720p_auditoria1*
 VIDEO_04/AUDIO/*.wav
 VIDEO_04/AUDIO/cache_falas/
 render/video04_*
+VIDEO_0*/TESTES/PREVIA_*.mp4
