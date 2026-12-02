@@ -1,0 +1,134 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Dia dezoito. Seis milhões e meio de reais.",
+  "ouvido": "Dia 18, 6 milhões e meio de reais",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "narrador",
+  "texto": "O Juninho largou o aplicativo de entregas.",
+  "ouvido": "O Juninho largou o aplicativo de entregas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, olha. Terno italiano.",
+  "ouvido": "Mãe, olha, terno italiano!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Tá parecendo cantor de casamento.",
+  "ouvido": "está parecendo o cantor de casamento.",
+  "semelhanca": 0.7272727272727273
+ },
+ {
+  "personagem": "juninho",
+  "texto": "É um terno de doze mil reais, mãe.",
+  "ouvido": "É um terno de 12 mil reais, mãe.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Então é um cantor de casamento caro.",
+  "ouvido": "Então é um cantor de casamento caro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No dia dezenove, ele comprou um carro importado. À vista.",
+  "ouvido": "No dia 19, ele comprou um carro importado, à vista.",
+  "semelhanca": 0.9
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Juninho! Que carro é esse? Me dá uma volta!",
+  "ouvido": "Juninho, que carro é esse? Me dá uma volta.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Depois, Tavinho. Eu tenho uma reunião.",
+  "ouvido": "Depois, Tavinho. Eu tenho uma reunião.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Reunião? Você? Com quem?",
+  "ouvido": "Reunião? Você? Com quem?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Com um consultor. De investimentos.",
+  "ouvido": "com um consultor de investimentos.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Ô, consultor. Eu também tenho uma ideia de investimento. A hamburgueria.",
+  "ouvido": "o consultor. Eu também tenho uma ideia de investimento, a hamburgueria.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Tavinho, agora todo mundo me pede alguma coisa.",
+  "ouvido": "Tavinho, agora todo mundo me pede alguma coisa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Eu não tô pedindo. Eu tô te chamando pra ser meu sócio. Como a gente falava desde a escola.",
+  "ouvido": "Eu não tô pedindo, eu tô te chamando pra ser meu sócio, como a gente falava desde a escola.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Eu não preciso mais de sócio.",
+  "ouvido": "Eu não preciso mais de sócio.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Tá certo. Você não precisa mais de nada, né?",
+  "ouvido": "Tá certo. Você não precisa mais de nada, né?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Dia vinte. Vinte e seis milhões de reais. Em um dia.",
+  "ouvido": "dia 20, 26 milhões de reais, em um dia.",
+  "semelhanca": 0.8
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "O Tavinho passou aqui. Tava com cara de choro.",
+  "ouvido": "O Tavinho passou aqui, tava com cara de choro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Ele exagera, mãe.",
+  "ouvido": "Ele exagera, mãe.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Juninho, dinheiro não muda quem a gente é. Só mostra.",
+  "ouvido": "Juninho, dinheiro não muda quem a gente é, só mostra.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, eu ganho mais num dia do que o pai ganhou a vida inteira.",
+  "ouvido": "Mãe, eu ganho mais num dia do que o pai ganhou a vida inteira.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "E o seu pai nunca deixou um amigo plantado na calçada.",
+  "ouvido": "e o seu pai nunca deixou um amigo plantado na calçada.",
+  "semelhanca": 1.0
+ }
+]
