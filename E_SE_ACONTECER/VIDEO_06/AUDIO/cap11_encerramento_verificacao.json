@@ -1,0 +1,86 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Dia trinta e um. Pela primeira vez em um mês, não caiu nada na conta.",
+  "ouvido": "dia 31. Pela primeira vez em um mês, não caiu nada na conta.",
+  "semelhanca": 0.857
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Juninho! Acabou o gás de novo.",
+  "ouvido": "Juninho, acabou o gás de novo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, a gente tem cinquenta e três bilhões.",
+  "ouvido": "Mãe, a gente tem 53 bilhões.",
+  "semelhanca": 0.7142857142857143
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "E o botijão continua vazio. Vai lá buscar.",
+  "ouvido": "E o botijão continua vazio, vai lá buscar.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Com a ajuda de contadores e de gente séria, a maior parte do dinheiro foi para um fundo que reformou o posto de saúde, a escola e a quadra do bairro. E depois, de muitos outros bairros.",
+  "ouvido": "Com a ajuda de contadores e de gente séria, a maior parte do dinheiro foi para um fundo  que reformou o Poço de Saúde, a escola e a quadra do bairro, e depois de muitos outros  bairros.",
+  "semelhanca": 0.973
+ },
+ {
+  "personagem": "narrador",
+  "texto": "A hamburgueria do Tavinho abriu dois meses depois. Com o nome dele na placa.",
+  "ouvido": "A hamburgueria do Tavinho abriu dois meses depois, com o nome dele na placa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "E o lanche do dia se chama Dobrou.",
+  "ouvido": "E o lanche do dia se chama dobrou.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Isso não tem graça nenhuma, Tavinho.",
+  "ouvido": "Isso não tem graça nenhuma, Tavinho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Tem sim. Tá vendendo que nem água.",
+  "ouvido": "Tem sim, tá vendendo que nem água.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E o Juninho? Às vezes ainda sai de moto pra fazer uma entrega. Só pra lembrar como era.",
+  "ouvido": "e o Juninho às vezes ainda sai de moto para fazer uma entrega, só para lembrar como era.",
+  "semelhanca": 0.889
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Esta foi uma simulação. Um cenário hipotético e fictício. Na vida real, nenhum salário dobra todo dia.",
+  "ouvido": "Esta foi uma simulação, um cenário hipotético e fictício.  Na vida real, nenhum salário dobra todo dia.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Mas o crescimento exponencial existe. Nos juros de uma dívida que ninguém paga, num golpe que se espalha e num vídeo que viraliza.",
+  "ouvido": "Mas o crescimento exponencial existe, nos juros de uma dívida que ninguém paga,  num golpe que se espalha e num vídeo que viraliza.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Desconfie de qualquer promessa de dinheiro fácil. E nunca passe a sua senha para ninguém.",
+  "ouvido": "Desconfie de qualquer promessa de dinheiro fácil e nunca passe a sua senha para ninguém.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E você? Pararia no dia trinta ou continuaria dobrando? Conta aqui nos comentários.",
+  "ouvido": "E você, pararia no dia 30 ou continuaria dobrando?  Conta aqui nos comentários.",
+  "semelhanca": 1.0
+ }
+]
