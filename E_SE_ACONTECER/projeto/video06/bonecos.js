@@ -221,7 +221,7 @@ function boneco(c, x, y, s, op = {}) {
     c.fillStyle = 'rgba(0,0,0,0.18)'; c.fillRect(-48, -250, 22, 4);
   } else if (P.camiseta) {
     c.strokeStyle = 'rgba(0,0,0,0.25)'; c.lineWidth = 5; c.beginPath(); c.arc(0, -298, 26, 0.25, Math.PI - 0.25); c.stroke();
-    c.fillStyle = '#fff6e0'; c.font = '700 34px Oswald, sans-serif'; c.textAlign = 'center'; c.fillText('★', 0, -220);
+    c.fillStyle = '#fff6e0'; c.font = '700 34px Oswald, sans-serif'; c.textAlign = 'center'; c.fillText(P.estampa || '★', 0, -220);
   } else {
     // moletom: capuz, cordões e bolso canguru
     c.fillStyle = shade(corTronco, -0.12); c.beginPath(); c.ellipse(0, -290, 54, 16, 0, 0, 7); c.fill();

@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Série 1: amostra vertical</title>
+<style>
+@font-face{font-family:Oswald;font-weight:700;src:url(../fontes/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../fontes/inter-latin-600-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="tela" width="1080" height="1920"></canvas>
+<script src="../video06/bonecos.js"></script><script src="personagens.js"></script>
+<script>
+// Amostra de quadro vertical (1080x1920) do formato novo: cena + legenda palavra por palavra.
+const Q = new URLSearchParams(location.search);
+const CENA = Q.get('cena') || 'abertura';
+function rua(c) {
+  const g = c.createLinearGradient(0, 0, 0, 1100); g.addColorStop(0, '#7cc6f0'); g.addColorStop(1, '#cfeefc');
+  c.fillStyle = g; c.fillRect(0, 0, 1080, 1920);
+  c.fillStyle = '#fff'; for (const [x, y, s] of [[160, 260, 1], [820, 180, 0.8], [560, 420, 0.6]]) { c.beginPath(); c.arc(x, y, 60 * s, 0, 7); c.arc(x + 70 * s, y - 20 * s, 75 * s, 0, 7); c.arc(x + 150 * s, y, 55 * s, 0, 7); c.fill(); }
+  const casas = [['#f2b544', 0, 230], ['#e8687a', 215, 250], ['#6cc3a0', 450, 210], ['#7d9be8', 650, 260], ['#f08a4b', 900, 240]];
+  for (const [cor, x, h] of casas) {
+    const y = 1180 - h - 260;
+    c.fillStyle = cor; c.strokeStyle = '#2a2230'; c.lineWidth = 6; c.beginPath(); c.rect(x, y, 230, h + 260); c.fill(); c.stroke();
+    c.fillStyle = '#fdf3d8'; for (const jx of [30, 130]) { c.beginPath(); c.rect(x + jx, y + 50, 70, 70); c.fill(); c.stroke(); }
+    c.fillStyle = '#5b4636'; c.beginPath(); c.rect(x + 70, y + h + 110, 90, 150); c.fill(); c.stroke();
+  }
+  c.strokeStyle = '#2a2230'; c.lineWidth = 3; c.beginPath(); c.moveTo(0, 640); c.quadraticCurveTo(540, 700, 1080, 630); c.stroke();
+  c.fillStyle = '#c9c2b6'; c.fillRect(0, 1180, 1080, 120);
+  c.fillStyle = '#6b6b73'; c.fillRect(0, 1300, 1080, 620);
+  c.fillStyle = '#f5f5f5'; for (let x = 20; x < 1080; x += 200) c.fillRect(x, 1600, 110, 16);
+  c.strokeStyle = '#2a2230'; c.lineWidth = 6; c.beginPath(); c.moveTo(0, 1180); c.lineTo(1080, 1180); c.moveTo(0, 1300); c.lineTo(1080, 1300); c.stroke();
+}
+function legenda(c, palavras, destaque, y = 560) {
+  let tam = 118; c.font = `700 ${tam}px Oswald`;
+  while (palavras.reduce((a, p) => a + c.measureText(p).width, 0) + 26 * (palavras.length - 1) > 980) { tam -= 4; c.font = `700 ${tam}px Oswald`; }
+  c.textBaseline = 'middle'; c.lineJoin = 'round';
+  const esp = 26, ws = palavras.map(p => c.measureText(p).width), tot = ws.reduce((a, b) => a + b, 0) + esp * (palavras.length - 1);
+  let x = 540 - tot / 2;
+  palavras.forEach((p, i) => {
+    c.lineWidth = 22; c.strokeStyle = '#1a1420'; c.strokeText(p, x, y);
+    c.fillStyle = i === destaque ? '#ffd23a' : '#ffffff'; c.fillText(p, x, y); x += ws[i] + esp;
+  });
+}
+function selo(c) {
+  c.fillStyle = 'rgba(20,16,26,0.78)'; c.beginPath(); c.roundRect(800, 120, 230, 56, 12); c.fill();
+  c.fillStyle = '#ff4d5a'; c.beginPath(); c.arc(828, 148, 9, 0, 7); c.fill();
+  c.fillStyle = '#fff'; c.font = '600 30px Inter'; c.textBaseline = 'middle'; c.fillText('SIMULAÇÃO', 848, 149);
+}
+function etiqueta(c, t) {
+  c.fillStyle = '#ffd23a'; c.strokeStyle = '#1a1420'; c.lineWidth = 6; c.beginPath(); c.roundRect(60, 120, 330, 70, 14); c.fill(); c.stroke();
+  c.fillStyle = '#1a1420'; c.font = '700 44px Oswald'; c.textBaseline = 'middle'; c.fillText(t, 84, 157);
+}
+(async () => {
+  await document.fonts.load('700 40px Oswald'); await document.fonts.load('600 30px Inter');
+  const c = document.getElementById('tela').getContext('2d');
+  rua(c);
+  if (CENA === 'abertura') {
+    boneco(c, 330, 1560, 1.25, { quem: 'caio', expr: 'feliz', pose: 'aceno', naMao: (c, x, y) => chinelo(c, x, y, 1.2) });
+    boneco(c, 800, 1500, 1.08, { quem: 'cida', expr: 'convencido', pose: 'bracos_cruzados', olhar: [-1, 0] });
+    legenda(c, ['Esse', 'é', 'o', 'Caio.'], 3);
+    etiqueta(c, 'PARTE 1 · R$ 0');
+  } else {
+    boneco(c, 330, 1560, 1.25, { quem: 'caio', expr: 'choque', pose: 'maos_cabeca', boca: 0.7 });
+    boneco(c, 790, 1540, 1.15, { quem: 'dudu', expr: 'convencido', pose: 'apontar', virado: true });
+    legenda(c, ['Um', 'chinelo', 'velho?'], 1, 520);
+    etiqueta(c, 'TROCA 1 DE ?');
+  }
+  selo(c);
+  document.title = 'PRONTO';
+})();
+</script></body></html>
