@@ -38,8 +38,8 @@
  {
   "personagem": "juninho",
   "texto": "A hamburgueria. Ainda tá de pé?",
-  "ouvido": "Hamburgueria. Ainda tá de pé?",
-  "semelhanca": 0.909
+  "ouvido": "A hamburgueria ainda tá de pé?",
+  "semelhanca": 1.0
  },
  {
   "personagem": "tavinho",
