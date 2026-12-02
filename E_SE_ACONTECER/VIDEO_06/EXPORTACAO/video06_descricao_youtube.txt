@@ -1,0 +1,34 @@
+E se o seu salário DOBRASSE todo dia?
+
+Cinquenta reais no primeiro dia. Cem no segundo. Duzentos no terceiro. Parece pouco, até a conta chegar ao dia 30. Acompanhe o Juninho, entregador da Zona Leste de São Paulo, a Dona Lurdes, o Tavinho e o Seu Moacir, gerente do banco, em 30 dias em que o dinheiro cresce rápido demais, e uma escolha no fim que pode abalar o país inteiro.
+
+⚠️ SIMULAÇÃO: este vídeo é um cenário hipotético e fictício. Na vida real, nenhum salário dobra todo dia. Não é conselho financeiro. O banco, a TV e os números de telefone que aparecem são fictícios.
+
+CAPÍTULOS
+0:00 Dia 30, 23:50: a escolha
+0:46 Dia 1: Cinquenta reais
+2:06 Dia 4: A matemática
+3:27 Dia 10: O primeiro presente
+4:20 Dia 13: O banco liga
+5:44 Dia 15: Todo mundo sabe
+7:16 Dia 18: O terno
+8:27 Dia 21: A prisão de ouro
+9:34 Dia 24: Bilionário
+10:55 Dia 27: O que fazer com tudo isso
+12:06 Dia 29: A escolha
+13:54 Dia 31: encerramento
+
+As contas do vídeo: o ganho do dia N é 50 × 2^(N−1). No dia 20, R$ 26.214.400. No dia 30, R$ 26.843.545.600 (total acumulado: R$ 53.687.091.150). No dia 39, mais de R$ 13 trilhões em um só dia, acima do PIB do Brasil de 2024 inteiro (R$ 11,7 trilhões, segundo o IBGE).
+
+O que vale para a vida real:
+• Banco não pede senha nem código por mensagem. Desligue e ligue você para o número oficial que está atrás do cartão.
+• Desconfie de qualquer promessa de dinheiro fácil.
+• Dinheiro que entra precisa ser declarado. Na dúvida, procure um contador.
+• Os bancos são obrigados por lei a comunicar movimentações fora do padrão ao COAF (Lei 9.613/1998).
+• O crescimento exponencial existe de verdade: nos juros de uma dívida, nos golpes que se espalham e nos vídeos que viralizam.
+
+E você? Pararia no dia 30 ou continuaria dobrando? Conte nos comentários.
+
+Créditos: história, personagens e animação originais do canal E SE ACONTECER?. Vozes sintetizadas com Piper TTS e Chatterbox (código aberto), a partir de referências do conjunto CML-TTS (licença CC BY 4.0). Trilha e efeitos gerados por síntese própria.
+
+#ESeAcontecer #Simulação #Dinheiro #Salário #ESe
