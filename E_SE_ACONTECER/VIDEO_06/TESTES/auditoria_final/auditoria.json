@@ -4,172 +4,162 @@
   {
    "tipo": "fala",
    "msg": "juninho: \"Mãe, são cinquenta e três bilhões de reais.\" → ouvido \"Mãe, são 53 bilhões de reais.\" (71%)",
-   "t": 5.47
+   "t": 8.81
   },
   {
    "tipo": "fala",
-   "msg": "tavinho: \"E amanhã seriam cento e sete!\" → ouvido \"E amanhã seriam 107\" (60%)",
-   "t": 8.03
+   "msg": "tavinho: \"E amanhã seriam cento e sete!\" → ouvido \"e amanhã seriam 107.\" (60%)",
+   "t": 11.37
   },
   {
    "tipo": "fala",
-   "msg": "juninho: \"Cinquenta reais. Remetente, Dia um.\" → ouvido \"R$ 50,00.  Remetente dia 1.\" (73%)",
-   "t": 92.18
+   "msg": "juninho: \"Cinquenta reais. Remetente, Dia um.\" → ouvido \"R$ 50,00. Remetente dia 1.\" (73%)",
+   "t": 97.73
   },
   {
    "tipo": "fala",
-   "msg": "tavinho: \"Duzentos?\" → ouvido \"200.\" (0%)",
-   "t": 116.14
+   "msg": "narrador: \"Dia dois, cem reais. Dia três, duzentos.\" → ouvido \"Dia 2, 100 reais.  Dia 3, 200.\" (57%)",
+   "t": 116.36
+  },
+  {
+   "tipo": "fala",
+   "msg": "tavinho: \"Duzentos?\" → ouvido \"200\" (0%)",
+   "t": 121.0
   },
   {
    "tipo": "fala",
    "msg": "juninho: \"Duzentos. Certinho.\" → ouvido \"200, certinho.\" (50%)",
-   "t": 117.09
+   "t": 121.95
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Dia quatro, quatrocentos reais. Dia cinco, oitocentos.\" → ouvido \"Dia 4, R$ 400.  Dia 5, R$ 800.\" (53%)",
-   "t": 131.04
+   "msg": "narrador: \"Dia quatro, quatrocentos reais. Dia cinco, oitocentos.\" → ouvido \"Dia 4, 400 reais, dia 5, 800.\" (71%)",
+   "t": 135.9
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"No dia seis, mil e seiscentos. No dia sete, três mil e duzentos.\" → ouvido \"no dia 6.600, no dia 7.3200.\" (38%)",
-   "t": 146.09
+   "msg": "narrador: \"No dia seis, mil e seiscentos. No dia sete, três mil e duzentos.\" → ouvido \"No dia 6, 1.600 No dia 7, 3.200\" (35%)",
+   "t": 150.33
   },
   {
    "tipo": "fala",
    "msg": "tavinho: \"Dia oito, seis mil e quatrocentos. Dia nove, doze mil e oitocentos. Dia dez, vinte e cinco mil e seiscentos.\" → ouvido \"Dia 8, 6.400  Dia 9, 12.800  Dia 10, 25.600\" (31%)",
-   "t": 157.41
+   "t": 162.72
   },
   {
    "tipo": "fala",
    "msg": "juninho: \"Vinte e cinco mil num dia só?\" → ouvido \"25 mil num dia só?\" (67%)",
-   "t": 167.46
+   "t": 172.77
   },
   {
    "tipo": "fala",
    "msg": "tavinho: \"Calma, que piora. Dia vinte, vinte e seis milhões.\" → ouvido \"Calma que piora, dia 20, 26 milhões.\" (62%)",
-   "t": 169.24
+   "t": 174.56
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Dia dez. Vinte e cinco mil e seiscentos reais.\" → ouvido \"dia 10, 25 mil e 600 reais.\" (50%)",
-   "t": 211.47
+   "msg": "juninho: \"Tavinho, isso não existe.\" → ouvido \"Tá, Vinho, isso não existe.\" (67%)",
+   "t": 205.4
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"No dia onze, ele recebeu cinquenta e um mil reais. No dia doze, mais de cem mil.\" → ouvido \"No dia 11, ele recebeu R$50.000 e R$1.000, no dia 12 mais de R$100.000.\" (65%)",
-   "t": 239.2
-  },
-  {
-   "tipo": "fala",
-   "msg": "narrador: \"Foi o banco.\" → ouvido \"Feio Banco\" (40%)",
-   "t": 258.93
+   "msg": "narrador: \"Dia dez. Vinte e cinco mil e seiscentos reais.\" → ouvido \"Dia 10. 25.600 reais.\" (29%)",
+   "t": 217.6
   },
   {
    "tipo": "fala",
    "msg": "narrador: \"E, no dia catorze, caíram mais quatrocentos e nove mil reais.\" → ouvido \"e, no dia 14, caíram mais 409 mil reais.\" (70%)",
-   "t": 335.54
+   "t": 343.04
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Dia quinze. Oitocentos e dezenove mil reais.\" → ouvido \"Dia 15. 819 mil reais.\" (67%)",
-   "t": 348.76
+   "msg": "narrador: \"Dia quinze. Oitocentos e dezenove mil reais.\" → ouvido \"Dia 15, R$ 819 mil\" (50%)",
+   "t": 356.39
   },
   {
    "tipo": "fala",
    "msg": "juninho: \"Apaga!\" → ouvido \"A paga.\" (0%)",
-   "t": 367.52
+   "t": 379.98
   },
   {
    "tipo": "fala",
    "msg": "tavinho: \"Cem mil.\" → ouvido \"100 mil\" (50%)",
-   "t": 368.32
-  },
-  {
-   "tipo": "fala",
-   "msg": "narrador: \"No dia dezessete, o Juninho recebeu três milhões e duzentos mil reais. E ainda não sabia o que fazer com eles.\" → ouvido \"No dia 17, o Juninho recebeu R$ 3.200.000 e ainda não sabia o que fazer com eles.\" (70%)",
-   "t": 429.61
+   "t": 380.79
   },
   {
    "tipo": "fala",
    "msg": "lurdes: \"Tá parecendo cantor de casamento.\" → ouvido \"está parecendo o cantor de casamento.\" (73%)",
-   "t": 448.84
+   "t": 465.71
   },
   {
    "tipo": "cortada?",
    "msg": "tavinho: \"Reunião? Você? Com quem?\" termina com energia alta",
-   "t": 465.08
+   "t": 482.17
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Dia vinte. Vinte e seis milhões de reais. Em um dia.\" → ouvido \"Dia 20, 26 milhões de reais em um dia.\" (70%)",
-   "t": 488.98
+   "msg": "narrador: \"Dia vinte. Vinte e seis milhões de reais. Em um dia.\" → ouvido \"Dia 20, 26 milhões de reais, em um dia.\" (70%)",
+   "t": 506.06
   },
   {
    "tipo": "fala",
    "msg": "narrador: \"Dia vinte e cinco, oitocentos e trinta e oito milhões. Somando tudo, o Juninho passou de um bilhão e seiscentos milhões.\" → ouvido \"Dia 25, 838 milhões.  Somando tudo, o Juninho passou de 1 bilhão e 600 milhões.\" (67%)",
-   "t": 583.04
+   "t": 601.61
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Dia vinte e seis. Um bilhão, seiscentos e setenta e sete milhões de reais. Em um dia.\" → ouvido \"Dia 26, R$ 1.677.000.000 em um dia.\" (37%)",
-   "t": 643.44
+   "msg": "narrador: \"Dia vinte e seis. Um bilhão, seiscentos e setenta e sete milhões de reais. Em um dia.\" → ouvido \"Dia 26, R$ 1.677.000.000. Em um dia...\" (37%)",
+   "t": 661.79
   },
   {
    "tipo": "fala",
    "msg": "narrador: \"Dia vinte e sete. Três bilhões, trezentos e cinquenta e cinco milhões.\" → ouvido \"Dia 27, 3.355.000.000\" (11%)",
-   "t": 660.29
+   "t": 678.27
   },
   {
    "tipo": "fala",
    "msg": "tavinho: \"Foi.\" → ouvido \"Fui.\" (0%)",
-   "t": 675.98
-  },
-  {
-   "tipo": "cortada?",
-   "msg": "juninho: \"A hamburgueria. Ainda tá de pé?\" termina com energia alta",
-   "t": 676.65
+   "t": 694.36
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Dia vinte e nove. Treze bilhões e quatrocentos milhões de reais.\" → ouvido \"Dia 29. Leise bilhões e 400 milhões de reais.\" (60%)",
-   "t": 740.11
+   "msg": "narrador: \"No dia vinte e oito, ele recebeu seis bilhões e setecentos milhões de reais. E fez uma reunião diferente, na cozinha de casa.\" → ouvido \"No dia 28, ele recebeu R$ 6,7 bilhões e fez uma reunião diferente na cozinha de casa.\" (68%)",
+   "t": 706.84
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Em dois mil e vinte e quatro, tudo o que o Brasil produziu, o PIB, somou cerca de onze trilhões e setecentos bilhões de reais. No dia trinta e nove, o Juninho receberia mais de treze trilhões.\" → ouvido \"Em 2024, tudo o que o Brasil produziu, o PIB, somou cerca de 11 trilhões e 700 bilhões de reais.  No dia 39, o Juninho receberia mais de 13 trilhões.\" (75%)",
-   "t": 754.62
+   "msg": "narrador: \"Dia vinte e nove. Treze bilhões e quatrocentos milhões de reais.\" → ouvido \"Dia 29, 13 bilhões e 400 milhões de reais.\" (60%)",
+   "t": 760.87
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Dia trinta. Vinte e seis bilhões e oitocentos milhões de reais. Somando os trinta dias, mais de cinquenta e três bilhões.\" → ouvido \"Dia 30. 26 bilhões e 800 milhões de reais, somando os 30 dias mais de 53 bilhões.\" (74%)",
-   "t": 788.71
+   "msg": "narrador: \"Em dois mil e vinte e quatro, tudo o que o Brasil produziu, o PIB, somou cerca de onze trilhões e setecentos bilhões de reais. No dia trinta e nove, o Juninho receberia mais de treze trilhões.\" → ouvido \"Em 2024, tudo o que o Brasil produziu, o PIB, somou cerca de 11 trilhões e 700 bilhões  de reais.  No dia 39, o Juninho receberia mais de 13 trilhões.\" (75%)",
+   "t": 775.51
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Onze e cinquenta da noite. Faltavam dez minutos.\" → ouvido \"11h50 da noite, faltavam 10 minutos.\" (57%)",
-   "t": 795.9
+   "msg": "narrador: \"Dia trinta. Vinte e seis bilhões e oitocentos milhões de reais. Somando os trinta dias, mais de cinquenta e três bilhões.\" → ouvido \"dia 30, 26 bilhões e 800 milhões de reais, sumando os 30 dias mais de 53 bilhões.\" (68%)",
+   "t": 810.37
+  },
+  {
+   "tipo": "fala",
+   "msg": "narrador: \"Onze e cinquenta da noite. Faltavam dez minutos.\" → ouvido \"11h50 da noite. Faltavam 10 minutos.\" (57%)",
+   "t": 816.76
   },
   {
    "tipo": "fala",
    "msg": "juninho: \"Mãe, são cinquenta e três bilhões de reais.\" → ouvido \"Mãe, são 53 bilhões de reais.\" (71%)",
-   "t": 803.55
+   "t": 824.44
   },
   {
    "tipo": "fala",
-   "msg": "tavinho: \"E amanhã seriam cento e sete!\" → ouvido \"E amanhã seriam 107\" (60%)",
-   "t": 806.12
+   "msg": "tavinho: \"E amanhã seriam cento e sete!\" → ouvido \"e amanhã seriam 107.\" (60%)",
+   "t": 827.01
   },
   {
    "tipo": "fala",
    "msg": "juninho: \"Mãe, a gente tem cinquenta e três bilhões.\" → ouvido \"Mãe, a gente tem 53 bilhões.\" (71%)",
-   "t": 841.85
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 285 rápido demais (0.74s): 'para ninguém.'",
-   "t": 889.55
+   "t": 863.28
   }
  ],
  "decodificacao_erros": [],
@@ -182,8 +172,8 @@
     "width": 1920,
     "height": 1080,
     "r_frame_rate": "30/1",
-    "duration": "904.566667",
-    "nb_frames": "27137"
+    "duration": "928.433333",
+    "nb_frames": "27853"
    },
    {
     "codec_name": "aac",
@@ -191,41 +181,41 @@
     "sample_rate": "48000",
     "channels": 2,
     "r_frame_rate": "0/0",
-    "duration": "904.554000",
-    "nb_frames": "42402"
+    "duration": "928.426000",
+    "nb_frames": "43521"
    }
   ],
   "format": {
-   "duration": "904.566667",
-   "size": "668106927"
+   "duration": "928.433333",
+   "size": "684984135"
   }
  },
- "duracao": 904.566667,
- "sincronia_av_s": 0.013,
- "lufs": -14.2,
+ "duracao": 928.433333,
+ "sincronia_av_s": 0.007,
+ "lufs": -14.3,
  "pico_dbfs": -1.3,
  "tom_por_personagem_hz": {
-  "tavinho": 122,
+  "narrador": 105,
+  "tavinho": 123,
   "lurdes": 176,
   "juninho": 135,
   "moacir": 96,
-  "narrador": 160,
-  "vizinha": 209,
-  "golpista": 110,
-  "seguranca": 102,
-  "reporter": 205
+  "vizinha": 221,
+  "golpista": 113,
+  "seguranca": 104,
+  "reporter": 208
  },
  "falas": [
   {
    "i": 0,
    "cap": 0,
    "k": 0,
-   "personagem": "tavinho",
-   "texto": "Juninho, aperta! Aperta logo!",
-   "ouvido": "Juninho, aperta, aperta logo",
+   "personagem": "narrador",
+   "texto": "Você já imaginou se o seu salário dobrasse a cada dia?",
+   "ouvido": "Você já imaginou se o seu salário dobrasse a cada dia?",
    "sem": 1.0,
-   "f0": 111.11807363777396,
-   "cps": 11.7,
+   "f0": 90.77876882557068,
+   "cps": 21.1,
    "corte": false,
    "inicio": 1.0
   },
@@ -233,19 +223,32 @@
    "i": 1,
    "cap": 0,
    "k": 1,
-   "personagem": "lurdes",
-   "texto": "Não aperta nada, menino!",
-   "ouvido": "Não aperta nada, menino!",
+   "personagem": "tavinho",
+   "texto": "Juninho, aperta! Aperta logo!",
+   "ouvido": "Juninho, aperta, aperta logo",
    "sem": 1.0,
-   "f0": 186.87757958380482,
-   "cps": 14.7,
+   "f0": 113.39920906597081,
+   "cps": 11.7,
    "corte": false,
-   "inicio": 3.653
+   "inicio": 4.339
   },
   {
    "i": 2,
    "cap": 0,
    "k": 2,
+   "personagem": "lurdes",
+   "texto": "Não aperta nada, menino!",
+   "ouvido": "Não aperta nada, menino!",
+   "sem": 1.0,
+   "f0": 182.08948890139197,
+   "cps": 14.7,
+   "corte": false,
+   "inicio": 6.992
+  },
+  {
+   "i": 3,
+   "cap": 0,
+   "k": 3,
    "personagem": "juninho",
    "texto": "Mãe, são cinquenta e três bilhões de reais.",
    "ouvido": "Mãe, são 53 bilhões de reais.",
@@ -253,153 +256,153 @@
    "f0": 129.1242671020315,
    "cps": 18.1,
    "corte": false,
-   "inicio": 5.467
-  },
-  {
-   "i": 3,
-   "cap": 0,
-   "k": 3,
-   "personagem": "tavinho",
-   "texto": "E amanhã seriam cento e sete!",
-   "ouvido": "E amanhã seriam 107",
-   "sem": 0.6,
-   "f0": 120.13025240488525,
-   "cps": 17.1,
-   "corte": false,
-   "inicio": 8.029
+   "inicio": 8.806
   },
   {
    "i": 4,
    "cap": 0,
    "k": 4,
-   "personagem": "moacir",
-   "texto": "Juninho, se você continuar, o banco não aguenta. O país não aguenta.",
-   "ouvido": "Juninho, se você continuar, o banco não aguenta, o país não aguenta.",
-   "sem": 1.0,
-   "f0": 93.98007519461844,
-   "cps": 16.2,
+   "personagem": "tavinho",
+   "texto": "E amanhã seriam cento e sete!",
+   "ouvido": "e amanhã seriam 107.",
+   "sem": 0.6,
+   "f0": 120.13025240488525,
+   "cps": 18.1,
    "corte": false,
-   "inicio": 9.902
+   "inicio": 11.368
   },
   {
    "i": 5,
    "cap": 0,
    "k": 5,
-   "personagem": "juninho",
-   "texto": "Faltam dez minutos. E eu preciso escolher.",
-   "ouvido": "Faltam 10 minutos, e eu preciso escolher.",
-   "sem": 0.857,
-   "f0": 170.87399398826724,
-   "cps": 16.5,
+   "personagem": "moacir",
+   "texto": "Juninho, se você continuar, o banco não aguenta. O país não aguenta.",
+   "ouvido": "Juninho, se você continuar, o banco não aguenta, o país não aguenta.",
+   "sem": 1.0,
+   "f0": 94.52607313126546,
+   "cps": 16.2,
    "corte": false,
-   "inicio": 14.288
+   "inicio": 13.151
   },
   {
    "i": 6,
    "cap": 0,
    "k": 6,
-   "personagem": "narrador",
-   "texto": "Trinta dias antes, o Juninho ganhava cinquenta reais por dia.",
-   "ouvido": "30 dias antes, o Juninho ganhava 50 reais por dia.",
-   "sem": 1.0,
-   "f0": 156.23959996823126,
-   "cps": 20.8,
+   "personagem": "juninho",
+   "texto": "Faltam dez minutos. E eu preciso escolher.",
+   "ouvido": "Faltam 10 minutos, e eu preciso escolher.",
+   "sem": 0.857,
+   "f0": 145.7767013548729,
+   "cps": 16.5,
    "corte": false,
-   "inicio": 18.08
+   "inicio": 17.537
   },
   {
    "i": 7,
    "cap": 0,
    "k": 7,
    "personagem": "narrador",
-   "texto": "Esta é uma simulação. Um cenário hipotético e fictício.",
-   "ouvido": "Esta é uma simulação. Um cenário hipotético e fictício.",
+   "texto": "Trinta dias antes, o Juninho ganhava cinquenta reais por dia.",
+   "ouvido": "Trinta dias antes, o Juninho ganhava 50 reais por dia.",
    "sem": 1.0,
-   "f0": 172.85945416056498,
-   "cps": 16.9,
+   "f0": 100.14688593728356,
+   "cps": 17.7,
    "corte": false,
-   "inicio": 21.456
+   "inicio": 21.329
   },
   {
    "i": 8,
    "cap": 0,
    "k": 8,
    "personagem": "narrador",
-   "texto": "E se, a partir de hoje, o seu salário dobrasse todo dia?",
-   "ouvido": "e se, a partir de hoje, o seu salário dobrasse todo dia.",
+   "texto": "Esta é uma simulação. Um cenário hipotético e fictício.",
+   "ouvido": "Esta é uma simulação. Um cenário hipotético e fictício.",
    "sem": 1.0,
-   "f0": 170.38049191388274,
-   "cps": 19.7,
+   "f0": 93.17281447436051,
+   "cps": 16.7,
    "corte": false,
-   "inicio": 25.157
+   "inicio": 25.219
   },
   {
    "i": 9,
    "cap": 0,
    "k": 9,
    "personagem": "narrador",
-   "texto": "Cinquenta reais no primeiro dia. Cem no segundo. Duzentos no terceiro.",
-   "ouvido": "50 reais no primeiro dia, 100 no segundo, 200 no terceiro.",
-   "sem": 0.818,
-   "f0": 140.0,
-   "cps": 16.9,
+   "texto": "Foi exatamente isso que aconteceu com ele.",
+   "ouvido": "Foi exatamente isso que aconteceu com ele.",
+   "sem": 1.0,
+   "f0": 99.28168531996317,
+   "cps": 18.1,
    "corte": false,
-   "inicio": 28.446
+   "inicio": 28.961
   },
   {
    "i": 10,
    "cap": 0,
    "k": 10,
    "personagem": "narrador",
-   "texto": "Parece pouco. Mas em trinta dias, uma única pessoa vai ter nas mãos um dinheiro capaz de abalar um país inteiro.",
-   "ouvido": "Parece pouco, mas em 30 dias, uma única pessoa vai ter nas mãos um dinheiro capaz de abalar um país inteiro.",
-   "sem": 1.0,
-   "f0": 156.23959996823126,
-   "cps": 19.3,
+   "texto": "Cinquenta reais no primeiro dia. Cem no segundo. Duzentos no terceiro.",
+   "ouvido": "50 reais no primeiro dia, 100 no segundo, 200 no terceiro.",
+   "sem": 0.818,
+   "f0": 109.84177370554511,
+   "cps": 15.8,
    "corte": false,
-   "inicio": 33.05
+   "inicio": 31.735
   },
   {
    "i": 11,
    "cap": 0,
    "k": 11,
    "personagem": "narrador",
-   "texto": "E ainda vai ter que decidir se quer continuar.",
-   "ouvido": "e ainda vai ter que decidir se quer continuar.",
+   "texto": "Parece pouco. Mas em trinta dias, uma única pessoa vai ter nas mãos um dinheiro capaz de abalar um país inteiro.",
+   "ouvido": "Parece pouco, mas em 30 dias, uma única pessoa vai ter nas mãos um dinheiro capaz de abalar  um país inteiro.",
    "sem": 1.0,
-   "f0": 174.36294713023523,
-   "cps": 22.5,
+   "f0": 93.71255909773652,
+   "cps": 19.2,
    "corte": false,
-   "inicio": 39.295
+   "inicio": 36.626
   },
   {
    "i": 12,
+   "cap": 0,
+   "k": 12,
+   "personagem": "narrador",
+   "texto": "E ainda vai ter que decidir se quer continuar.",
+   "ouvido": "e ainda vai ter que decidir se quer continuar.",
+   "sem": 1.0,
+   "f0": 104.57945889997843,
+   "cps": 17.2,
+   "corte": false,
+   "inicio": 42.913
+  },
+  {
+   "i": 13,
    "cap": 1,
    "k": 0,
    "personagem": "narrador",
    "texto": "Zona Leste de São Paulo. Segunda-feira, seis e meia da manhã.",
-   "ouvido": "zona leste de São Paulo, segunda-feira, seis e meia da manhã.",
-   "sem": 1.0,
-   "f0": 134.4522123071406,
-   "cps": 15.7,
+   "ouvido": "Zona leste de São Paulo, segunda-feira, 6h30 da manhã.",
+   "sem": 0.818,
+   "f0": 109.84177370554511,
+   "cps": 17.8,
    "corte": false,
-   "inicio": 51.241
+   "inicio": 55.482
   },
   {
-   "i": 13,
+   "i": 14,
    "cap": 1,
    "k": 1,
    "personagem": "narrador",
    "texto": "O Juninho tinha vinte e quatro anos, uma moto financiada e um aplicativo de entregas no celular.",
    "ouvido": "O Juninho tinha 24 anos, uma moto financiada e um aplicativo de entregas no celular.",
    "sem": 1.0,
-   "f0": 173.35869045284167,
-   "cps": 19.5,
+   "f0": 98.70986488984056,
+   "cps": 18.3,
    "corte": false,
-   "inicio": 55.587
+   "inicio": 59.355
   },
   {
-   "i": 14,
+   "i": 15,
    "cap": 1,
    "k": 2,
    "personagem": "lurdes",
@@ -409,10 +412,10 @@
    "f0": 176.38894698528225,
    "cps": 15.5,
    "corte": false,
-   "inicio": 60.958
+   "inicio": 65.065
   },
   {
-   "i": 15,
+   "i": 16,
    "cap": 1,
    "k": 3,
    "personagem": "juninho",
@@ -422,10 +425,10 @@
    "f0": 105.185281542294,
    "cps": 12.2,
    "corte": false,
-   "inicio": 65.072
+   "inicio": 69.178
   },
   {
-   "i": 16,
+   "i": 17,
    "cap": 1,
    "k": 4,
    "personagem": "lurdes",
@@ -435,62 +438,62 @@
    "f0": 167.45345704323654,
    "cps": 14.7,
    "corte": false,
-   "inicio": 67.385
+   "inicio": 71.492
   },
   {
-   "i": 17,
+   "i": 18,
    "cap": 1,
    "k": 5,
    "personagem": "narrador",
    "texto": "Foi aí que o celular vibrou.",
    "ouvido": "Foi aí que o celular vibrou.",
    "sem": 1.0,
-   "f0": 156.69214336577176,
-   "cps": 21.9,
+   "f0": 89.2207323072727,
+   "cps": 16.5,
    "corte": false,
-   "inicio": 70.268
+   "inicio": 74.374
   },
   {
-   "i": 18,
+   "i": 19,
    "cap": 1,
    "k": 6,
    "personagem": "juninho",
    "texto": "Ué. Mensagem sem número.",
    "ouvido": "MENSAGEM SEM NÚMERO",
    "sem": 0.857,
-   "f0": 140.81101174949947,
+   "f0": 142.4471568943761,
    "cps": 17.6,
    "corte": false,
-   "inicio": 71.999
+   "inicio": 76.517
   },
   {
-   "i": 19,
+   "i": 20,
    "cap": 1,
    "k": 7,
    "personagem": "juninho",
    "texto": "A partir de hoje, o que você ganha por dia vai dobrar. Todo dia. Durante trinta dias.",
    "ouvido": "A partir de hoje, o que você ganha por dia vai dobrar, todo dia, durante 30 dias.",
    "sem": 1.0,
-   "f0": 132.9078969330727,
+   "f0": 131.38131953396004,
    "cps": 16.8,
    "corte": false,
-   "inicio": 73.543
+   "inicio": 78.062
   },
   {
-   "i": 20,
+   "i": 21,
    "cap": 1,
    "k": 8,
    "personagem": "lurdes",
    "texto": "É golpe. Apaga isso.",
    "ouvido": "É golpe? Apaga isso.",
    "sem": 1.0,
-   "f0": 157.14468676331222,
+   "f0": 155.33972608949827,
    "cps": 13.9,
    "corte": false,
-   "inicio": 78.791
+   "inicio": 83.309
   },
   {
-   "i": 21,
+   "i": 22,
    "cap": 1,
    "k": 9,
    "personagem": "juninho",
@@ -500,10 +503,10 @@
    "f0": 96.46498323022192,
    "cps": 16.5,
    "corte": false,
-   "inicio": 80.413
+   "inicio": 84.931
   },
   {
-   "i": 22,
+   "i": 23,
    "cap": 1,
    "k": 10,
    "personagem": "lurdes",
@@ -513,90 +516,103 @@
    "f0": 174.36294713023523,
    "cps": 17.6,
    "corte": false,
-   "inicio": 82.595
-  },
-  {
-   "i": 23,
-   "cap": 1,
-   "k": 11,
-   "personagem": "narrador",
-   "texto": "Naquele dia, o Juninho fez as entregas de sempre. E, às onze da noite, caíram cinquenta reais a mais na conta dele.",
-   "ouvido": "Naquele dia, o Juninho fez as entregas de sempre, e às 11 da noite, caíram 50 reais a mais na conta dele.",
-   "sem": 0.955,
-   "f0": 170.38049191388274,
-   "cps": 19.1,
-   "corte": false,
-   "inicio": 85.718
+   "inicio": 87.113
   },
   {
    "i": 24,
    "cap": 1,
-   "k": 12,
-   "personagem": "juninho",
-   "texto": "Cinquenta reais. Remetente, Dia um.",
-   "ouvido": "R$ 50,00.  Remetente dia 1.",
-   "sem": 0.727,
-   "f0": 162.69723828964504,
-   "cps": 12.7,
+   "k": 11,
+   "personagem": "narrador",
+   "texto": "Dia um.",
+   "ouvido": "Dia 1",
+   "sem": 1.0,
+   "f0": 90.77876882557068,
+   "cps": 11.6,
    "corte": false,
-   "inicio": 92.182
+   "inicio": 90.236
   },
   {
    "i": 25,
    "cap": 1,
-   "k": 13,
-   "personagem": "tavinho",
-   "texto": "Cinquenta conto? Isso aí é o que você tira num dia ruim.",
-   "ouvido": "50 conto?  Isso aí é o que você tira num dia ruim?",
-   "sem": 1.0,
-   "f0": 134.84164917830947,
-   "cps": 15.1,
+   "k": 12,
+   "personagem": "narrador",
+   "texto": "Naquele dia, o Juninho fez as entregas de sempre. E, às onze da noite, caíram cinquenta reais a mais na conta dele.",
+   "ouvido": "Naquele dia, o Juninho fez as entregas de sempre, e às 11 da noite, queiram 50 reais a mais na conta dele.",
+   "sem": 0.909,
+   "f0": 104.27742241858917,
+   "cps": 19.2,
    "corte": false,
-   "inicio": 95.11
+   "inicio": 91.288
   },
   {
    "i": 26,
    "cap": 1,
-   "k": 14,
+   "k": 13,
    "personagem": "juninho",
-   "texto": "Mas o aplicativo já tinha me pagado. Esse veio a mais.",
-   "ouvido": "Mas o aplicativo já tinha me pagado, esse veio a mais?",
-   "sem": 1.0,
-   "f0": 139.1936593344566,
-   "cps": 19.2,
+   "texto": "Cinquenta reais. Remetente, Dia um.",
+   "ouvido": "R$ 50,00. Remetente dia 1.",
+   "sem": 0.727,
+   "f0": 160.8177696995849,
+   "cps": 12.7,
    "corte": false,
-   "inicio": 99.009
+   "inicio": 97.733
   },
   {
    "i": 27,
    "cap": 1,
-   "k": 15,
+   "k": 14,
    "personagem": "tavinho",
-   "texto": "Então tá. Amanhã vem cem e depois de amanhã vem duzentos.",
-   "ouvido": "Então tá, amanhã vem 100 e depois de amanhã vem 200.",
-   "sem": 0.818,
-   "f0": 130.62461881515304,
-   "cps": 15.0,
+   "texto": "Cinquenta conto? Isso aí é o que você tira num dia ruim.",
+   "ouvido": "50 conto?  Isso aí é o que você tira num dia ruim?",
+   "sem": 1.0,
+   "f0": 138.39196284940545,
+   "cps": 15.1,
    "corte": false,
-   "inicio": 102.001
+   "inicio": 100.661
   },
   {
    "i": 28,
    "cap": 1,
-   "k": 16,
+   "k": 15,
    "personagem": "juninho",
-   "texto": "Foi o que a mensagem disse.",
-   "ouvido": "Foi o que a mensagem disse.",
+   "texto": "Mas o aplicativo já tinha me pagado. Esse veio a mais.",
+   "ouvido": "Mas o aplicativo já tinha me pagado.  Esse veio a mais?",
    "sem": 1.0,
-   "f0": 145.7767013548729,
-   "cps": 18.2,
+   "f0": 138.79281109193101,
+   "cps": 19.2,
    "corte": false,
-   "inicio": 105.987
+   "inicio": 104.56
   },
   {
    "i": 29,
    "cap": 1,
+   "k": 16,
+   "personagem": "tavinho",
+   "texto": "Então tá. Amanhã vem cem e depois de amanhã vem duzentos.",
+   "ouvido": "Então tá, amanhã vem 100 e depois de amanhã vem 200.",
+   "sem": 0.818,
+   "f0": 126.54474913291185,
+   "cps": 15.0,
+   "corte": false,
+   "inicio": 107.552
+  },
+  {
+   "i": 30,
+   "cap": 1,
    "k": 17,
+   "personagem": "juninho",
+   "texto": "Foi o que a mensagem disse.",
+   "ouvido": "Foi o que a mensagem disse.",
+   "sem": 1.0,
+   "f0": 129.19660093493002,
+   "cps": 18.2,
+   "corte": false,
+   "inicio": 111.538
+  },
+  {
+   "i": 31,
+   "cap": 1,
+   "k": 18,
    "personagem": "tavinho",
    "texto": "Juninho, ninguém dobra o salário de ninguém. Nem uma vez.",
    "ouvido": "Juninho, ninguém dobra o salário de ninguém.",
@@ -604,114 +620,114 @@
    "f0": 115.03664404201064,
    "cps": 21.0,
    "corte": false,
-   "inicio": 107.654
-  },
-  {
-   "i": 30,
-   "cap": 1,
-   "k": 18,
-   "personagem": "narrador",
-   "texto": "No segundo dia, caíram cem reais. No terceiro, duzentos.",
-   "ouvido": "No segundo dia, caíram 100 reais. No terceiro, 200.",
-   "sem": 0.778,
-   "f0": 161.7520759368412,
-   "cps": 15.8,
-   "corte": false,
-   "inicio": 110.814
-  },
-  {
-   "i": 31,
-   "cap": 1,
-   "k": 19,
-   "personagem": "juninho",
-   "texto": "Tavinho. Caiu.",
-   "ouvido": "Tavinho caiu.",
-   "sem": 1.0,
-   "f0": 99.5684212738097,
-   "cps": 12.2,
-   "corte": false,
-   "inicio": 114.807
+   "inicio": 113.205
   },
   {
    "i": 32,
    "cap": 1,
-   "k": 20,
-   "personagem": "tavinho",
-   "texto": "Duzentos?",
-   "ouvido": "200.",
-   "sem": 0.0,
-   "f0": 106.71479162790334,
-   "cps": 11.7,
+   "k": 19,
+   "personagem": "narrador",
+   "texto": "Dia dois, cem reais. Dia três, duzentos.",
+   "ouvido": "Dia 2, 100 reais.  Dia 3, 200.",
+   "sem": 0.571,
+   "f0": 105.18879103715852,
+   "cps": 14.0,
    "corte": false,
-   "inicio": 116.138
+   "inicio": 116.365
   },
   {
    "i": 33,
    "cap": 1,
-   "k": 21,
+   "k": 20,
    "personagem": "juninho",
-   "texto": "Duzentos. Certinho.",
-   "ouvido": "200, certinho.",
-   "sem": 0.5,
-   "f0": 96.73390159774432,
-   "cps": 12.5,
+   "texto": "Tavinho. Caiu.",
+   "ouvido": "Tavinho caiu.",
+   "sem": 1.0,
+   "f0": 100.72535060075741,
+   "cps": 12.2,
    "corte": false,
-   "inicio": 117.088
+   "inicio": 119.666
   },
   {
    "i": 34,
    "cap": 1,
+   "k": 21,
+   "personagem": "tavinho",
+   "texto": "Duzentos?",
+   "ouvido": "200",
+   "sem": 0.0,
+   "f0": 115.03664404201064,
+   "cps": 11.7,
+   "corte": false,
+   "inicio": 120.997
+  },
+  {
+   "i": 35,
+   "cap": 1,
    "k": 22,
+   "personagem": "juninho",
+   "texto": "Duzentos. Certinho.",
+   "ouvido": "200, certinho.",
+   "sem": 0.5,
+   "f0": 96.45532845990527,
+   "cps": 12.5,
+   "corte": false,
+   "inicio": 121.947
+  },
+  {
+   "i": 36,
+   "cap": 1,
+   "k": 23,
    "personagem": "tavinho",
    "texto": "Tá. Isso aí paga uma pizza e meia. Me chama quando der pra comprar uma moto.",
    "ouvido": "Tá, isso aí, paga uma pizza e meia.  Me chama quando der pra comprar uma moto.",
    "sem": 1.0,
-   "f0": 130.62461881515304,
+   "f0": 135.23108604947836,
    "cps": 11.3,
    "corte": false,
-   "inicio": 118.791
+   "inicio": 123.65
   },
   {
-   "i": 35,
+   "i": 37,
    "cap": 2,
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia quatro, quatrocentos reais. Dia cinco, oitocentos.",
-   "ouvido": "Dia 4, R$ 400.  Dia 5, R$ 800.",
-   "sem": 0.533,
-   "f0": 161.7493775621182,
-   "cps": 16.3,
+   "ouvido": "Dia 4, 400 reais, dia 5, 800.",
+   "sem": 0.714,
+   "f0": 116.37330545999029,
+   "cps": 19.0,
    "corte": false,
-   "inicio": 131.038
+   "inicio": 135.897
   },
   {
-   "i": 36,
+   "i": 38,
    "cap": 2,
    "k": 1,
    "personagem": "lurdes",
    "texto": "Oitocentos reais? De onde, Juninho?",
    "ouvido": "800 reais de onde, Juninho?",
    "sem": 0.8,
-   "f0": 174.86798426880657,
-   "cps": 17.3,
+   "f0": 195.71579078506272,
+   "cps": 18.7,
    "corte": false,
-   "inicio": 134.808
+   "inicio": 139.195
   },
   {
-   "i": 37,
+   "i": 39,
    "cap": 2,
    "k": 2,
    "personagem": "juninho",
    "texto": "Eu não sei, mãe. Mas paguei a sua conta de luz.",
    "ouvido": "Eu não sei, mãe, mas paguei a sua conta de luz.",
    "sem": 1.0,
-   "f0": 146.62117719488774,
+   "f0": 165.53009004380073,
    "cps": 18.1,
    "corte": false,
-   "inicio": 137.01
+   "inicio": 141.245
   },
   {
-   "i": 38,
+   "i": 40,
    "cap": 2,
    "k": 3,
    "personagem": "lurdes",
@@ -721,49 +737,49 @@
    "f0": 171.36749606265175,
    "cps": 15.3,
    "corte": false,
-   "inicio": 139.791
+   "inicio": 144.027
   },
   {
-   "i": 39,
+   "i": 41,
    "cap": 2,
    "k": 4,
    "personagem": "juninho",
    "texto": "As duas.",
    "ouvido": "as duas.",
    "sem": 1.0,
-   "f0": 113.42569304370005,
+   "f0": 117.73335399655505,
    "cps": 10.1,
    "corte": false,
-   "inicio": 141.541
+   "inicio": 145.777
   },
   {
-   "i": 40,
+   "i": 42,
    "cap": 2,
    "k": 5,
    "personagem": "lurdes",
    "texto": "Hum. Continua sendo golpe. Mas é um golpe educado.",
-   "ouvido": "Hum, continua sendo golpe, mas é um golpe educado.",
-   "sem": 1.0,
+   "ouvido": "Hmm, continua sendo golpe, mas é um golpe educado.",
+   "sem": 0.889,
    "f0": 171.36749606265175,
    "cps": 16.0,
    "corte": false,
-   "inicio": 142.516
+   "inicio": 146.752
   },
   {
-   "i": 41,
+   "i": 43,
    "cap": 2,
    "k": 6,
    "personagem": "narrador",
    "texto": "No dia seis, mil e seiscentos. No dia sete, três mil e duzentos.",
-   "ouvido": "no dia 6.600, no dia 7.3200.",
-   "sem": 0.381,
-   "f0": 179.47217146890208,
-   "cps": 17.1,
+   "ouvido": "No dia 6, 1.600 No dia 7, 3.200",
+   "sem": 0.348,
+   "f0": 114.70536288444382,
+   "cps": 13.3,
    "corte": false,
-   "inicio": 146.092
+   "inicio": 150.327
   },
   {
-   "i": 42,
+   "i": 44,
    "cap": 2,
    "k": 7,
    "personagem": "tavinho",
@@ -773,75 +789,75 @@
    "f0": 131.38131953396004,
    "cps": 11.9,
    "corte": false,
-   "inicio": 150.282
+   "inicio": 155.595
   },
   {
-   "i": 43,
+   "i": 45,
    "cap": 2,
    "k": 8,
    "personagem": "juninho",
    "texto": "Pra quê?",
    "ouvido": "Pra quê?",
    "sem": 1.0,
-   "f0": 131.38131953396004,
+   "f0": 131.00296917455654,
    "cps": 13.1,
    "corte": false,
-   "inicio": 153.496
+   "inicio": 158.81
   },
   {
-   "i": 44,
+   "i": 46,
    "cap": 2,
    "k": 9,
    "personagem": "tavinho",
    "texto": "Se dobra todo dia, eu quero ver onde isso termina.",
    "ouvido": "Se dobra todo dia, eu quero ver onde isso termina.",
    "sem": 1.0,
-   "f0": 128.38056604865398,
+   "f0": 123.29322230346078,
    "cps": 17.0,
    "corte": false,
-   "inicio": 154.288
+   "inicio": 159.602
   },
   {
-   "i": 45,
+   "i": 47,
    "cap": 2,
    "k": 10,
    "personagem": "tavinho",
    "texto": "Dia oito, seis mil e quatrocentos. Dia nove, doze mil e oitocentos. Dia dez, vinte e cinco mil e seiscentos.",
    "ouvido": "Dia 8, 6.400  Dia 9, 12.800  Dia 10, 25.600",
    "sem": 0.312,
-   "f0": 129.87227637178333,
+   "f0": 126.90598947993546,
    "cps": 10.9,
    "corte": false,
-   "inicio": 157.408
+   "inicio": 162.721
   },
   {
-   "i": 46,
+   "i": 48,
    "cap": 2,
    "k": 11,
    "personagem": "juninho",
    "texto": "Vinte e cinco mil num dia só?",
    "ouvido": "25 mil num dia só?",
    "sem": 0.667,
-   "f0": 142.4471568943761,
+   "f0": 154.4450351029245,
    "cps": 18.1,
    "corte": false,
-   "inicio": 167.456
+   "inicio": 172.77
   },
   {
-   "i": 47,
+   "i": 49,
    "cap": 2,
    "k": 12,
    "personagem": "tavinho",
    "texto": "Calma, que piora. Dia vinte, vinte e seis milhões.",
    "ouvido": "Calma que piora, dia 20, 26 milhões.",
    "sem": 0.625,
-   "f0": 129.1242671020315,
+   "f0": 126.17506476551623,
    "cps": 14.2,
    "corte": false,
-   "inicio": 169.242
+   "inicio": 174.556
   },
   {
-   "i": 48,
+   "i": 50,
    "cap": 2,
    "k": 13,
    "personagem": "juninho",
@@ -851,75 +867,75 @@
    "f0": 131.38131953396004,
    "cps": 15.6,
    "corte": false,
-   "inicio": 172.947
+   "inicio": 178.261
   },
   {
-   "i": 49,
+   "i": 51,
    "cap": 2,
    "k": 14,
    "personagem": "tavinho",
    "texto": "Eu não tô inventando. Eu tô multiplicando por dois.",
    "ouvido": "Eu não tô inventando. Eu tô multiplicando por dois.",
    "sem": 1.0,
-   "f0": 139.1936593344566,
+   "f0": 143.27234487954848,
    "cps": 16.2,
    "corte": false,
-   "inicio": 174.796
+   "inicio": 180.109
   },
   {
-   "i": 50,
+   "i": 52,
    "cap": 2,
    "k": 15,
    "personagem": "narrador",
    "texto": "É assim que funciona um crescimento exponencial. No começo, parece que nada acontece.",
-   "ouvido": "É assim que funciona um crescimento exponencial. No começo, parece que nada acontece.",
+   "ouvido": "É assim que funciona um crescimento exponencial.  No começo parece que nada acontece.",
    "sem": 1.0,
-   "f0": 145.7767013548729,
-   "cps": 19.5,
+   "f0": 106.40747564181561,
+   "cps": 20.6,
    "corte": false,
-   "inicio": 178.395
+   "inicio": 183.709
   },
   {
-   "i": 51,
+   "i": 53,
    "cap": 2,
    "k": 16,
    "personagem": "narrador",
    "texto": "Uma folha de papel tem só um décimo de milímetro de espessura. Dobrada ao meio, fica com o dobro.",
-   "ouvido": "Uma folha de papel tem só um décimo de milímetro de espessura, dobrada ao meio, fica com o dobro.",
+   "ouvido": "Uma folha de papel tem só um décimo de milímetro de espessura.  Dobrada ao meio, fica com o dobro.",
    "sem": 1.0,
-   "f0": 158.5128183713906,
-   "cps": 19.8,
+   "f0": 101.8957227989531,
+   "cps": 17.5,
    "corte": false,
-   "inicio": 183.204
+   "inicio": 188.293
   },
   {
-   "i": 52,
+   "i": 54,
    "cap": 2,
    "k": 17,
    "personagem": "narrador",
    "texto": "Se fosse possível dobrar a mesma folha quarenta e duas vezes, ela chegaria até a Lua.",
    "ouvido": "Se fosse possível dobrar a mesma folha 42 vezes, ela chegaria até a lua.",
    "sem": 0.867,
-   "f0": 181.55753765114136,
-   "cps": 20.7,
+   "f0": 98.42478041356446,
+   "cps": 18.8,
    "corte": false,
-   "inicio": 188.563
+   "inicio": 194.28
   },
   {
-   "i": 53,
+   "i": 55,
    "cap": 2,
    "k": 18,
    "personagem": "tavinho",
    "texto": "Juninho. No dia trinta, você ganha vinte e seis bilhões.",
    "ouvido": "Juninho, no dia 30, você ganha 26 bilhões.",
    "sem": 0.778,
-   "f0": 129.87227637178333,
+   "f0": 124.00745267433047,
    "cps": 14.7,
    "corte": false,
-   "inicio": 193.112
+   "inicio": 199.241
   },
   {
-   "i": 54,
+   "i": 56,
    "cap": 2,
    "k": 19,
    "personagem": "juninho",
@@ -929,75 +945,75 @@
    "f0": 158.05501667285836,
    "cps": 12.2,
    "corte": false,
-   "inicio": 197.101
+   "inicio": 203.231
   },
   {
-   "i": 55,
+   "i": 57,
    "cap": 2,
    "k": 20,
    "personagem": "tavinho",
    "texto": "Por dia.",
    "ouvido": "por dia.",
    "sem": 1.0,
-   "f0": 109.52910697788562,
+   "f0": 109.21641920298285,
    "cps": 14.4,
    "corte": false,
-   "inicio": 197.935
+   "inicio": 204.065
   },
   {
-   "i": 56,
+   "i": 58,
    "cap": 2,
    "k": 21,
    "personagem": "juninho",
    "texto": "Tavinho, isso não existe.",
-   "ouvido": "Tavinho, isso não existe.",
-   "sem": 1.0,
-   "f0": 136.8229358207986,
+   "ouvido": "Tá, Vinho, isso não existe.",
+   "sem": 0.667,
+   "f0": 137.2123726919675,
    "cps": 16.1,
    "corte": false,
-   "inicio": 199.271
+   "inicio": 205.401
   },
   {
-   "i": 57,
+   "i": 59,
    "cap": 2,
    "k": 22,
    "personagem": "tavinho",
    "texto": "Até semana passada, cinquenta reais caindo do nada também não existiam.",
-   "ouvido": "até semana passada. 50 reais caindo do nada também não existiam.",
+   "ouvido": "Até semana passada, 50 reais caindo do nada também não existiam.",
    "sem": 1.0,
    "f0": 124.00745267433047,
    "cps": 14.3,
    "corte": false,
-   "inicio": 201.001
+   "inicio": 207.13
   },
   {
-   "i": 58,
+   "i": 60,
    "cap": 3,
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia dez. Vinte e cinco mil e seiscentos reais.",
-   "ouvido": "dia 10, 25 mil e 600 reais.",
-   "sem": 0.5,
-   "f0": 153.128615857749,
-   "cps": 16.1,
+   "ouvido": "Dia 10. 25.600 reais.",
+   "sem": 0.286,
+   "f0": 91.04474445069599,
+   "cps": 17.4,
    "corte": false,
-   "inicio": 211.469
+   "inicio": 217.599
   },
   {
-   "i": 59,
+   "i": 61,
    "cap": 3,
    "k": 1,
    "personagem": "narrador",
    "texto": "Somando tudo, o Juninho já tinha recebido mais de cinquenta mil reais em dez dias.",
    "ouvido": "Somando tudo, o Juninho já tinha recebido mais de 50 mil reais em 10 dias.",
    "sem": 0.933,
-   "f0": 166.48899610038094,
-   "cps": 19.4,
+   "f0": 106.40747564181561,
+   "cps": 16.7,
    "corte": false,
-   "inicio": 214.779
+   "inicio": 220.696
   },
   {
-   "i": 60,
+   "i": 62,
    "cap": 3,
    "k": 2,
    "personagem": "juninho",
@@ -1007,88 +1023,88 @@
    "f0": 124.73414353448851,
    "cps": 14.4,
    "corte": false,
-   "inicio": 219.462
+   "inicio": 226.043
   },
   {
-   "i": 61,
+   "i": 63,
    "cap": 3,
    "k": 3,
    "personagem": "lurdes",
    "texto": "Se for bicho, eu não quero.",
    "ouvido": "Se for bicho, eu não quero.",
    "sem": 1.0,
-   "f0": 192.4048556081829,
+   "f0": 172.8652215964435,
    "cps": 17.6,
    "corte": false,
-   "inicio": 220.89
+   "inicio": 227.471
   },
   {
-   "i": 62,
+   "i": 64,
    "cap": 3,
    "k": 4,
    "personagem": "juninho",
    "texto": "Pode abrir.",
    "ouvido": "Pode abrir.",
    "sem": 1.0,
-   "f0": 131.38131953396004,
+   "f0": 129.87227637178333,
    "cps": 17.7,
    "corte": false,
-   "inicio": 222.606
+   "inicio": 229.187
   },
   {
-   "i": 63,
+   "i": 65,
    "cap": 3,
    "k": 5,
    "personagem": "lurdes",
    "texto": "Juninho! Uma máquina de costura industrial?",
    "ouvido": "Juninho, uma máquina de costura industrial?",
    "sem": 1.0,
-   "f0": 180.51184318154108,
+   "f0": 179.47217146890208,
    "cps": 16.2,
    "corte": false,
-   "inicio": 223.406
+   "inicio": 229.987
   },
   {
-   "i": 64,
+   "i": 66,
    "cap": 3,
    "k": 6,
    "personagem": "juninho",
    "texto": "A senhora vive dizendo que a sua faz barulho de trator.",
    "ouvido": "A senhora vive dizendo que a sua faz barulho de trator.",
    "sem": 1.0,
-   "f0": 155.79486093311834,
+   "f0": 154.4450351029245,
    "cps": 22.4,
    "corte": false,
-   "inicio": 226.244
+   "inicio": 232.825
   },
   {
-   "i": 65,
+   "i": 67,
    "cap": 3,
    "k": 7,
    "personagem": "lurdes",
    "texto": "E faz! Ai, meu filho. Isso deve ter custado uma fortuna.",
    "ouvido": "E faz, ai, meu filho, isso deve ter custado uma fortuna.",
    "sem": 1.0,
-   "f0": 163.62881479857438,
+   "f0": 162.68638217409753,
    "cps": 17.4,
    "corte": false,
-   "inicio": 228.877
+   "inicio": 235.458
   },
   {
-   "i": 66,
+   "i": 68,
    "cap": 3,
    "k": 8,
    "personagem": "juninho",
    "texto": "Custou o dia de ontem.",
    "ouvido": "Custou o dia de ontem.",
    "sem": 1.0,
-   "f0": 126.17506476551623,
+   "f0": 126.54052712272585,
    "cps": 17.2,
    "corte": false,
-   "inicio": 232.276
+   "inicio": 238.857
   },
   {
-   "i": 67,
+   "i": 69,
    "cap": 3,
    "k": 9,
    "personagem": "lurdes",
@@ -1098,36 +1114,36 @@
    "f0": 173.35869045284167,
    "cps": 17.8,
    "corte": false,
-   "inicio": 233.735
+   "inicio": 240.316
   },
   {
-   "i": 68,
+   "i": 70,
    "cap": 3,
    "k": 10,
    "personagem": "juninho",
    "texto": "Então a senhora fica com a máquina e eu volto pra moto.",
-   "ouvido": "Então a senhora fica com a máquina, e eu volto pra moto.",
-   "sem": 1.0,
+   "ouvido": "Então a senhora fica com a máquina, e eu volto para a moto.",
+   "sem": 0.88,
    "f0": 136.0144717615048,
    "cps": 18.1,
    "corte": false,
-   "inicio": 235.713
+   "inicio": 242.294
   },
   {
-   "i": 69,
+   "i": 71,
    "cap": 3,
    "k": 11,
    "personagem": "narrador",
    "texto": "No dia onze, ele recebeu cinquenta e um mil reais. No dia doze, mais de cem mil.",
-   "ouvido": "No dia 11, ele recebeu R$50.000 e R$1.000, no dia 12 mais de R$100.000.",
-   "sem": 0.649,
-   "f0": 153.55549715724763,
-   "cps": 16.0,
+   "ouvido": "No dia 11, ele recebeu 50 e 1 mil reais, no dia 12, mais de 100 mil.",
+   "sem": 0.882,
+   "f0": 98.14133790304791,
+   "cps": 19.6,
    "corte": false,
-   "inicio": 239.202
+   "inicio": 245.783
   },
   {
-   "i": 70,
+   "i": 72,
    "cap": 3,
    "k": 12,
    "personagem": "tavinho",
@@ -1137,10 +1153,10 @@
    "f0": 119.7833035955643,
    "cps": 16.7,
    "corte": false,
-   "inicio": 244.649
+   "inicio": 250.314
   },
   {
-   "i": 71,
+   "i": 73,
    "cap": 3,
    "k": 13,
    "personagem": "lurdes",
@@ -1150,88 +1166,88 @@
    "f0": 203.79144559790626,
    "cps": 19.2,
    "corte": false,
-   "inicio": 248.294
-  },
-  {
-   "i": 72,
-   "cap": 3,
-   "k": 14,
-   "personagem": "tavinho",
-   "texto": "Por quê, Dona Lurdes?",
-   "ouvido": "Por que, Dona Lourdes?",
-   "sem": 0.75,
-   "f0": 136.0144717615048,
-   "cps": 12.9,
-   "corte": false,
-   "inicio": 249.41
-  },
-  {
-   "i": 73,
-   "cap": 3,
-   "k": 15,
-   "personagem": "lurdes",
-   "texto": "Porque dinheiro que aparece rápido chama gente rápido também.",
-   "ouvido": "Porque dinheiro que aparece rápido chama gente rápido também.",
-   "sem": 1.0,
-   "f0": 195.71579078506272,
-   "cps": 18.5,
-   "corte": false,
-   "inicio": 251.215
+   "inicio": 253.959
   },
   {
    "i": 74,
    "cap": 3,
-   "k": 16,
-   "personagem": "narrador",
-   "texto": "A Dona Lurdes tinha razão. Mas o primeiro a aparecer não foi um vizinho.",
-   "ouvido": "A Dona Lourdes tinha razão, mas o primeiro a aparecer não foi um vizinho.",
-   "sem": 0.929,
-   "f0": 150.91750562599972,
-   "cps": 20.5,
+   "k": 14,
+   "personagem": "tavinho",
+   "texto": "Por quê, Dona Lurdes?",
+   "ouvido": "Por quê, Dona Lourdes?",
+   "sem": 0.75,
+   "f0": 136.80239558079444,
+   "cps": 12.9,
    "corte": false,
-   "inicio": 254.96
+   "inicio": 255.075
   },
   {
    "i": 75,
    "cap": 3,
-   "k": 17,
-   "personagem": "narrador",
-   "texto": "Foi o banco.",
-   "ouvido": "Feio Banco",
-   "sem": 0.4,
-   "f0": 130.62461881515304,
-   "cps": 18.1,
+   "k": 15,
+   "personagem": "lurdes",
+   "texto": "Porque dinheiro que aparece rápido chama gente rápido também.",
+   "ouvido": "Porque dinheiro, que aparece rápido, chama gente rápido também.",
+   "sem": 1.0,
+   "f0": 195.71579078506272,
+   "cps": 18.5,
    "corte": false,
-   "inicio": 258.926
+   "inicio": 256.88
   },
   {
    "i": 76,
+   "cap": 3,
+   "k": 16,
+   "personagem": "narrador",
+   "texto": "A Dona Lurdes tinha razão. Mas o primeiro a aparecer não foi um vizinho.",
+   "ouvido": "A dona Lourdes tinha razão, mas o primeiro a aparecer não foi um vizinho.",
+   "sem": 0.929,
+   "f0": 99.5684212738097,
+   "cps": 17.4,
+   "corte": false,
+   "inicio": 260.625
+  },
+  {
+   "i": 77,
+   "cap": 3,
+   "k": 17,
+   "personagem": "narrador",
+   "texto": "Foi o banco.",
+   "ouvido": "Foi o banco.",
+   "sem": 1.0,
+   "f0": 121.87707886145738,
+   "cps": 16.5,
+   "corte": false,
+   "inicio": 265.224
+  },
+  {
+   "i": 78,
    "cap": 4,
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia treze. Às nove da manhã, o aplicativo do banco mostrou um aviso novo.",
-   "ouvido": "Dia 13. Às 9 da manhã, o aplicativo do banco mostrou um aviso novo.",
+   "ouvido": "Dia 13.  Às 9 da manhã, o aplicativo do banco mostrou um aviso novo.",
    "sem": 0.857,
-   "f0": 168.42350505149633,
-   "cps": 19.4,
+   "f0": 115.70304454158963,
+   "cps": 15.3,
    "corte": false,
-   "inicio": 265.089
+   "inicio": 271.453
   },
   {
-   "i": 77,
+   "i": 79,
    "cap": 4,
    "k": 1,
    "personagem": "juninho",
    "texto": "Conta em análise. Compareça à sua agência. Mãe, bloquearam a minha conta!",
    "ouvido": "Conta em análise, compareça a sua agência.  Mãe, bloquearam a minha conta.",
    "sem": 1.0,
-   "f0": 140.81101174949947,
+   "f0": 140.0,
    "cps": 17.0,
    "corte": false,
-   "inicio": 269.303
+   "inicio": 276.685
   },
   {
-   "i": 78,
+   "i": 80,
    "cap": 4,
    "k": 2,
    "personagem": "lurdes",
@@ -1241,10 +1257,10 @@
    "f0": 171.36749606265175,
    "cps": 18.8,
    "corte": false,
-   "inicio": 273.769
+   "inicio": 281.15
   },
   {
-   "i": 79,
+   "i": 81,
    "cap": 4,
    "k": 3,
    "personagem": "juninho",
@@ -1254,49 +1270,49 @@
    "f0": 174.36294713023523,
    "cps": 17.8,
    "corte": false,
-   "inicio": 275.174
+   "inicio": 282.555
   },
   {
-   "i": 80,
+   "i": 82,
    "cap": 4,
    "k": 4,
    "personagem": "moacir",
    "texto": "Senhor Juninho, sente, por favor. Eu sou o Moacir, gerente da sua conta.",
    "ouvido": "Senhor Juninho, sente, por favor, eu sou Moacir, gerente da sua conta.",
    "sem": 0.96,
-   "f0": 102.48599871619378,
+   "f0": 100.72535060075741,
    "cps": 13.3,
    "corte": false,
-   "inicio": 276.702
+   "inicio": 284.084
   },
   {
-   "i": 81,
+   "i": 83,
    "cap": 4,
    "k": 5,
    "personagem": "juninho",
    "texto": "Seu Moacir, eu não fiz nada de errado.",
    "ouvido": "Seu Moacir, eu não fiz nada de errado.",
    "sem": 1.0,
-   "f0": 125.83689417605737,
+   "f0": 113.71723253944143,
    "cps": 15.1,
    "corte": false,
-   "inicio": 282.285
+   "inicio": 289.666
   },
   {
-   "i": 82,
+   "i": 84,
    "cap": 4,
    "k": 6,
    "personagem": "moacir",
    "texto": "Eu não disse que fez. Mas a sua conta recebia mil e poucos reais por mês. E agora recebeu mais de quatrocentos mil em treze dias.",
-   "ouvido": "Eu não disse o que fez, mas a sua conta recebia mil e poucos reais por mês, e agora recebeu mais de 400 mil em treze dias.",
-   "sem": 0.943,
-   "f0": 97.85789539253136,
+   "ouvido": "Eu não disse que fez, mas a sua conta recebia mil e poucos reais por mês, e agora recebeu mais de 400 mil em treze dias.",
+   "sem": 0.962,
+   "f0": 98.42478041356446,
    "cps": 18.1,
    "corte": false,
-   "inicio": 284.986
+   "inicio": 292.367
   },
   {
-   "i": 83,
+   "i": 85,
    "cap": 4,
    "k": 7,
    "personagem": "juninho",
@@ -1306,101 +1322,101 @@
    "f0": 136.0144717615048,
    "cps": 18.4,
    "corte": false,
-   "inicio": 292.28
+   "inicio": 299.662
   },
   {
-   "i": 84,
+   "i": 86,
    "cap": 4,
    "k": 8,
    "personagem": "moacir",
    "texto": "Dobrando o quê?",
    "ouvido": "Dobrando o quê?",
    "sem": 1.0,
-   "f0": 110.47992367165953,
+   "f0": 112.41670456382346,
    "cps": 16.9,
    "corte": false,
-   "inicio": 293.44
-  },
-  {
-   "i": 85,
-   "cap": 4,
-   "k": 9,
-   "personagem": "juninho",
-   "texto": "Tudo. Todo dia.",
-   "ouvido": "Tudo? Todo dia.",
-   "sem": 1.0,
-   "f0": 102.78627572950629,
-   "cps": 10.9,
-   "corte": false,
-   "inicio": 294.508
-  },
-  {
-   "i": 86,
-   "cap": 4,
-   "k": 10,
-   "personagem": "narrador",
-   "texto": "No Brasil, os bancos são obrigados por lei a comunicar movimentações fora do padrão ao COAF, o órgão de inteligência financeira que combate a lavagem de dinheiro.",
-   "ouvido": "No Brasil, os bancos são obrigados por lei a comunicar movimentações fora do padrão  ao Coaf, o órgão de inteligência financeira que combate a lavagem de dinheiro.",
-   "sem": 1.0,
-   "f0": 175.3730214073779,
-   "cps": 19.9,
-   "corte": false,
-   "inicio": 296.33
+   "inicio": 300.821
   },
   {
    "i": 87,
    "cap": 4,
-   "k": 11,
-   "personagem": "narrador",
-   "texto": "Isso não quer dizer que a pessoa é culpada. Quer dizer que ela vai precisar explicar de onde o dinheiro veio.",
-   "ouvido": "Isso não quer dizer que a pessoa é culpada, quer dizer que ela vai precisar explicar de onde o dinheiro veio.",
+   "k": 9,
+   "personagem": "juninho",
+   "texto": "Tudo. Todo dia.",
+   "ouvido": "Tudo.  Todo dia.",
    "sem": 1.0,
-   "f0": 155.33972608949827,
-   "cps": 21.7,
+   "f0": 104.27742241858917,
+   "cps": 10.9,
    "corte": false,
-   "inicio": 304.918
+   "inicio": 301.889
   },
   {
    "i": 88,
+   "cap": 4,
+   "k": 10,
+   "personagem": "narrador",
+   "texto": "No Brasil, os bancos são obrigados por lei a comunicar movimentações fora do padrão ao COAF, o órgão de inteligência financeira que combate a lavagem de dinheiro.",
+   "ouvido": "No Brasil, os bancos são obrigados por lei a comunicar movimentações fora do padrão  ao COAF, o órgão de inteligência financeira que combate a lavagem de dinheiro.",
+   "sem": 1.0,
+   "f0": 107.64387095271395,
+   "cps": 19.5,
+   "corte": false,
+   "inicio": 303.711
+  },
+  {
+   "i": 89,
+   "cap": 4,
+   "k": 11,
+   "personagem": "narrador",
+   "texto": "Isso não quer dizer que a pessoa é culpada. Quer dizer que ela vai precisar explicar de onde o dinheiro veio.",
+   "ouvido": "Isso não quer dizer que a pessoa é culpada, quer dizer que ela vai precisar explicar de  onde o dinheiro veio.",
+   "sem": 1.0,
+   "f0": 93.98007519461844,
+   "cps": 21.6,
+   "corte": false,
+   "inicio": 312.453
+  },
+  {
+   "i": 90,
    "cap": 4,
    "k": 12,
    "personagem": "moacir",
    "texto": "O senhor sabe quem está mandando esse dinheiro?",
    "ouvido": "O senhor sabe quem está mandando esse dinheiro.",
    "sem": 1.0,
-   "f0": 93.16970587780108,
+   "f0": 93.70943249326042,
    "cps": 17.2,
    "corte": false,
-   "inicio": 310.4
+   "inicio": 317.946
   },
   {
-   "i": 89,
+   "i": 91,
    "cap": 4,
    "k": 13,
    "personagem": "juninho",
    "texto": "Sei não, senhor. Chega uma mensagem e depois chega o dinheiro.",
    "ouvido": "Sei não, senhor.  Chega uma mensagem e depois chega o dinheiro.",
    "sem": 1.0,
-   "f0": 148.3273076308324,
+   "f0": 145.7767013548729,
    "cps": 18.5,
    "corte": false,
-   "inicio": 313.309
+   "inicio": 320.854
   },
   {
-   "i": 90,
+   "i": 92,
    "cap": 4,
    "k": 14,
    "personagem": "moacir",
    "texto": "Então a primeira coisa que o senhor vai fazer é guardar todas essas mensagens. Todas.",
    "ouvido": "Então, a primeira coisa que o senhor vai fazer é guardar todas essas mensagens, todas.",
    "sem": 1.0,
-   "f0": 95.62281797280768,
+   "f0": 96.17675532206624,
    "cps": 16.8,
    "corte": false,
-   "inicio": 316.837
+   "inicio": 324.383
   },
   {
-   "i": 91,
+   "i": 93,
    "cap": 4,
    "k": 15,
    "personagem": "moacir",
@@ -1410,10 +1426,10 @@
    "f0": 97.85789539253136,
    "cps": 17.2,
    "corte": false,
-   "inicio": 322.085
+   "inicio": 329.631
   },
   {
-   "i": 92,
+   "i": 94,
    "cap": 4,
    "k": 16,
    "personagem": "juninho",
@@ -1423,129 +1439,142 @@
    "f0": 136.80239558079444,
    "cps": 17.2,
    "corte": false,
-   "inicio": 327.728
+   "inicio": 335.274
   },
   {
-   "i": 93,
+   "i": 95,
    "cap": 4,
    "k": 17,
    "personagem": "moacir",
    "texto": "Principalmente de milagre, Senhor Juninho.",
-   "ouvido": "Principalmente de milagre, Senhor Juninho.",
+   "ouvido": "principalmente de milagre, Senhor Juninho.",
    "sem": 1.0,
-   "f0": 93.43878979190241,
+   "f0": 92.90062196369975,
    "cps": 18.9,
    "corte": false,
-   "inicio": 329.248
+   "inicio": 336.793
   },
   {
-   "i": 94,
+   "i": 96,
    "cap": 4,
    "k": 18,
    "personagem": "narrador",
    "texto": "A conta foi liberada no dia seguinte, depois de muitos documentos.",
-   "ouvido": "A conta foi liberada no dia seguinte depois de muitos documentos.",
+   "ouvido": "A conta foi liberada no dia seguinte, depois de muitos documentos.",
    "sem": 1.0,
-   "f0": 170.38049191388274,
-   "cps": 20.8,
+   "f0": 115.70497475100046,
+   "cps": 21.1,
    "corte": false,
-   "inicio": 331.92
+   "inicio": 339.465
   },
   {
-   "i": 95,
+   "i": 97,
    "cap": 4,
    "k": 19,
    "personagem": "narrador",
    "texto": "E, no dia catorze, caíram mais quatrocentos e nove mil reais.",
    "ouvido": "e, no dia 14, caíram mais 409 mil reais.",
    "sem": 0.7,
-   "f0": 173.35869045284167,
-   "cps": 17.4,
+   "f0": 103.37826136354815,
+   "cps": 16.8,
    "corte": false,
-   "inicio": 335.542
+   "inicio": 343.043
   },
   {
-   "i": 96,
+   "i": 98,
    "cap": 4,
    "k": 20,
    "personagem": "moacir",
    "texto": "Senhor Juninho? É o Moacir de novo. O senhor tem um minutinho?",
-   "ouvido": "Sr. Juninho, é o Moacir de novo? O senhor tem um minutinho?",
-   "sem": 0.917,
-   "f0": 115.70304454158963,
+   "ouvido": "Senhor Juninho, é o Moacir de novo? O senhor tem um minutinho?",
+   "sem": 1.0,
+   "f0": 119.0934025331198,
    "cps": 16.4,
    "corte": false,
-   "inicio": 339.492
-  },
-  {
-   "i": 97,
-   "cap": 5,
-   "k": 0,
-   "personagem": "narrador",
-   "texto": "Dia quinze. Oitocentos e dezenove mil reais.",
-   "ouvido": "Dia 15. 819 mil reais.",
-   "sem": 0.667,
-   "f0": 159.891527503508,
-   "cps": 15.6,
-   "corte": false,
-   "inicio": 348.763
-  },
-  {
-   "i": 98,
-   "cap": 5,
-   "k": 1,
-   "personagem": "narrador",
-   "texto": "E foi nesse dia que o Tavinho postou um vídeo.",
-   "ouvido": "E foi nesse dia que o Tavinho postou um vídeo.",
-   "sem": 1.0,
-   "f0": 170.38049191388274,
-   "cps": 22.9,
-   "corte": false,
-   "inicio": 352.033
+   "inicio": 347.117
   },
   {
    "i": 99,
    "cap": 5,
-   "k": 2,
-   "personagem": "tavinho",
-   "texto": "Galera, esse aqui é o meu parceiro Juninho. O salário dele dobra todo dia. Não é piada!",
-   "ouvido": "Galera, esse aqui é o meu parceiro Juninho. O salário dele dobra todo dia.  Não é piada?",
-   "sem": 1.0,
-   "f0": 109.84177370554511,
-   "cps": 10.1,
+   "k": 0,
+   "personagem": "narrador",
+   "texto": "Dia quinze. Oitocentos e dezenove mil reais.",
+   "ouvido": "Dia 15, R$ 819 mil",
+   "sem": 0.5,
+   "f0": 98.4395584341062,
+   "cps": 20.3,
    "corte": false,
-   "inicio": 354.488
+   "inicio": 356.388
   },
   {
    "i": 100,
    "cap": 5,
-   "k": 3,
-   "personagem": "juninho",
-   "texto": "Tavinho, apaga isso!",
-   "ouvido": "Tavinho, apaga isso!",
+   "k": 1,
+   "personagem": "narrador",
+   "texto": "Mas o Juninho não contava com uma coisa, o próprio melhor amigo ia contar tudo para a internet.",
+   "ouvido": "Mas o Juninho não contava com uma coisa.  O próprio melhor amigo ia contar tudo para a internet.",
    "sem": 1.0,
-   "f0": 140.81101174949947,
-   "cps": 10.4,
+   "f0": 105.79461367947408,
+   "cps": 20.6,
    "corte": false,
-   "inicio": 363.275
+   "inicio": 359.01
   },
   {
    "i": 101,
    "cap": 5,
-   "k": 4,
-   "personagem": "tavinho",
-   "texto": "Já tem cinquenta mil visualizações.",
-   "ouvido": "já tem 50 mil visualizações.",
+   "k": 2,
+   "personagem": "narrador",
+   "texto": "E foi nesse dia que o Tavinho postou um vídeo.",
+   "ouvido": "E foi nesse dia que o Tavinho postou um vídeo.",
    "sem": 1.0,
-   "f0": 115.70304454158963,
-   "cps": 17.8,
+   "f0": 106.71479162790334,
+   "cps": 18.9,
    "corte": false,
-   "inicio": 365.373
+   "inicio": 364.073
   },
   {
    "i": 102,
    "cap": 5,
+   "k": 3,
+   "personagem": "tavinho",
+   "texto": "Galera, esse aqui é o meu parceiro Juninho. O salário dele dobra todo dia. Não é piada!",
+   "ouvido": "Galera, esse aqui é o meu parceiro Juninho, o salário dele dobra todo dia.  Não é piada?",
+   "sem": 1.0,
+   "f0": 117.72549813552003,
+   "cps": 10.1,
+   "corte": false,
+   "inicio": 366.952
+  },
+  {
+   "i": 103,
+   "cap": 5,
+   "k": 4,
+   "personagem": "juninho",
+   "texto": "Tavinho, apaga isso!",
+   "ouvido": "Tavinho, apaga isso!",
+   "sem": 1.0,
+   "f0": 131.4163891778973,
+   "cps": 10.4,
+   "corte": false,
+   "inicio": 375.739
+  },
+  {
+   "i": 104,
+   "cap": 5,
    "k": 5,
+   "personagem": "tavinho",
+   "texto": "Já tem cinquenta mil visualizações.",
+   "ouvido": "já tem 50 mil visualizações.",
+   "sem": 1.0,
+   "f0": 115.03664404201064,
+   "cps": 17.8,
+   "corte": false,
+   "inicio": 377.837
+  },
+  {
+   "i": 105,
+   "cap": 5,
+   "k": 6,
    "personagem": "juninho",
    "texto": "Apaga!",
    "ouvido": "A paga.",
@@ -1553,12 +1582,12 @@
    "f0": 105.79461367947408,
    "cps": 9.5,
    "corte": false,
-   "inicio": 367.516
+   "inicio": 379.98
   },
   {
-   "i": 103,
+   "i": 106,
    "cap": 5,
-   "k": 6,
+   "k": 7,
    "personagem": "tavinho",
    "texto": "Cem mil.",
    "ouvido": "100 mil",
@@ -1566,38 +1595,51 @@
    "f0": 102.48599871619378,
    "cps": 13.0,
    "corte": false,
-   "inicio": 368.325
+   "inicio": 380.789
   },
   {
-   "i": 104,
+   "i": 107,
    "cap": 5,
-   "k": 7,
+   "k": 8,
+   "personagem": "narrador",
+   "texto": "Pronto. O segredo do Juninho já não era mais segredo.",
+   "ouvido": "Pronto, o segredo do Juninho já não era mais segredo.",
+   "sem": 1.0,
+   "f0": 100.1452152704681,
+   "cps": 17.2,
+   "corte": false,
+   "inicio": 381.854
+  },
+  {
+   "i": 108,
+   "cap": 5,
+   "k": 9,
    "personagem": "narrador",
    "texto": "Em poucas horas, o Juninho tinha primos que ele nem conhecia.",
    "ouvido": "Em poucas horas, o Juninho tinha primos que ele nem conhecia.",
    "sem": 1.0,
-   "f0": 161.7493775621182,
-   "cps": 21.6,
+   "f0": 120.4772012142062,
+   "cps": 18.5,
    "corte": false,
-   "inicio": 369.39
+   "inicio": 385.383
   },
   {
-   "i": 105,
+   "i": 109,
    "cap": 5,
-   "k": 8,
+   "k": 10,
    "personagem": "vizinha",
    "texto": "Juninho, meu querido! Lembra de mim? Eu trocava a sua fralda!",
    "ouvido": "Juninho, meu querido, lembra de mim?  Eu trocava a sua fralda!",
    "sem": 1.0,
-   "f0": 204.97199743238755,
+   "f0": 232.74661091998058,
    "cps": 17.4,
    "corte": false,
-   "inicio": 372.664
+   "inicio": 389.139
   },
   {
-   "i": 106,
+   "i": 110,
    "cap": 5,
-   "k": 9,
+   "k": 11,
    "personagem": "juninho",
    "texto": "A senhora mudou pra cá no ano passado.",
    "ouvido": "A senhora mudou pra cá no ano passado.",
@@ -1605,231 +1647,231 @@
    "f0": 134.4522123071406,
    "cps": 18.0,
    "corte": false,
-   "inicio": 376.355
-  },
-  {
-   "i": 107,
-   "cap": 5,
-   "k": 10,
-   "personagem": "vizinha",
-   "texto": "Mas a fralda eu trocava antes. Escuta, o meu sobrinho tem um projeto.",
-   "ouvido": "Mas a fralda eu trocava antes, escuta, o meu sobrinho tem um projeto",
-   "sem": 1.0,
-   "f0": 213.42958325580668,
-   "cps": 13.6,
-   "corte": false,
-   "inicio": 378.649
-  },
-  {
-   "i": 108,
-   "cap": 5,
-   "k": 11,
-   "personagem": "narrador",
-   "texto": "No dia dezesseis, o celular tocou de novo.",
-   "ouvido": "No dia 16, o celular tocou de novo.",
-   "sem": 0.875,
-   "f0": 146.62117719488774,
-   "cps": 17.9,
-   "corte": false,
-   "inicio": 384.166
-  },
-  {
-   "i": 109,
-   "cap": 5,
-   "k": 12,
-   "personagem": "golpista",
-   "texto": "Senhor Juninho? Aqui é da central de segurança do seu banco. Detectamos uma invasão na sua conta.",
-   "ouvido": "Sr. Juninho, aqui é da central de segurança do seu banco. Detectamos uma invasão na sua conta.",
-   "sem": 0.941,
-   "f0": 112.7347934064393,
-   "cps": 17.6,
-   "corte": false,
-   "inicio": 386.956
-  },
-  {
-   "i": 110,
-   "cap": 5,
-   "k": 13,
-   "personagem": "juninho",
-   "texto": "De novo? O Seu Moacir sabe disso?",
-   "ouvido": "De novo?  O seu Moacir sabe disso?",
-   "sem": 1.0,
-   "f0": 130.2484475934682,
-   "cps": 13.4,
-   "corte": false,
-   "inicio": 392.638
+   "inicio": 392.831
   },
   {
    "i": 111,
    "cap": 5,
-   "k": 14,
-   "personagem": "golpista",
-   "texto": "Para proteger o seu dinheiro, eu preciso que o senhor confirme a sua senha e o código que vai chegar por mensagem.",
-   "ouvido": "Para proteger o seu dinheiro, eu preciso que o senhor confirme a senha e o código que vai chegar por mensagem.",
-   "sem": 0.977,
-   "f0": 107.95475777855586,
-   "cps": 19.0,
+   "k": 12,
+   "personagem": "vizinha",
+   "texto": "Mas a fralda eu trocava antes. Escuta, o meu sobrinho tem um projeto.",
+   "ouvido": "Mas a fralda eu trocava antes.  Escuta, o meu sobrinho tem um projeto.",
+   "sem": 1.0,
+   "f0": 208.55484483717834,
+   "cps": 13.6,
    "corte": false,
-   "inicio": 395.275
+   "inicio": 395.124
   },
   {
    "i": 112,
    "cap": 5,
-   "k": 15,
-   "personagem": "juninho",
-   "texto": "A minha senha?",
-   "ouvido": "A minha senha?",
-   "sem": 1.0,
-   "f0": 122.58310559682393,
-   "cps": 14.7,
+   "k": 13,
+   "personagem": "narrador",
+   "texto": "No dia dezesseis, o celular tocou de novo.",
+   "ouvido": "No dia 16, o celular tocou de novo.",
+   "sem": 0.875,
+   "f0": 111.11807363777396,
+   "cps": 16.1,
    "corte": false,
-   "inicio": 401.469
+   "inicio": 400.642
   },
   {
    "i": 113,
    "cap": 5,
-   "k": 16,
-   "personagem": "lurdes",
-   "texto": "Desliga esse telefone, Juninho.",
-   "ouvido": "Desliga esse telefone. Juninho.",
-   "sem": 1.0,
-   "f0": 179.99200732522158,
-   "cps": 14.5,
+   "k": 14,
+   "personagem": "golpista",
+   "texto": "Senhor Juninho? Aqui é da central de segurança do seu banco. Detectamos uma invasão na sua conta.",
+   "ouvido": "Sr. Juninho, aqui é da central de segurança do seu banco. Detectamos uma invasão na sua conta.",
+   "sem": 0.941,
+   "f0": 118.75043877076129,
+   "cps": 17.6,
    "corte": false,
-   "inicio": 402.604
+   "inicio": 403.698
   },
   {
    "i": 114,
    "cap": 5,
-   "k": 17,
+   "k": 15,
    "personagem": "juninho",
-   "texto": "Mas e se for verdade, mãe?",
-   "ouvido": "Mas e se for verdade, mãe?",
+   "texto": "De novo? O Seu Moacir sabe disso?",
+   "ouvido": "De novo?  O seu Moacir sabe disso?",
    "sem": 1.0,
-   "f0": 105.48906770322031,
-   "cps": 16.5,
+   "f0": 130.62461881515304,
+   "cps": 13.4,
    "corte": false,
-   "inicio": 404.915
+   "inicio": 409.38
   },
   {
    "i": 115,
    "cap": 5,
-   "k": 18,
-   "personagem": "lurdes",
-   "texto": "Banco não pede senha. Nunca. Desliga e liga você pro número que tá atrás do cartão.",
-   "ouvido": "Banco não pede senha. Nunca.  Desliga e liga você para o número que está atrás do cartão.",
-   "sem": 0.848,
-   "f0": 180.51184318154108,
-   "cps": 17.1,
+   "k": 16,
+   "personagem": "golpista",
+   "texto": "Para proteger o seu dinheiro, eu preciso que o senhor confirme a sua senha e o código que vai chegar por mensagem.",
+   "ouvido": "Para proteger o seu dinheiro, eu preciso que o senhor confirme a senha e o código que vai chegar por mensagem.",
+   "sem": 0.977,
+   "f0": 107.0238878773877,
+   "cps": 19.0,
    "corte": false,
-   "inicio": 406.668
+   "inicio": 412.017
   },
   {
    "i": 116,
    "cap": 5,
-   "k": 19,
-   "personagem": "narrador",
-   "texto": "Ele desligou e ligou para o número oficial do banco, impresso no cartão. Não havia invasão nenhuma.",
-   "ouvido": "ele desligou e ligou para o número oficial do banco, impresso no cartão.  Não havia invasão nenhuma.",
+   "k": 17,
+   "personagem": "juninho",
+   "texto": "A minha senha?",
+   "ouvido": "A minha senha?",
    "sem": 1.0,
-   "f0": 161.7493775621182,
-   "cps": 19.8,
+   "f0": 107.95475777855586,
+   "cps": 14.7,
    "corte": false,
-   "inicio": 411.98
+   "inicio": 418.211
   },
   {
    "i": 117,
    "cap": 5,
-   "k": 20,
-   "personagem": "narrador",
-   "texto": "Quem fica conhecido por ter dinheiro vira alvo de golpe. E o golpista muitas vezes já sabe o nome, o banco e até o bairro da vítima.",
-   "ouvido": "Quem fica conhecido por ter dinheiro vira alvo de golpe, e o golpista muitas vezes já sabe o nome, o banco e até o bairro da vítima.",
+   "k": 18,
+   "personagem": "lurdes",
+   "texto": "Desliga esse telefone, Juninho.",
+   "ouvido": "Desliga esse telefone, Juninho.",
    "sem": 1.0,
-   "f0": 172.3602178682883,
-   "cps": 19.8,
+   "f0": 178.43848782469672,
+   "cps": 14.5,
    "corte": false,
-   "inicio": 417.426
+   "inicio": 419.346
   },
   {
    "i": 118,
    "cap": 5,
-   "k": 21,
+   "k": 19,
    "personagem": "juninho",
-   "texto": "Mãe, como a senhora sabia?",
-   "ouvido": "Mãe, como a senhora sabia?",
+   "texto": "Mas e se for verdade, mãe?",
+   "ouvido": "Mas e se for verdade, mãe?",
    "sem": 1.0,
-   "f0": 116.37330545999029,
-   "cps": 13.8,
+   "f0": 106.10192966556183,
+   "cps": 16.5,
    "corte": false,
-   "inicio": 424.531
+   "inicio": 421.657
   },
   {
    "i": 119,
    "cap": 5,
-   "k": 22,
+   "k": 20,
    "personagem": "lurdes",
-   "texto": "Porque a sua tia Neide caiu nesse mesmo golpe.",
-   "ouvido": "porque a sua tia Neide caiu nesse mesmo golpe.",
-   "sem": 1.0,
-   "f0": 179.99801273791905,
-   "cps": 17.9,
+   "texto": "Banco não pede senha. Nunca. Desliga e liga você pro número que tá atrás do cartão.",
+   "ouvido": "Banco não pede senha, nunca.  Desliga e liga você para o número que está atrás do cartão.",
+   "sem": 0.848,
+   "f0": 181.55753765114136,
+   "cps": 17.1,
    "corte": false,
-   "inicio": 426.593
+   "inicio": 423.41
   },
   {
    "i": 120,
    "cap": 5,
-   "k": 23,
+   "k": 21,
    "personagem": "narrador",
-   "texto": "No dia dezessete, o Juninho recebeu três milhões e duzentos mil reais. E ainda não sabia o que fazer com eles.",
-   "ouvido": "No dia 17, o Juninho recebeu R$ 3.200.000 e ainda não sabia o que fazer com eles.",
-   "sem": 0.7,
-   "f0": 172.3602178682883,
-   "cps": 18.6,
+   "texto": "Ele desligou e ligou para o número oficial do banco, impresso no cartão. Não havia invasão nenhuma.",
+   "ouvido": "Ele desligou e ligou para o número oficial do banco, impresso no cartão.  Não havia invasão nenhuma.",
+   "sem": 1.0,
+   "f0": 107.33298412687205,
+   "cps": 19.9,
    "corte": false,
-   "inicio": 429.607
+   "inicio": 428.722
   },
   {
    "i": 121,
+   "cap": 5,
+   "k": 22,
+   "personagem": "narrador",
+   "texto": "Quem fica conhecido por ter dinheiro vira alvo de golpe. E o golpista muitas vezes já sabe o nome, o banco e até o bairro da vítima.",
+   "ouvido": "Quem fica conhecido por ter dinheiro vira alvo de golpe, e o golpista muitas vezes já  sabe o nome, o banco e até o bairro da vítima.",
+   "sem": 1.0,
+   "f0": 101.8957227989531,
+   "cps": 19.2,
+   "corte": false,
+   "inicio": 434.146
+  },
+  {
+   "i": 122,
+   "cap": 5,
+   "k": 23,
+   "personagem": "juninho",
+   "texto": "Mãe, como a senhora sabia?",
+   "ouvido": "Mãe, como a senhora sabia?",
+   "sem": 1.0,
+   "f0": 136.80239558079444,
+   "cps": 13.8,
+   "corte": false,
+   "inicio": 441.482
+  },
+  {
+   "i": 123,
+   "cap": 5,
+   "k": 24,
+   "personagem": "lurdes",
+   "texto": "Porque a sua tia Neide caiu nesse mesmo golpe.",
+   "ouvido": "porque a sua tia Neide caiu nesse mesmo golpe.",
+   "sem": 1.0,
+   "f0": 180.51485456002172,
+   "cps": 17.9,
+   "corte": false,
+   "inicio": 443.545
+  },
+  {
+   "i": 124,
+   "cap": 5,
+   "k": 25,
+   "personagem": "narrador",
+   "texto": "No dia dezessete, o Juninho recebeu três milhões e duzentos mil reais. E ainda não sabia o que fazer com eles.",
+   "ouvido": "No dia 17, o Juninho recebeu R$ 3,2 milhões e ainda não sabia o que fazer com eles.",
+   "sem": 0.75,
+   "f0": 104.57945889997843,
+   "cps": 18.5,
+   "corte": false,
+   "inicio": 446.558
+  },
+  {
+   "i": 125,
    "cap": 6,
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia dezoito. Seis milhões e meio de reais.",
-   "ouvido": "Dia 18 6 milhões e meio de reais.",
+   "ouvido": "Dia 18, 6 milhões e meio de reais.",
    "sem": 0.75,
-   "f0": 134.84164917830947,
-   "cps": 16.0,
+   "f0": 109.84177370554511,
+   "cps": 17.8,
    "corte": false,
-   "inicio": 441.012
+   "inicio": 458.008
   },
   {
-   "i": 122,
+   "i": 126,
    "cap": 6,
    "k": 1,
    "personagem": "narrador",
    "texto": "O Juninho largou o aplicativo de entregas.",
    "ouvido": "o Juninho largou o aplicativo de entregas.",
    "sem": 1.0,
-   "f0": 159.891527503508,
-   "cps": 21.1,
+   "f0": 109.20913164187229,
+   "cps": 19.6,
    "corte": false,
-   "inicio": 444.094
+   "inicio": 460.819
   },
   {
-   "i": 123,
+   "i": 127,
    "cap": 6,
    "k": 2,
    "personagem": "juninho",
    "texto": "Mãe, olha. Terno italiano.",
-   "ouvido": "Mãe, olha! Terno Italiano!",
+   "ouvido": "Mãe, olha, terno italiano!",
    "sem": 1.0,
    "f0": 139.1936593344566,
    "cps": 12.2,
    "corte": false,
-   "inicio": 446.537
+   "inicio": 463.409
   },
   {
-   "i": 124,
+   "i": 128,
    "cap": 6,
    "k": 3,
    "personagem": "lurdes",
@@ -1839,10 +1881,10 @@
    "f0": 170.38049191388274,
    "cps": 18.4,
    "corte": false,
-   "inicio": 448.843
+   "inicio": 465.715
   },
   {
-   "i": 125,
+   "i": 129,
    "cap": 6,
    "k": 4,
    "personagem": "juninho",
@@ -1852,10 +1894,10 @@
    "f0": 129.87227637178333,
    "cps": 18.1,
    "corte": false,
-   "inicio": 450.817
+   "inicio": 467.69
   },
   {
-   "i": 126,
+   "i": 130,
    "cap": 6,
    "k": 5,
    "personagem": "lurdes",
@@ -1863,64 +1905,64 @@
    "ouvido": "Então é um cantor de casamento caro.",
    "sem": 1.0,
    "f0": 197.99320168737415,
-   "cps": 16.3,
+   "cps": 16.4,
    "corte": false,
-   "inicio": 452.871
+   "inicio": 469.744
   },
   {
-   "i": 127,
+   "i": 131,
    "cap": 6,
    "k": 6,
    "personagem": "narrador",
    "texto": "No dia dezenove, ele comprou um carro importado. À vista.",
-   "ouvido": "No dia 19, ele comprou um carro importado.  A vista.",
+   "ouvido": "No dia 19, ele comprou um carro importado, à vista.",
    "sem": 0.9,
-   "f0": 136.0348936984319,
-   "cps": 17.7,
+   "f0": 104.57945889997843,
+   "cps": 16.6,
    "corte": false,
-   "inicio": 455.523
+   "inicio": 472.395
   },
   {
-   "i": 128,
+   "i": 132,
    "cap": 6,
    "k": 7,
    "personagem": "tavinho",
    "texto": "Juninho! Que carro é esse? Me dá uma volta!",
    "ouvido": "Juninho, que carro é esse? Me dá uma volta.",
    "sem": 1.0,
-   "f0": 120.83825406497186,
+   "f0": 122.58310559682393,
    "cps": 12.3,
    "corte": false,
-   "inicio": 459.189
+   "inicio": 476.274
   },
   {
-   "i": 129,
+   "i": 133,
    "cap": 6,
    "k": 8,
    "personagem": "juninho",
    "texto": "Depois, Tavinho. Eu tenho uma reunião.",
-   "ouvido": "Depois, Tevinho, eu tenho uma reunião.",
-   "sem": 0.833,
-   "f0": 137.60406554798072,
+   "ouvido": "Depois, Tavinho, eu tenho uma reunião.",
+   "sem": 1.0,
+   "f0": 143.27234487954848,
    "cps": 18.6,
    "corte": false,
-   "inicio": 462.863
+   "inicio": 479.948
   },
   {
-   "i": 130,
+   "i": 134,
    "cap": 6,
    "k": 9,
    "personagem": "tavinho",
    "texto": "Reunião? Você? Com quem?",
    "ouvido": "Reunião? Você? Com quem?",
    "sem": 1.0,
-   "f0": 144.1023131300889,
+   "f0": 152.6710825731361,
    "cps": 10.7,
    "corte": true,
-   "inicio": 465.085
+   "inicio": 482.17
   },
   {
-   "i": 131,
+   "i": 135,
    "cap": 6,
    "k": 10,
    "personagem": "juninho",
@@ -1930,62 +1972,62 @@
    "f0": 143.27234487954848,
    "cps": 16.9,
    "corte": false,
-   "inicio": 467.507
+   "inicio": 484.592
   },
   {
-   "i": 132,
+   "i": 136,
    "cap": 6,
    "k": 11,
    "personagem": "tavinho",
    "texto": "Ô, consultor. Eu também tenho uma ideia de investimento. A hamburgueria.",
-   "ouvido": "Ô consultor, eu também tenho uma ideia de investimento, a hamburgueria...",
-   "sem": 1.0,
-   "f0": 113.71533548987297,
+   "ouvido": "ou consultor. Eu também tenho uma ideia de investimento, a hamburgueria.",
+   "sem": 0.909,
+   "f0": 114.37408172687698,
    "cps": 16.4,
    "corte": false,
-   "inicio": 469.762
+   "inicio": 486.847
   },
   {
-   "i": 133,
+   "i": 137,
    "cap": 6,
    "k": 12,
    "personagem": "juninho",
    "texto": "Tavinho, agora todo mundo me pede alguma coisa.",
    "ouvido": "Tavinho, agora todo mundo me pede alguma coisa.",
    "sem": 1.0,
-   "f0": 148.3248332103013,
+   "f0": 149.61617749153442,
    "cps": 14.8,
    "corte": false,
-   "inicio": 474.32
+   "inicio": 491.404
   },
   {
-   "i": 134,
+   "i": 138,
    "cap": 6,
    "k": 13,
    "personagem": "tavinho",
    "texto": "Eu não tô pedindo. Eu tô te chamando pra ser meu sócio. Como a gente falava desde a escola.",
    "ouvido": "Eu não tô pedindo, eu tô te chamando pra ser meu sócio, como a gente falava desde a escola.",
    "sem": 1.0,
-   "f0": 130.62461881515304,
+   "f0": 132.9078969330727,
    "cps": 16.8,
    "corte": false,
-   "inicio": 477.67
+   "inicio": 494.755
   },
   {
-   "i": 135,
+   "i": 139,
    "cap": 6,
    "k": 14,
    "personagem": "juninho",
    "texto": "Eu não preciso mais de sócio.",
    "ouvido": "Eu não preciso mais de sócio.",
    "sem": 1.0,
-   "f0": 122.34429877927083,
+   "f0": 111.11807363777396,
    "cps": 18.0,
    "corte": false,
-   "inicio": 483.268
+   "inicio": 500.352
   },
   {
-   "i": 136,
+   "i": 140,
    "cap": 6,
    "k": 15,
    "personagem": "tavinho",
@@ -1995,75 +2037,75 @@
    "f0": 113.71533548987297,
    "cps": 16.5,
    "corte": false,
-   "inicio": 485.86
+   "inicio": 502.945
   },
   {
-   "i": 137,
+   "i": 141,
    "cap": 6,
    "k": 16,
    "personagem": "narrador",
    "texto": "Dia vinte. Vinte e seis milhões de reais. Em um dia.",
-   "ouvido": "Dia 20, 26 milhões de reais em um dia.",
+   "ouvido": "Dia 20, 26 milhões de reais, em um dia.",
    "sem": 0.7,
-   "f0": 135.23108604947836,
-   "cps": 14.7,
+   "f0": 111.76363854932333,
+   "cps": 17.5,
    "corte": false,
-   "inicio": 488.976
+   "inicio": 506.06
   },
   {
-   "i": 138,
+   "i": 142,
    "cap": 6,
    "k": 17,
    "personagem": "lurdes",
    "texto": "O Tavinho passou aqui. Tava com cara de choro.",
    "ouvido": "O Tavinho passou aqui, tava com cara de choro.",
    "sem": 1.0,
-   "f0": 191.24563594561536,
+   "f0": 189.0489924635466,
    "cps": 17.8,
    "corte": false,
-   "inicio": 492.963
+   "inicio": 509.474
   },
   {
-   "i": 139,
+   "i": 143,
    "cap": 6,
    "k": 18,
    "personagem": "juninho",
    "texto": "Ele exagera, mãe.",
    "ouvido": "Ele exagera, mãe.",
    "sem": 1.0,
-   "f0": 134.84164917830947,
+   "f0": 138.0210488994889,
    "cps": 16.9,
    "corte": false,
-   "inicio": 495.723
+   "inicio": 512.234
   },
   {
-   "i": 140,
+   "i": 144,
    "cap": 6,
    "k": 19,
    "personagem": "lurdes",
    "texto": "Juninho, dinheiro não muda quem a gente é. Só mostra.",
-   "ouvido": "Juninho, dinheiro não muda quem a gente é, só mostra.",
+   "ouvido": "Juninho, dinheiro não muda quem a gente é. Só mostra.",
    "sem": 1.0,
    "f0": 176.38894698528225,
    "cps": 16.3,
    "corte": false,
-   "inicio": 496.907
+   "inicio": 513.418
   },
   {
-   "i": 141,
+   "i": 145,
    "cap": 6,
    "k": 20,
    "personagem": "juninho",
    "texto": "Mãe, eu ganho mais num dia do que o pai ganhou a vida inteira.",
    "ouvido": "Mãe, eu ganho mais num dia do que o pai ganhou a vida inteira.",
    "sem": 1.0,
-   "f0": 122.23417042216039,
+   "f0": 120.47921106821215,
    "cps": 18.8,
    "corte": false,
-   "inicio": 500.347
+   "inicio": 516.858
   },
   {
-   "i": 142,
+   "i": 146,
    "cap": 6,
    "k": 21,
    "personagem": "lurdes",
@@ -2073,62 +2115,62 @@
    "f0": 174.36294713023523,
    "cps": 20.9,
    "corte": false,
-   "inicio": 503.83
+   "inicio": 520.341
   },
   {
-   "i": 143,
+   "i": 147,
    "cap": 7,
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia vinte e um. Cinquenta e dois milhões de reais.",
    "ouvido": "Dia 21, 52 milhões de reais.",
    "sem": 0.778,
-   "f0": 152.23142220766732,
-   "cps": 17.0,
+   "f0": 105.48906770322031,
+   "cps": 17.6,
    "corte": false,
-   "inicio": 511.91
+   "inicio": 528.421
   },
   {
-   "i": 144,
+   "i": 148,
    "cap": 7,
    "k": 1,
    "personagem": "narrador",
    "texto": "Agora, o Brasil inteiro sabia o nome do Juninho. E sabia onde ele morava.",
-   "ouvido": "Agora, o Brasil inteiro sabia o nome do Juninho, e sabia onde ele morava.",
+   "ouvido": "Agora, o Brasil inteiro sabia o nome do Juninho e sabia onde ele morava.",
    "sem": 1.0,
-   "f0": 147.0458611142824,
-   "cps": 18.7,
+   "f0": 111.11807363777396,
+   "cps": 16.7,
    "corte": false,
-   "inicio": 515.3
+   "inicio": 531.714
   },
   {
-   "i": 145,
+   "i": 149,
    "cap": 7,
    "k": 2,
    "personagem": "seguranca",
    "texto": "Senhor Juninho, a partir de hoje o senhor não sai sem a gente.",
-   "ouvido": "Senhor Juninho, a partir de hoje o Senhor não sai sem a gente.",
-   "sem": 1.0,
-   "f0": 89.21924391234836,
+   "ouvido": "Senhor Junim, a partir de hoje o senhor não sai sem a gente.",
+   "sem": 0.923,
+   "f0": 93.43878979190241,
    "cps": 18.4,
    "corte": false,
-   "inicio": 519.661
+   "inicio": 536.523
   },
   {
-   "i": 146,
+   "i": 150,
    "cap": 7,
    "k": 3,
    "personagem": "juninho",
    "texto": "Nem pra padaria?",
    "ouvido": "Nem pra padaria.",
    "sem": 1.0,
-   "f0": 150.5331061489061,
+   "f0": 146.62117719488774,
    "cps": 15.5,
    "corte": false,
-   "inicio": 523.202
+   "inicio": 540.065
   },
   {
-   "i": 147,
+   "i": 151,
    "cap": 7,
    "k": 4,
    "personagem": "seguranca",
@@ -2138,88 +2180,88 @@
    "f0": 114.70536288444382,
    "cps": 21.2,
    "corte": false,
-   "inicio": 524.414
+   "inicio": 541.277
   },
   {
-   "i": 148,
+   "i": 152,
    "cap": 7,
    "k": 5,
    "personagem": "narrador",
    "texto": "Quem fica rico de repente, como um ganhador de loteria, costuma ouvir os mesmos conselhos, discrição, rotina variada e cuidado com o que publica.",
-   "ouvido": "Quem fica rico de repente, como um ganhador de loteria, costuma ouvir os mesmos conselhos.  Descrição, rotina variada e cuidado com o que publica.",
+   "ouvido": "Quem fica rico de repente, como um ganhador de loteria, costuma ouvir os mesmos conselhos,  descrição, rotina variada e cuidado com o que publica.",
    "sem": 0.958,
-   "f0": 170.38049191388274,
-   "cps": 19.6,
+   "f0": 103.37826136354815,
+   "cps": 16.8,
    "corte": false,
-   "inicio": 528.454
+   "inicio": 545.317
   },
   {
-   "i": 149,
+   "i": 153,
    "cap": 7,
    "k": 6,
    "personagem": "narrador",
    "texto": "Mas, para o Juninho, já era tarde. Tinha gente acampada na frente da casa.",
-   "ouvido": "Mas para o Juninho, já era tarde.  Tinha gente acampada na frente da casa.",
+   "ouvido": "Mas para o Juninho já era tarde.  Tinha gente acampada na frente da casa.",
    "sem": 1.0,
-   "f0": 151.79176184219858,
-   "cps": 18.3,
+   "f0": 111.761774089931,
+   "cps": 18.6,
    "corte": false,
-   "inicio": 536.32
+   "inicio": 554.401
   },
   {
-   "i": 150,
+   "i": 154,
    "cap": 7,
    "k": 7,
    "personagem": "lurdes",
    "texto": "Juninho, tem trinta pessoas no portão. Uma delas trouxe um bolo.",
    "ouvido": "Juninho. Tem 30 pessoas no portão. Uma delas trouxe um bolo.",
    "sem": 1.0,
-   "f0": 182.08341370916017,
+   "f0": 180.51184318154108,
    "cps": 15.7,
    "corte": false,
-   "inicio": 540.809
+   "inicio": 558.828
   },
   {
-   "i": 151,
+   "i": 155,
    "cap": 7,
    "k": 8,
    "personagem": "juninho",
    "texto": "Não abre, mãe.",
    "ouvido": "Não abre, mãe.",
    "sem": 1.0,
-   "f0": 135.25139036470392,
+   "f0": 130.8011682353328,
    "cps": 16.1,
    "corte": false,
-   "inicio": 545.056
+   "inicio": 563.075
   },
   {
-   "i": 152,
+   "i": 156,
    "cap": 7,
    "k": 9,
    "personagem": "lurdes",
    "texto": "Eu não ia abrir. Mas o bolo parece bom.",
    "ouvido": "Eu não ia abrir, mas o bolo parece bom.",
    "sem": 1.0,
-   "f0": 160.8177696995849,
+   "f0": 158.05501667285836,
    "cps": 19.7,
    "corte": false,
-   "inicio": 546.103
+   "inicio": 564.122
   },
   {
-   "i": 153,
+   "i": 157,
    "cap": 7,
    "k": 10,
    "personagem": "narrador",
    "texto": "No dia vinte e dois, ele recebeu cento e quatro milhões. E não saiu de casa nenhuma vez.",
-   "ouvido": "No dia 22 ele recebeu 104 milhões, e não saiu de casa nenhuma vez.",
+   "ouvido": "No dia 22, ele recebeu 104 milhões e não saiu de casa nenhuma vez.",
    "sem": 0.75,
-   "f0": 157.5998517180853,
-   "cps": 18.1,
+   "f0": 103.37826136354815,
+   "cps": 17.9,
    "corte": false,
-   "inicio": 548.536
+   "inicio": 566.556
   },
   {
-   "i": 154,
+   "i": 158,
    "cap": 7,
    "k": 11,
    "personagem": "juninho",
@@ -2229,10 +2271,10 @@
    "f0": 135.23108604947836,
    "cps": 17.5,
    "corte": false,
-   "inicio": 553.838
+   "inicio": 571.935
   },
   {
-   "i": 155,
+   "i": 159,
    "cap": 7,
    "k": 12,
    "personagem": "lurdes",
@@ -2242,36 +2284,36 @@
    "f0": 190.14414213582498,
    "cps": 16.8,
    "corte": false,
-   "inicio": 558.293
+   "inicio": 576.391
   },
   {
-   "i": 156,
+   "i": 160,
    "cap": 7,
    "k": 13,
    "personagem": "narrador",
    "texto": "No dia vinte e três, um helicóptero pousou no campinho do bairro. Era para levar o Juninho a uma reunião com banqueiros.",
-   "ouvido": "No dia 23, um helicóptero pousou no campinho do bairro, era para levar o Juninho a uma reunião com banqueiros.",
+   "ouvido": "No dia 23, um helicóptero pousou no Campinho do Bairro, era para levar o Juninho a uma reunião com banqueiros.",
    "sem": 0.905,
-   "f0": 156.69214336577176,
-   "cps": 20.9,
+   "f0": 102.48599871619378,
+   "cps": 20.1,
    "corte": false,
-   "inicio": 561.182
+   "inicio": 579.279
   },
   {
-   "i": 157,
+   "i": 161,
    "cap": 7,
    "k": 14,
    "personagem": "juninho",
    "texto": "Mãe, se o Tavinho aparecer, fala que eu liguei.",
    "ouvido": "Mãe, se o Tavinho aparecer, fala que eu liguei.",
    "sem": 1.0,
-   "f0": 158.05501667285836,
+   "f0": 151.35463373409914,
    "cps": 16.3,
    "corte": false,
-   "inicio": 567.373
+   "inicio": 585.688
   },
   {
-   "i": 158,
+   "i": 162,
    "cap": 7,
    "k": 15,
    "personagem": "lurdes",
@@ -2281,88 +2323,88 @@
    "f0": 195.71579078506272,
    "cps": 18.2,
    "corte": false,
-   "inicio": 570.444
+   "inicio": 588.759
   },
   {
-   "i": 159,
+   "i": 163,
    "cap": 8,
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia vinte e quatro. Quatrocentos e dezenove milhões de reais.",
    "ouvido": "Dia 24. 419 milhões de reais.",
    "sem": 0.778,
-   "f0": 151.79176184219858,
-   "cps": 17.3,
+   "f0": 115.03664404201064,
+   "cps": 16.2,
    "corte": false,
-   "inicio": 579.073
+   "inicio": 597.388
   },
   {
-   "i": 160,
+   "i": 164,
    "cap": 8,
    "k": 1,
    "personagem": "narrador",
    "texto": "Dia vinte e cinco, oitocentos e trinta e oito milhões. Somando tudo, o Juninho passou de um bilhão e seiscentos milhões.",
    "ouvido": "Dia 25, 838 milhões.  Somando tudo, o Juninho passou de 1 bilhão e 600 milhões.",
    "sem": 0.667,
-   "f0": 175.88098419633008,
-   "cps": 18.5,
+   "f0": 112.4092034608727,
+   "cps": 20.8,
    "corte": false,
-   "inicio": 583.043
+   "inicio": 601.611
   },
   {
-   "i": 161,
+   "i": 165,
    "cap": 8,
    "k": 2,
    "personagem": "moacir",
    "texto": "Senhor Juninho, com todo o respeito. O senhor precisa de mais de um banco.",
    "ouvido": "Senhor Juninho, com todo o respeito, o senhor precisa de mais de um banco?",
    "sem": 1.0,
-   "f0": 98.14133790304791,
+   "f0": 101.60228470988979,
    "cps": 19.1,
    "corte": false,
-   "inicio": 589.973
+   "inicio": 607.82
   },
   {
-   "i": 162,
+   "i": 166,
    "cap": 8,
    "k": 3,
    "personagem": "juninho",
    "texto": "Como assim, Seu Moacir?",
    "ouvido": "Como assim, seu Moacir?",
    "sem": 1.0,
-   "f0": 130.62461881515304,
+   "f0": 135.23108604947836,
    "cps": 15.0,
    "corte": false,
-   "inicio": 594.025
+   "inicio": 611.872
   },
   {
-   "i": 163,
+   "i": 167,
    "cap": 8,
    "k": 4,
    "personagem": "moacir",
    "texto": "O senhor virou um cliente que não cabe numa agência.",
    "ouvido": "O senhor virou um cliente que não cabe numa agência.",
    "sem": 1.0,
-   "f0": 95.62281797280768,
+   "f0": 95.89978664743697,
    "cps": 20.5,
    "corte": false,
-   "inicio": 595.734
+   "inicio": 613.581
   },
   {
-   "i": 164,
+   "i": 168,
    "cap": 8,
    "k": 5,
    "personagem": "juninho",
    "texto": "E se eu quiser sacar tudo?",
    "ouvido": "E se eu quiser sacar tudo?",
    "sem": 1.0,
-   "f0": 107.33298412687205,
+   "f0": 104.8814953813677,
    "cps": 17.8,
    "corte": false,
-   "inicio": 598.446
+   "inicio": 616.293
   },
   {
-   "i": 165,
+   "i": 169,
    "cap": 8,
    "k": 6,
    "personagem": "moacir",
@@ -2372,49 +2414,49 @@
    "f0": 99.5684212738097,
    "cps": 15.3,
    "corte": false,
-   "inicio": 600.085
+   "inicio": 617.931
   },
   {
-   "i": 166,
+   "i": 170,
    "cap": 8,
    "k": 7,
    "personagem": "narrador",
    "texto": "A maior parte do dinheiro do mundo não existe em notas. São números guardados nos sistemas dos bancos.",
-   "ouvido": "A maior parte do dinheiro do mundo não existe em notas, são números guardados nos sistemas dos bancos.",
+   "ouvido": "A maior parte do dinheiro do mundo não existe em notas.  São números guardados nos sistemas dos bancos.",
    "sem": 1.0,
-   "f0": 151.79176184219858,
-   "cps": 19.4,
+   "f0": 104.57945889997843,
+   "cps": 19.6,
    "corte": false,
-   "inicio": 605.184
+   "inicio": 623.031
   },
   {
-   "i": 167,
+   "i": 171,
    "cap": 8,
    "k": 8,
    "personagem": "narrador",
    "texto": "E aí começou a pergunta que ninguém conseguia responder.",
    "ouvido": "E aí começou a pergunta que ninguém conseguia responder.",
    "sem": 1.0,
-   "f0": 162.68638217409753,
-   "cps": 21.6,
+   "f0": 103.67682866005948,
+   "cps": 20.3,
    "corte": false,
-   "inicio": 610.897
+   "inicio": 628.673
   },
   {
-   "i": 168,
+   "i": 172,
    "cap": 8,
    "k": 9,
    "personagem": "reporter",
    "texto": "Economistas querem saber, de onde vem o dinheiro que cai todo dia na conta do entregador da Zona Leste?",
    "ouvido": "Economistas querem saber de onde vem o dinheiro que cai todo dia na conta do entregador da Zona Leste.",
    "sem": 1.0,
-   "f0": 210.97813540644063,
+   "f0": 215.90951555711172,
    "cps": 17.6,
    "corte": false,
-   "inicio": 613.937
+   "inicio": 631.882
   },
   {
-   "i": 169,
+   "i": 173,
    "cap": 8,
    "k": 10,
    "personagem": "reporter",
@@ -2424,23 +2466,23 @@
    "f0": 199.1368425476194,
    "cps": 16.3,
    "corte": false,
-   "inicio": 619.963
+   "inicio": 637.907
   },
   {
-   "i": 170,
+   "i": 174,
    "cap": 8,
    "k": 11,
    "personagem": "narrador",
    "texto": "Quando uma quantidade enorme de dinheiro entra na economia sem que existam mais comida, mais casas e mais produtos, os preços tendem a subir. Isso é inflação.",
-   "ouvido": "quando uma quantidade enorme de dinheiro entra na economia sem que existam mais comida,  mais casas e mais produtos, os preços tendem a subir. Isso é inflação.",
+   "ouvido": "Quando uma quantidade enorme de dinheiro entra na economia sem que existam mais comida, mais  casas e mais produtos, os preços tendem a subir.  Isso é inflação.",
    "sem": 1.0,
-   "f0": 168.42350505149633,
-   "cps": 19.5,
+   "f0": 104.88324506090474,
+   "cps": 18.5,
    "corte": false,
-   "inicio": 627.601
+   "inicio": 645.545
   },
   {
-   "i": 171,
+   "i": 175,
    "cap": 8,
    "k": 12,
    "personagem": "lurdes",
@@ -2450,23 +2492,23 @@
    "f0": 174.36294713023523,
    "cps": 18.5,
    "corte": false,
-   "inicio": 636.171
+   "inicio": 654.522
   },
   {
-   "i": 172,
+   "i": 176,
    "cap": 8,
    "k": 13,
    "personagem": "juninho",
    "texto": "Mãe, o tomate não é culpa minha.",
    "ouvido": "O tomate não é culpa minha.",
    "sem": 0.923,
-   "f0": 129.22983249073553,
+   "f0": 138.42890384587378,
    "cps": 15.7,
    "corte": false,
-   "inicio": 639.817
+   "inicio": 658.169
   },
   {
-   "i": 173,
+   "i": 177,
    "cap": 8,
    "k": 14,
    "personagem": "lurdes",
@@ -2476,36 +2518,36 @@
    "f0": 215.90951555711172,
    "cps": 16.9,
    "corte": false,
-   "inicio": 642.039
+   "inicio": 660.39
   },
   {
-   "i": 174,
+   "i": 178,
    "cap": 8,
    "k": 15,
    "personagem": "narrador",
    "texto": "Dia vinte e seis. Um bilhão, seiscentos e setenta e sete milhões de reais. Em um dia.",
-   "ouvido": "Dia 26, R$ 1.677.000.000 em um dia.",
+   "ouvido": "Dia 26, R$ 1.677.000.000. Em um dia...",
    "sem": 0.37,
-   "f0": 168.42350505149633,
-   "cps": 15.7,
+   "f0": 104.27742241858917,
+   "cps": 16.9,
    "corte": false,
-   "inicio": 643.437
+   "inicio": 661.788
   },
   {
-   "i": 175,
+   "i": 179,
    "cap": 8,
    "k": 16,
    "personagem": "juninho",
    "texto": "Seu Moacir, isso tá ficando grande demais.",
    "ouvido": "Seu Moacir, isso tá ficando grande demais.",
    "sem": 1.0,
-   "f0": 140.0,
+   "f0": 140.40550587474974,
    "cps": 18.2,
    "corte": false,
-   "inicio": 649.288
+   "inicio": 667.278
   },
   {
-   "i": 176,
+   "i": 180,
    "cap": 8,
    "k": 17,
    "personagem": "moacir",
@@ -2515,101 +2557,101 @@
    "f0": 93.43878979190241,
    "cps": 19.0,
    "corte": false,
-   "inicio": 651.78
+   "inicio": 669.77
   },
   {
-   "i": 177,
+   "i": 181,
    "cap": 9,
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia vinte e sete. Três bilhões, trezentos e cinquenta e cinco milhões.",
    "ouvido": "Dia 27, 3.355.000.000",
    "sem": 0.111,
-   "f0": 162.68638217409753,
-   "cps": 16.5,
+   "f0": 114.37408172687698,
+   "cps": 15.8,
    "corte": false,
-   "inicio": 660.286
+   "inicio": 678.275
   },
   {
-   "i": 178,
+   "i": 182,
    "cap": 9,
    "k": 1,
    "personagem": "narrador",
    "texto": "Naquela noite, o Juninho saiu sem os seguranças pela primeira vez. De moto. Com o capacete velho.",
    "ouvido": "Naquela noite, o Juninho saiu sem os seguranças pela primeira vez, de moto, com o capacete velho.",
    "sem": 1.0,
-   "f0": 149.18407022798777,
-   "cps": 17.3,
+   "f0": 111.761774089931,
+   "cps": 16.8,
    "corte": false,
-   "inicio": 664.981
+   "inicio": 683.157
   },
   {
-   "i": 179,
+   "i": 183,
    "cap": 9,
    "k": 2,
    "personagem": "juninho",
    "texto": "Tavinho.",
    "ouvido": "Tavinho.",
    "sem": 1.0,
-   "f0": 164.57670687970523,
-   "cps": 11.5,
+   "f0": 140.81101174949947,
+   "cps": 10.9,
    "corte": false,
-   "inicio": 671.041
+   "inicio": 689.372
   },
   {
-   "i": 180,
+   "i": 184,
    "cap": 9,
    "k": 3,
    "personagem": "tavinho",
    "texto": "Olha só. O bilionário lembrou o caminho.",
    "ouvido": "Olha só, o bilionário lembrou o caminho.",
    "sem": 1.0,
-   "f0": 121.87707886145738,
+   "f0": 125.08708520366042,
    "cps": 16.1,
    "corte": false,
-   "inicio": 671.918
+   "inicio": 690.289
   },
   {
-   "i": 181,
+   "i": 185,
    "cap": 9,
    "k": 4,
    "personagem": "juninho",
    "texto": "Eu fui um idiota.",
    "ouvido": "Eu fui um idiota.",
    "sem": 1.0,
-   "f0": 127.64114839815035,
+   "f0": 137.59488379633515,
    "cps": 14.0,
    "corte": false,
-   "inicio": 674.586
+   "inicio": 692.957
   },
   {
-   "i": 182,
+   "i": 186,
    "cap": 9,
    "k": 5,
    "personagem": "tavinho",
    "texto": "Foi.",
    "ouvido": "Fui.",
    "sem": 0.0,
-   "f0": 134.4522123071406,
-   "cps": 8.2,
+   "f0": 131.38131953396004,
+   "cps": 8.8,
    "corte": false,
-   "inicio": 675.984
+   "inicio": 694.355
   },
   {
-   "i": 183,
+   "i": 187,
    "cap": 9,
    "k": 6,
    "personagem": "juninho",
    "texto": "A hamburgueria. Ainda tá de pé?",
    "ouvido": "A hamburgueria ainda tá de pé?",
    "sem": 1.0,
-   "f0": 120.91082766383181,
-   "cps": 22.4,
-   "corte": true,
-   "inicio": 676.654
+   "f0": 124.7258205396475,
+   "cps": 21.7,
+   "corte": false,
+   "inicio": 694.991
   },
   {
-   "i": 184,
+   "i": 188,
    "cap": 9,
    "k": 7,
    "personagem": "tavinho",
@@ -2619,23 +2661,23 @@
    "f0": 125.44834986767334,
    "cps": 17.8,
    "corte": false,
-   "inicio": 678.22
+   "inicio": 696.597
   },
   {
-   "i": 185,
+   "i": 189,
    "cap": 9,
    "k": 8,
    "personagem": "juninho",
    "texto": "Então você fica com o amigo. E a hamburgueria vem de brinde.",
    "ouvido": "Então você fica com um amigo, e a hamburgueria vem de brinde.",
    "sem": 0.917,
-   "f0": 147.470545033677,
+   "f0": 147.0458611142824,
    "cps": 18.5,
    "corte": false,
-   "inicio": 681.78
+   "inicio": 700.157
   },
   {
-   "i": 186,
+   "i": 190,
    "cap": 9,
    "k": 9,
    "personagem": "tavinho",
@@ -2645,153 +2687,153 @@
    "f0": 102.7828463916153,
    "cps": 18.3,
    "corte": false,
-   "inicio": 685.2
+   "inicio": 703.577
   },
   {
-   "i": 187,
+   "i": 191,
    "cap": 9,
    "k": 10,
    "personagem": "juninho",
    "texto": "Com o seu nome na placa.",
    "ouvido": "com o seu nome na placa.",
    "sem": 1.0,
-   "f0": 116.37330545999029,
+   "f0": 115.04432047493162,
    "cps": 18.3,
    "corte": false,
-   "inicio": 686.695
+   "inicio": 705.072
   },
   {
-   "i": 188,
+   "i": 192,
    "cap": 9,
    "k": 11,
    "personagem": "narrador",
    "texto": "No dia vinte e oito, ele recebeu seis bilhões e setecentos milhões de reais. E fez uma reunião diferente, na cozinha de casa.",
-   "ouvido": "No dia 28, ele recebeu 6 bilhões e 700 milhões de reais, e fez uma reunião diferente na cozinha de casa.",
-   "sem": 0.818,
-   "f0": 170.38049191388274,
-   "cps": 18.7,
+   "ouvido": "No dia 28, ele recebeu R$ 6,7 bilhões e fez uma reunião diferente na cozinha de casa.",
+   "sem": 0.683,
+   "f0": 98.99494936611666,
+   "cps": 17.8,
    "corte": false,
-   "inicio": 688.458
+   "inicio": 706.835
   },
   {
-   "i": 189,
+   "i": 193,
    "cap": 9,
    "k": 12,
    "personagem": "lurdes",
    "texto": "O posto de saúde do bairro tá sem pediatra faz um ano.",
-   "ouvido": "O posto de saúde do bairro está sem pediatra faz um ano.",
-   "sem": 0.917,
-   "f0": 174.36585593010977,
+   "ouvido": "O posto de saúde do bairro tá sem pediatra faz um ano.",
+   "sem": 1.0,
+   "f0": 173.35869045284167,
    "cps": 18.8,
    "corte": false,
-   "inicio": 695.58
+   "inicio": 714.32
   },
   {
-   "i": 190,
+   "i": 194,
    "cap": 9,
    "k": 13,
    "personagem": "juninho",
    "texto": "Então a gente começa por ele.",
    "ouvido": "Então, a gente começa por ele.",
    "sem": 1.0,
-   "f0": 124.01572773224864,
+   "f0": 125.44834986767334,
    "cps": 16.2,
    "corte": false,
-   "inicio": 698.639
+   "inicio": 717.379
   },
   {
-   "i": 191,
+   "i": 195,
    "cap": 9,
    "k": 14,
    "personagem": "lurdes",
    "texto": "E a escola da esquina, que alaga toda vez que chove.",
    "ouvido": "E a escola da esquina, que alaga toda vez que chove.",
    "sem": 1.0,
-   "f0": 156.69214336577176,
+   "f0": 158.05501667285836,
    "cps": 18.2,
    "corte": false,
-   "inicio": 700.606
+   "inicio": 719.346
   },
   {
-   "i": 192,
+   "i": 196,
    "cap": 9,
    "k": 15,
    "personagem": "tavinho",
    "texto": "E a quadra. A quadra não tem nem rede.",
    "ouvido": "E a quadra? A quadra não tem nem rede.",
    "sem": 1.0,
-   "f0": 120.82615987753312,
+   "f0": 119.7833035955643,
    "cps": 13.9,
    "corte": false,
-   "inicio": 703.641
+   "inicio": 722.381
   },
   {
-   "i": 193,
+   "i": 197,
    "cap": 9,
    "k": 16,
    "personagem": "juninho",
    "texto": "Seu Moacir, quanto custa arrumar um bairro inteiro?",
    "ouvido": "Seu Moacir, quanto custa arrumar um bairro inteiro?",
    "sem": 1.0,
-   "f0": 136.40843367114962,
+   "f0": 135.2333420343227,
    "cps": 16.1,
    "corte": false,
-   "inicio": 706.556
+   "inicio": 725.295
   },
   {
-   "i": 194,
+   "i": 198,
    "cap": 9,
    "k": 17,
    "personagem": "moacir",
    "texto": "Senhor Juninho, com o que o senhor ganhou só hoje, dá pra arrumar muitos bairros.",
-   "ouvido": "Senhor Junim, com o que o senhor ganhou só hoje, dá pra arrumar muitos bairros.",
-   "sem": 0.933,
-   "f0": 93.70943249326042,
+   "ouvido": "Senhor Junim, com o que o senhor ganhou só hoje, dá para arrumar muitos bairros.",
+   "sem": 0.867,
+   "f0": 93.98007519461844,
    "cps": 20.3,
    "corte": false,
-   "inicio": 709.899
+   "inicio": 728.638
   },
   {
-   "i": 195,
+   "i": 199,
    "cap": 9,
    "k": 18,
    "personagem": "narrador",
    "texto": "Doar muito dinheiro também exige cuidado, projetos sérios, prestação de contas e gente que entende do assunto. Senão, o dinheiro se perde no caminho.",
-   "ouvido": "Var muito dinheiro também exige cuidado, projetos sérios, prestação de contas e gente que entende do assunto.  Senão, o dinheiro se perde no caminho.",
-   "sem": 0.958,
-   "f0": 158.97062006992283,
-   "cps": 20.2,
+   "ouvido": "Doar muito dinheiro também exige cuidado, projetos sérios, prestação de contas e gente  que entende do assunto.  Senão, o dinheiro se perde no caminho.",
+   "sem": 1.0,
+   "f0": 103.0796940670368,
+   "cps": 16.3,
    "corte": false,
-   "inicio": 714.341
+   "inicio": 733.08
   },
   {
-   "i": 196,
+   "i": 200,
    "cap": 9,
    "k": 19,
    "personagem": "narrador",
    "texto": "Mas, no fim do dia vinte e oito, chegou uma mensagem diferente.",
-   "ouvido": "Mas no fim do dia 20 e 8 chegou uma mensagem diferente.",
-   "sem": 0.917,
-   "f0": 167.45345704323654,
-   "cps": 20.4,
+   "ouvido": "Mas, no fim do dia 28, chegou uma mensagem diferente.",
+   "sem": 0.818,
+   "f0": 98.42642237932401,
+   "cps": 18.8,
    "corte": false,
-   "inicio": 722.169
+   "inicio": 742.659
   },
   {
-   "i": 197,
+   "i": 201,
    "cap": 10,
    "k": 0,
    "personagem": "juninho",
    "texto": "No fim do dia trinta, você vai escolher. Continuar dobrando por mais trinta dias. Ou parar, e ficar com tudo o que já tem.",
-   "ouvido": "No fim do dia 30, você vai escolher continuar dobrando por mais 30 dias ou parar e ficar  com tudo o que já tem.",
+   "ouvido": "No fim do dia 30, você vai escolher continuar dobrando por mais 30 dias, ou parar e ficar  com tudo o que já tem.",
    "sem": 1.0,
    "f0": 147.0458611142824,
    "cps": 19.2,
    "corte": false,
-   "inicio": 730.752
+   "inicio": 751.506
   },
   {
-   "i": 198,
+   "i": 202,
    "cap": 10,
    "k": 1,
    "personagem": "tavinho",
@@ -2801,75 +2843,75 @@
    "f0": 125.44834986767334,
    "cps": 13.1,
    "corte": false,
-   "inicio": 737.297
+   "inicio": 758.051
   },
   {
-   "i": 199,
+   "i": 203,
    "cap": 10,
    "k": 2,
    "personagem": "narrador",
    "texto": "Dia vinte e nove. Treze bilhões e quatrocentos milhões de reais.",
-   "ouvido": "Dia 29. Leise bilhões e 400 milhões de reais.",
+   "ouvido": "Dia 29, 13 bilhões e 400 milhões de reais.",
    "sem": 0.6,
-   "f0": 164.57670687970523,
-   "cps": 18.0,
+   "f0": 111.761774089931,
+   "cps": 17.3,
    "corte": false,
-   "inicio": 740.112
+   "inicio": 760.866
   },
   {
-   "i": 200,
+   "i": 204,
    "cap": 10,
    "k": 3,
    "personagem": "moacir",
    "texto": "Senhor Juninho, eu fiz as contas. Posso mostrar?",
    "ouvido": "Senhor Juninho, eu fiz as contas, posso mostrar?",
    "sem": 1.0,
-   "f0": 89.73608573445102,
+   "f0": 92.90062196369975,
    "cps": 16.3,
    "corte": false,
-   "inicio": 744.122
+   "inicio": 765.019
   },
   {
-   "i": 201,
+   "i": 205,
    "cap": 10,
    "k": 4,
    "personagem": "moacir",
    "texto": "Se o senhor continuar, no dia trinta e nove o senhor vai ganhar, num único dia, mais do que o Brasil inteiro produz num ano.",
    "ouvido": "Se o senhor continuar, no dia 39, o senhor vai ganhar num único dia, mais do que o Brasil inteiro produz no ano.",
    "sem": 0.875,
-   "f0": 97.85789539253136,
+   "f0": 96.73390159774432,
    "cps": 17.9,
    "corte": false,
-   "inicio": 747.24
+   "inicio": 768.137
   },
   {
-   "i": 202,
+   "i": 206,
    "cap": 10,
    "k": 5,
    "personagem": "narrador",
    "texto": "Em dois mil e vinte e quatro, tudo o que o Brasil produziu, o PIB, somou cerca de onze trilhões e setecentos bilhões de reais. No dia trinta e nove, o Juninho receberia mais de treze trilhões.",
-   "ouvido": "Em 2024, tudo o que o Brasil produziu, o PIB, somou cerca de 11 trilhões e 700 bilhões de reais.  No dia 39, o Juninho receberia mais de 13 trilhões.",
+   "ouvido": "Em 2024, tudo o que o Brasil produziu, o PIB, somou cerca de 11 trilhões e 700 bilhões  de reais.  No dia 39, o Juninho receberia mais de 13 trilhões.",
    "sem": 0.746,
-   "f0": 173.35869045284167,
-   "cps": 20.7,
+   "f0": 110.15992716647747,
+   "cps": 19.2,
    "corte": false,
-   "inicio": 754.616
+   "inicio": 775.513
   },
   {
-   "i": 203,
+   "i": 207,
    "cap": 10,
    "k": 6,
    "personagem": "moacir",
    "texto": "E no dia sessenta, seria muito mais dinheiro do que existe no mundo inteiro, somando todos os países.",
    "ouvido": "e no dia 60 seria muito mais dinheiro do que existe no mundo inteiro, somando todos os países.",
    "sem": 0.944,
-   "f0": 94.79828364984289,
+   "f0": 96.17675532206624,
    "cps": 20.0,
    "corte": false,
-   "inicio": 764.321
+   "inicio": 785.979
   },
   {
-   "i": 204,
+   "i": 208,
    "cap": 10,
    "k": 7,
    "personagem": "juninho",
@@ -2879,153 +2921,153 @@
    "f0": 147.470545033677,
    "cps": 19.3,
    "corte": false,
-   "inicio": 769.546
+   "inicio": 791.204
   },
   {
-   "i": 205,
+   "i": 209,
    "cap": 10,
    "k": 8,
    "personagem": "moacir",
    "texto": "Se esse dinheiro for de verdade e for gasto, os preços disparam. O dinheiro de todo mundo perde o valor. Inclusive o seu.",
    "ouvido": "Se esse dinheiro for de verdade e for gasto, os preços disparam, o dinheiro de todo mundo perde o valor, inclusive o seu.",
    "sem": 1.0,
-   "f0": 93.70943249326042,
+   "f0": 93.98007519461844,
    "cps": 15.4,
    "corte": false,
-   "inicio": 772.364
+   "inicio": 794.022
   },
   {
-   "i": 206,
+   "i": 210,
    "cap": 10,
    "k": 9,
    "personagem": "lurdes",
    "texto": "Então, no fim, você ia ser o homem mais rico de um país onde ninguém consegue comprar arroz.",
    "ouvido": "Então, no fim, você ia ser o homem mais rico de um país, onde ninguém consegue comprar arroz.",
    "sem": 1.0,
-   "f0": 168.42350505149633,
+   "f0": 170.38049191388274,
    "cps": 18.1,
    "corte": false,
-   "inicio": 780.376
+   "inicio": 802.035
   },
   {
-   "i": 207,
+   "i": 211,
    "cap": 10,
    "k": 10,
    "personagem": "tavinho",
    "texto": "Tá, falando assim fica feio.",
    "ouvido": "Tá, falando assim fica feio.",
    "sem": 1.0,
-   "f0": 88.19447349264112,
+   "f0": 93.98007519461844,
    "cps": 15.5,
    "corte": false,
-   "inicio": 785.65
+   "inicio": 807.308
   },
   {
-   "i": 208,
+   "i": 212,
    "cap": 10,
    "k": 11,
    "personagem": "narrador",
    "texto": "Dia trinta. Vinte e seis bilhões e oitocentos milhões de reais. Somando os trinta dias, mais de cinquenta e três bilhões.",
-   "ouvido": "Dia 30. 26 bilhões e 800 milhões de reais, somando os 30 dias mais de 53 bilhões.",
-   "sem": 0.737,
-   "f0": 163.62881479857438,
-   "cps": 18.0,
+   "ouvido": "dia 30, 26 bilhões e 800 milhões de reais, sumando os 30 dias mais de 53 bilhões.",
+   "sem": 0.684,
+   "f0": 106.10015965572786,
+   "cps": 20.3,
    "corte": false,
-   "inicio": 788.708
+   "inicio": 810.366
   },
   {
-   "i": 209,
+   "i": 213,
    "cap": 10,
    "k": 12,
    "personagem": "narrador",
    "texto": "Onze e cinquenta da noite. Faltavam dez minutos.",
-   "ouvido": "11h50 da noite, faltavam 10 minutos.",
+   "ouvido": "11h50 da noite. Faltavam 10 minutos.",
    "sem": 0.571,
-   "f0": 142.4471568943761,
-   "cps": 17.5,
+   "f0": 101.8957227989531,
+   "cps": 17.4,
    "corte": false,
-   "inicio": 795.897
+   "inicio": 816.765
   },
   {
-   "i": 210,
+   "i": 214,
    "cap": 10,
    "k": 13,
    "personagem": "tavinho",
    "texto": "Juninho, aperta! Aperta logo!",
-   "ouvido": "Juninho, aperta, aperta logo",
+   "ouvido": "Juninho, aperta! Aperta logo!",
    "sem": 1.0,
    "f0": 106.71479162790334,
    "cps": 11.7,
    "corte": false,
-   "inicio": 799.087
+   "inicio": 819.977
   },
   {
-   "i": 211,
+   "i": 215,
    "cap": 10,
    "k": 14,
    "personagem": "lurdes",
    "texto": "Não aperta nada, menino!",
    "ouvido": "Não aperta nada, menino!",
    "sem": 1.0,
-   "f0": 182.08948890139197,
+   "f0": 188.5108608598149,
    "cps": 14.7,
    "corte": false,
-   "inicio": 801.74
+   "inicio": 822.63
   },
   {
-   "i": 212,
+   "i": 216,
    "cap": 10,
    "k": 15,
    "personagem": "juninho",
    "texto": "Mãe, são cinquenta e três bilhões de reais.",
    "ouvido": "Mãe, são 53 bilhões de reais.",
    "sem": 0.714,
-   "f0": 128.38056604865398,
+   "f0": 129.87227637178333,
    "cps": 18.1,
    "corte": false,
-   "inicio": 803.554
+   "inicio": 824.444
   },
   {
-   "i": 213,
+   "i": 217,
    "cap": 10,
    "k": 16,
    "personagem": "tavinho",
    "texto": "E amanhã seriam cento e sete!",
-   "ouvido": "E amanhã seriam 107",
+   "ouvido": "e amanhã seriam 107.",
    "sem": 0.6,
-   "f0": 119.0934025331198,
-   "cps": 17.1,
+   "f0": 119.7833035955643,
+   "cps": 18.1,
    "corte": false,
-   "inicio": 806.116
+   "inicio": 827.006
   },
   {
-   "i": 214,
+   "i": 218,
    "cap": 10,
    "k": 17,
    "personagem": "moacir",
    "texto": "Juninho, se você continuar, o banco não aguenta. O país não aguenta.",
    "ouvido": "Juninho, se você continuar, o banco não aguenta, o país não aguenta.",
    "sem": 1.0,
-   "f0": 94.25228571319587,
+   "f0": 95.07207106791249,
    "cps": 16.2,
    "corte": false,
-   "inicio": 807.989
+   "inicio": 828.789
   },
   {
-   "i": 215,
+   "i": 219,
    "cap": 10,
    "k": 18,
    "personagem": "juninho",
    "texto": "Faltam dez minutos. E eu preciso escolher.",
    "ouvido": "Faltam 10 minutos, e eu preciso escolher.",
    "sem": 0.857,
-   "f0": 146.62117719488774,
+   "f0": 145.7767013548729,
    "cps": 16.5,
    "corte": false,
-   "inicio": 812.375
+   "inicio": 833.175
   },
   {
-   "i": 216,
+   "i": 220,
    "cap": 10,
    "k": 19,
    "personagem": "juninho",
@@ -3035,23 +3077,23 @@
    "f0": 132.5251503542549,
    "cps": 17.8,
    "corte": false,
-   "inicio": 815.697
+   "inicio": 836.497
   },
   {
-   "i": 217,
+   "i": 221,
    "cap": 10,
    "k": 20,
    "personagem": "lurdes",
    "texto": "Que pergunta é essa agora?",
    "ouvido": "Que pergunta é essa agora?",
    "sem": 1.0,
-   "f0": 170.38049191388274,
+   "f0": 196.84956082712893,
    "cps": 18.9,
    "corte": false,
-   "inicio": 818.123
+   "inicio": 838.923
   },
   {
-   "i": 218,
+   "i": 222,
    "cap": 10,
    "k": 21,
    "personagem": "juninho",
@@ -3061,10 +3103,10 @@
    "f0": 126.17506476551623,
    "cps": 18.8,
    "corte": false,
-   "inicio": 819.679
+   "inicio": 840.479
   },
   {
-   "i": 219,
+   "i": 223,
    "cap": 10,
    "k": 22,
    "personagem": "juninho",
@@ -3074,101 +3116,101 @@
    "f0": 156.23959996823126,
    "cps": 17.6,
    "corte": false,
-   "inicio": 823.908
+   "inicio": 844.708
   },
   {
-   "i": 220,
+   "i": 224,
    "cap": 10,
    "k": 23,
    "personagem": "narrador",
    "texto": "E ele apertou o botão.",
    "ouvido": "e ele apertou o botão.",
    "sem": 1.0,
-   "f0": 147.89768912198917,
-   "cps": 20.5,
+   "f0": 92.63308785890118,
+   "cps": 16.3,
    "corte": false,
-   "inicio": 825.096
+   "inicio": 845.897
   },
   {
-   "i": 221,
+   "i": 225,
    "cap": 10,
    "k": 24,
    "personagem": "tavinho",
    "texto": "Você recusou trilhões de reais.",
    "ouvido": "Você recusou trilhões de reais?",
    "sem": 1.0,
-   "f0": 110.79807713259189,
+   "f0": 110.15992716647747,
    "cps": 18.0,
    "corte": false,
-   "inicio": 826.618
+   "inicio": 847.697
   },
   {
-   "i": 222,
+   "i": 226,
    "cap": 10,
    "k": 25,
    "personagem": "juninho",
    "texto": "Eu recusei quebrar o país, Tavinho. Cinquenta e três bilhões tá bom.",
    "ouvido": "Eu recusei quebrar o país, Tavinho.  53 bilhões tá bom.",
    "sem": 0.818,
-   "f0": 121.87911206884198,
+   "f0": 123.29322230346078,
    "cps": 19.9,
    "corte": false,
-   "inicio": 828.517
+   "inicio": 849.596
   },
   {
-   "i": 223,
+   "i": 227,
    "cap": 10,
    "k": 26,
    "personagem": "tavinho",
    "texto": "Tá bom? Tá ótimo!",
    "ouvido": "Tá bom.  Tá ótimo.",
    "sem": 1.0,
-   "f0": null,
+   "f0": 87.69967642324625,
    "cps": 11.7,
    "corte": false,
-   "inicio": 832.11
+   "inicio": 853.189
   },
   {
-   "i": 224,
+   "i": 228,
    "cap": 11,
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia trinta e um. Pela primeira vez em um mês, não caiu nada na conta.",
-   "ouvido": "Dia 31, pela primeira vez em um mês, não caiu nada na conta.",
+   "ouvido": "dia 31. Pela primeira vez em um mês, não caiu nada na conta.",
    "sem": 0.857,
-   "f0": 136.80239558079444,
-   "cps": 18.9,
+   "f0": 114.37408172687698,
+   "cps": 17.2,
    "corte": false,
-   "inicio": 835.464
+   "inicio": 856.543
   },
   {
-   "i": 225,
+   "i": 229,
    "cap": 11,
    "k": 1,
    "personagem": "lurdes",
    "texto": "Juninho! Acabou o gás de novo.",
    "ouvido": "Juninho! Acabou o gás de novo!",
    "sem": 1.0,
-   "f0": 197.9898987322333,
+   "f0": 189.61554511396866,
    "cps": 14.3,
    "corte": false,
-   "inicio": 839.571
+   "inicio": 861.001
   },
   {
-   "i": 226,
+   "i": 230,
    "cap": 11,
    "k": 2,
    "personagem": "juninho",
    "texto": "Mãe, a gente tem cinquenta e três bilhões.",
    "ouvido": "Mãe, a gente tem 53 bilhões.",
    "sem": 0.714,
-   "f0": 137.59717921509994,
+   "f0": 141.62672164226916,
    "cps": 16.7,
    "corte": false,
-   "inicio": 841.852
+   "inicio": 863.282
   },
   {
-   "i": 227,
+   "i": 231,
    "cap": 11,
    "k": 3,
    "personagem": "lurdes",
@@ -3178,36 +3220,36 @@
    "f0": 168.91133877109866,
    "cps": 17.9,
    "corte": false,
-   "inicio": 844.55
+   "inicio": 865.981
   },
   {
-   "i": 228,
+   "i": 232,
    "cap": 11,
    "k": 4,
    "personagem": "narrador",
    "texto": "Com a ajuda de contadores e de gente séria, a maior parte do dinheiro foi para um fundo que reformou o posto de saúde, a escola e a quadra do bairro. E depois, de muitos outros bairros.",
-   "ouvido": "Com a ajuda de contadores e de gente séria, a maior parte do dinheiro foi para um fundo que reformou o posto de saúde, a escola e a quadra do bairro  E depois de muitos outros bairros",
+   "ouvido": "Com a ajuda de contadores e de gente séria, a maior parte do dinheiro foi para um fundo  que reformou o posto de saúde, a escola e a quadra do bairro, e depois de muitos outros  bairros.",
    "sem": 1.0,
-   "f0": 167.45345704323654,
+   "f0": 103.67682866005948,
    "cps": 20.1,
    "corte": false,
-   "inicio": 847.35
+   "inicio": 868.78
   },
   {
-   "i": 229,
+   "i": 233,
    "cap": 11,
    "k": 5,
    "personagem": "narrador",
    "texto": "A hamburgueria do Tavinho abriu dois meses depois. Com o nome dele na placa.",
    "ouvido": "A hamburgueria do Tavinho abriu dois meses depois, com o nome dele na placa.",
    "sem": 1.0,
-   "f0": 146.62362319427496,
-   "cps": 19.7,
+   "f0": 105.48906770322031,
+   "cps": 20.6,
    "corte": false,
-   "inicio": 856.99
+   "inicio": 878.441
   },
   {
-   "i": 230,
+   "i": 234,
    "cap": 11,
    "k": 6,
    "personagem": "tavinho",
@@ -3217,10 +3259,10 @@
    "f0": 126.90598947993546,
    "cps": 20.4,
    "corte": false,
-   "inicio": 861.29
+   "inicio": 882.577
   },
   {
-   "i": 231,
+   "i": 235,
    "cap": 11,
    "k": 7,
    "personagem": "juninho",
@@ -3230,87 +3272,87 @@
    "f0": 150.04828475508103,
    "cps": 19.8,
    "corte": false,
-   "inicio": 863.14
+   "inicio": 884.427
   },
   {
-   "i": 232,
+   "i": 236,
    "cap": 11,
    "k": 8,
    "personagem": "tavinho",
    "texto": "Tem sim. Tá vendendo que nem água.",
-   "ouvido": "Tem sim, tá vendendo que nem água.",
-   "sem": 1.0,
-   "f0": 121.53015340551507,
+   "ouvido": "Tencinho, tá vendendo que nem água.",
+   "sem": 0.769,
+   "f0": 124.00745267433047,
    "cps": 15.2,
    "corte": false,
-   "inicio": 865.137
+   "inicio": 886.425
   },
   {
-   "i": 233,
+   "i": 237,
    "cap": 11,
    "k": 9,
    "personagem": "narrador",
    "texto": "E o Juninho? Às vezes ainda sai de moto pra fazer uma entrega. Só pra lembrar como era.",
-   "ouvido": "E o Juninho, às vezes ainda sai de moto pra fazer uma entrega, só pra lembrar como era.",
-   "sem": 1.0,
-   "f0": 148.3248332103013,
-   "cps": 18.1,
+   "ouvido": "E o Juninho, às vezes, ainda sai de moto para fazer uma entrega, só para lembrar como era.",
+   "sem": 0.889,
+   "f0": 94.5244962317733,
+   "cps": 18.8,
    "corte": false,
-   "inicio": 867.827
+   "inicio": 889.115
   },
   {
-   "i": 234,
+   "i": 238,
    "cap": 11,
    "k": 10,
    "personagem": "narrador",
    "texto": "Esta foi uma simulação. Um cenário hipotético e fictício. Na vida real, nenhum salário dobra todo dia.",
-   "ouvido": "Esta foi uma simulação. Um cenário hipotético e fictício.  Na vida real, mesmo o salário dobra todo dia.",
-   "sem": 0.914,
-   "f0": 165.05339846175298,
-   "cps": 17.7,
+   "ouvido": "Esta foi uma simulação, um cenário hipotético e fictício.  Na vida real, nenhum salário dobra todo dia.",
+   "sem": 1.0,
+   "f0": 104.57945889997843,
+   "cps": 15.8,
    "corte": false,
-   "inicio": 873.087
+   "inicio": 894.205
   },
   {
-   "i": 235,
+   "i": 239,
    "cap": 11,
    "k": 11,
    "personagem": "narrador",
    "texto": "Mas o crescimento exponencial existe. Nos juros de uma dívida que ninguém paga, num golpe que se espalha e num vídeo que viraliza.",
-   "ouvido": "Mas o crescimento exponencial existe.  Os juros de uma dívida que ninguém paga num golpe que se espalha e num vídeo que viraliza.",
-   "sem": 0.957,
-   "f0": 153.55549715724763,
-   "cps": 21.2,
+   "ouvido": "Mas o crescimento exponencial existe, nos juros de uma dívida que ninguém paga, num golpe que se espalha e num vídeo que viraliza.",
+   "sem": 1.0,
+   "f0": 106.10015965572786,
+   "cps": 18.1,
    "corte": false,
-   "inicio": 879.295
+   "inicio": 901.093
   },
   {
-   "i": 236,
+   "i": 240,
    "cap": 11,
    "k": 12,
    "personagem": "narrador",
    "texto": "Desconfie de qualquer promessa de dinheiro fácil. E nunca passe a sua senha para ninguém.",
    "ouvido": "Desconfie de qualquer promessa de dinheiro fácil e nunca passe a sua senha para ninguém.",
    "sem": 1.0,
-   "f0": 154.89238059621138,
-   "cps": 20.7,
+   "f0": 94.5244962317733,
+   "cps": 18.3,
    "corte": false,
-   "inicio": 885.879
+   "inicio": 908.708
   },
   {
-   "i": 237,
+   "i": 241,
    "cap": 11,
    "k": 13,
    "personagem": "narrador",
    "texto": "E você? Pararia no dia trinta ou continuaria dobrando? Conta aqui nos comentários.",
-   "ouvido": "E você? Pararia no dia 30 ou continuaria dobrando? Conta aqui nos comentários.",
+   "ouvido": "E você, pararia no dia 30 ou continuaria dobrando?  Conta aqui nos comentários.",
    "sem": 1.0,
-   "f0": 156.23959996823126,
-   "cps": 17.0,
+   "f0": 107.95475777855586,
+   "cps": 15.5,
    "corte": false,
-   "inicio": 890.638
+   "inicio": 914.017
   }
  ],
- "precisao_media": 0.914,
- "legenda_blocos": 286
+ "precisao_media": 0.913,
+ "legenda_blocos": 291
 }

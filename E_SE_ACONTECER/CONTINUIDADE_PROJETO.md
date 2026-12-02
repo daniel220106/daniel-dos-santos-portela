@@ -4,7 +4,14 @@ Atualizado em 02/12/2026, no fim da sessão `session_0176vtWdHsDHoiEjZ5iFUeLW`.
 Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel220106/daniel-dos-santos-portela`.
 **Leia este arquivo e o `CLAUDE.md` antes de fazer qualquer coisa.**
 
-> **ATUALIZAÇÃO (02/12, ~03h UTC): VÍDEO 6 PRONTO E AUDITADO ("E se o seu salário DOBRASSE todo dia?", 15:04). Não publicado.**
+> **ATUALIZAÇÃO (02/12, ~09h UTC): VÍDEO 6 REFEITO COM NARRADOR NOVO (15:28). Não publicado.**
+> - Pedido do usuário: narrador de voz grossa que abre com "Você já imaginou se o seu salário dobrasse a cada dia?", anuncia "Dia um, Dia dois…" e fala mais (inclusive "o Juninho não contava que o melhor amigo ia contar tudo para a internet"). Escolha: opção 1, mais rápida.
+> - Narrador do Vídeo 6: Chatterbox com `VOZES/referencias/ref_8655.wav` (CML-TTS, CC BY), velocidade 1,22, graves +3 dB (`"graves"` novo em `dialogo.py`/`regravar_fala.py`). Tom médio 105 Hz. Os outros vídeos continuam com Piper faber.
+> - Versão anterior (narrador Piper) em `VIDEO_06/EXPORTACAO/versao_anterior/` e `VIDEO_06/AUDIO/versao_anterior/`.
+> - Erro corrigido: `video06_som.py` usava a chave "No segundo dia" (virou "Dia dois") e travou; a 1ª exportação saiu com áudio velho. Refeito mix/exportação/auditoria.
+> - Auditoria final: 928,4 s, sincronia 0,007 s, -14,3 LUFS, pico -1,3 dBFS, sem erros de decodificação, precisão 91,3%. Os 32 alertas são falsos (números em dígitos, "Tá, Vinho", "A paga", "Fui", "cortada?" de "Reunião…"). Tomadas novas conferidas (close do Tavinho, celular 1 milhão, rua à noite no "Dia um").
+
+> **(SUBSTITUÍDO pela versão com narrador novo, acima) ATUALIZAÇÃO (02/12, ~03h UTC): VÍDEO 6 PRONTO E AUDITADO ("E se o seu salário DOBRASSE todo dia?", 15:04). Não publicado.**
 > - Arquivos: `VIDEO_06/EXPORTACAO/E_SE_ACONTECER_VIDEO_06_youtube_1080p.mp4` (668 MB, fora do Git) e `_720p.mp4` (58 MB, no Git); thumbnail `VIDEO_06/EXPORTACAO/thumbnail/` ("R$ 26 BILHÕES", Dia 1 → Dia 18 → Dia 30); SRT `VIDEO_06/LEGENDAS/video06_pt-BR.srt`; descrição `VIDEO_06/EXPORTACAO/video06_descricao_youtube.txt`.
 > - Elenco de cabeça redonda (aprovado: "Amei tudo os personagens"): Juninho, Dona Lurdes, Tavinho, Seu Moacir (+ vizinha, segurança, golpista, repórter). Desenho `projeto/video06/bonecos.js`, motor `atores06.js`, cenários `cenarios06.js`, direção `video06.js`.
 > - Pipeline: `scripts/vozes_video06.sh` → `scripts/video06_final.sh`. Correção: a chave de fala (K) ignora aspas. 1ª auditoria: 6 falas reais regravadas (`scripts/video06_regravar.sh`); remix/exportação/auditoria com `scripts/video06_reexportar.sh`.
