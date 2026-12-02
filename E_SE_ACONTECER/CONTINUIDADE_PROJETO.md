@@ -4,7 +4,9 @@ Atualizado em 02/12/2026, no fim da sessão `session_0176vtWdHsDHoiEjZ5iFUeLW`.
 Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel220106/daniel-dos-santos-portela`.
 **Leia este arquivo e o `CLAUDE.md` antes de fazer qualquer coisa.**
 
-> **ATUALIZAÇÃO (02/12, ~09h UTC): VÍDEO 6 REFEITO COM NARRADOR NOVO (15:28). Não publicado.**
+> **VÍDEO 6 PUBLICADO pelo usuário em 02/12/2026: https://youtu.be/Wvsj4cV6SJY ("E se o seu salário DOBRASSE por 30 dias?"). Pendências do usuário: subir o SRT no YouTube Studio e fixar comentário.**
+>
+> **ATUALIZAÇÃO (02/12, ~09h UTC): VÍDEO 6 REFEITO COM NARRADOR NOVO (15:28).**
 > - Pedido do usuário: narrador de voz grossa que abre com "Você já imaginou se o seu salário dobrasse a cada dia?", anuncia "Dia um, Dia dois…" e fala mais (inclusive "o Juninho não contava que o melhor amigo ia contar tudo para a internet"). Escolha: opção 1, mais rápida.
 > - Narrador do Vídeo 6: Chatterbox com `VOZES/referencias/ref_8655.wav` (CML-TTS, CC BY), velocidade 1,22, graves +3 dB (`"graves"` novo em `dialogo.py`/`regravar_fala.py`). Tom médio 105 Hz. Os outros vídeos continuam com Piper faber.
 > - Versão anterior (narrador Piper) em `VIDEO_06/EXPORTACAO/versao_anterior/` e `VIDEO_06/AUDIO/versao_anterior/`.
