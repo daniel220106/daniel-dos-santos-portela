@@ -2,7 +2,8 @@
 // Elenco novo de cabeça redonda (bonecos.js + atores06.js). As falas são achadas pelo começo do texto (K).
 const CH = 930;
 const PALCO = (fundo, atores, extra = {}) => ({ fundo, chao: CH, atores, luz: LUZ_CASA, aberto: [1.0, 960, 540], ...extra });
-const K = (q, s) => { const i = q.f.findIndex(f => f.texto.startsWith(s)); if (i < 0) throw new Error(`cap ${q.cap}: fala não encontrada: ${s}`); return i; };
+const semAspas = t => t.replace(/["“”]/g, '').trim();
+const K = (q, s) => { const i = q.f.findIndex(f => semAspas(f.texto).startsWith(semAspas(s))); if (i < 0) throw new Error(`cap ${q.cap}: fala não encontrada: ${s}`); return i; };
 const LK = (q, s, d = 0) => q.L(K(q, s)) + d;
 const ver = (z, x, y, P, dz = 0.01) => tom(z, x, y, (c, T) => desenhaPalco(c, T, P), dz);
 const ins = f => fixo(f);
