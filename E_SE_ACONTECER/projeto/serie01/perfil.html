@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Perfil Você Decide</title>
+<style>@font-face{font-family:Oswald;font-weight:700;src:url(../fontes/oswald-latin-700-normal.woff2)}html,body{margin:0}canvas{display:block}</style></head>
+<body><canvas id="tela" width="1080" height="1080"></canvas>
+<script src="../video06/bonecos.js"></script><script src="personagens.js"></script>
+<script>
+// Foto de perfil do Instagram "Você Decide as Histórias" (1080x1080, recorte circular no app).
+(async () => {
+  await document.fonts.load('700 100px Oswald');
+  const c = document.getElementById('tela').getContext('2d'), TR = '#120d18';
+  const g = c.createRadialGradient(540, 500, 60, 540, 540, 760); g.addColorStop(0, '#4b3c8c'); g.addColorStop(1, '#140e28');
+  c.fillStyle = g; c.fillRect(0, 0, 1080, 1080);
+  c.save(); c.translate(540, 540); c.fillStyle = 'rgba(255,255,255,0.06)';
+  for (let i = 0; i < 16; i++) { c.rotate(Math.PI / 8); c.beginPath(); c.moveTo(0, 0); c.lineTo(900, -110); c.lineTo(900, 110); c.fill(); } c.restore();
+  // Caio em meio corpo, cortado embaixo
+  boneco(c, 540, 1560, 2.3, { quem: 'caio', expr: 'feliz', pose: 'lado', olhar: [0, -0.3] });
+  // balões 1 e 2
+  const bal = (x, y, cor, n, ang) => {
+    c.save(); c.translate(x, y); c.rotate(ang);
+    c.fillStyle = cor; c.strokeStyle = TR; c.lineWidth = 12; c.beginPath(); c.arc(0, 0, 118, 0, 7); c.fill(); c.stroke();
+    c.fillStyle = '#fff'; c.font = '700 150px Oswald'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineWidth = 14; c.strokeText(n, 0, 8); c.fillText(n, 0, 8);
+    c.restore();
+  };
+  bal(250, 300, '#1d9a5b', '1', -0.15); bal(830, 300, '#c2414e', '2', 0.15);
+  document.title = 'PRONTO';
+})();
+</script></body></html>
