@@ -1,1300 +1,1321 @@
 1
-00:00:01,000 --> 00:00:03,573
-Juninho, aperta! Aperta logo!
+00:00:01,000 --> 00:00:03,659
+Você já imaginou se o seu
+salário dobrasse a cada dia?
 
 2
-00:00:03,653 --> 00:00:05,386
-Não aperta nada, menino!
+00:00:04,339 --> 00:00:06,911
+Juninho, aperta! Aperta logo!
 
 3
-00:00:05,466 --> 00:00:07,948
+00:00:06,992 --> 00:00:08,725
+Não aperta nada, menino!
+
+4
+00:00:08,805 --> 00:00:11,288
 Mãe, são cinquenta e
 três bilhões de reais.
 
-4
-00:00:08,028 --> 00:00:09,821
+5
+00:00:11,368 --> 00:00:13,070
 E amanhã seriam cento e sete!
 
-5
-00:00:09,901 --> 00:00:14,208
+6
+00:00:13,150 --> 00:00:17,457
 Juninho, se você continuar, o banco
 não aguenta. O país não aguenta.
 
-6
-00:00:14,288 --> 00:00:16,929
+7
+00:00:17,536 --> 00:00:20,179
 Faltam dez minutos. E eu preciso escolher.
 
-7
-00:00:18,079 --> 00:00:21,106
+8
+00:00:21,329 --> 00:00:24,868
 Trinta dias antes, o Juninho
 ganhava cinquenta reais por dia.
 
-8
-00:00:21,455 --> 00:00:24,807
+9
+00:00:25,219 --> 00:00:28,611
 Esta é uma simulação. Um
 cenário hipotético e fictício.
 
-9
-00:00:25,157 --> 00:00:28,096
-E se, a partir de hoje,
-o seu salário dobrasse todo dia?
-
 10
-00:00:28,446 --> 00:00:32,700
+00:00:28,960 --> 00:00:31,385
+Foi exatamente isso que aconteceu com ele.
+
+11
+00:00:31,734 --> 00:00:36,276
 Cinquenta reais no primeiro dia. Cem
 no segundo. Duzentos no terceiro.
 
-11
-00:00:33,049 --> 00:00:37,174
+12
+00:00:36,625 --> 00:00:40,780
 Parece pouco. Mas em trinta dias, uma
 única pessoa vai ter nas mãos um dinheiro
 
-12
-00:00:37,174 --> 00:00:38,945
+13
+00:00:40,780 --> 00:00:42,563
 capaz de abalar um país inteiro.
 
-13
-00:00:39,295 --> 00:00:41,441
+14
+00:00:42,912 --> 00:00:45,682
 E ainda vai ter que
 decidir se quer continuar.
 
-14
-00:00:51,240 --> 00:00:55,237
+15
+00:00:55,481 --> 00:00:59,005
 Zona Leste de São Paulo.
 Segunda-feira, seis e meia da manhã.
 
-15
-00:00:55,587 --> 00:00:57,451
+16
+00:00:59,354 --> 00:01:01,348
 O Juninho tinha vinte e quatro anos,
 
-16
-00:00:57,451 --> 00:01:00,608
+17
+00:01:01,348 --> 00:01:04,714
 uma moto financiada e um
 aplicativo de entregas no celular.
 
-17
-00:01:00,957 --> 00:01:04,991
+18
+00:01:05,064 --> 00:01:09,097
 Juninho, o café tá na mesa. E
 a conta de luz tá na geladeira.
 
-18
-00:01:05,072 --> 00:01:07,304
+19
+00:01:09,177 --> 00:01:11,411
 Eu vi, mãe. Sexta eu pago.
 
-19
-00:01:07,385 --> 00:01:09,317
+20
+00:01:11,492 --> 00:01:13,423
 Sexta já venceu duas vezes.
 
-20
-00:01:10,268 --> 00:01:11,649
+21
+00:01:14,373 --> 00:01:16,166
 Foi aí que o celular vibrou.
 
-21
-00:01:11,998 --> 00:01:13,462
+22
+00:01:16,516 --> 00:01:17,981
 Ué. Mensagem sem número.
 
-22
-00:01:13,543 --> 00:01:17,887
+23
+00:01:18,061 --> 00:01:22,405
 A partir de hoje, o que você ganha
 por dia vai dobrar. Todo dia. Durante
 
-23
-00:01:17,887 --> 00:01:18,710
+24
+00:01:22,405 --> 00:01:23,228
 trinta dias.
 
-24
-00:01:18,790 --> 00:01:20,332
+25
+00:01:23,308 --> 00:01:24,850
 É golpe. Apaga isso.
 
-25
-00:01:20,412 --> 00:01:22,515
+26
+00:01:24,930 --> 00:01:27,033
 Não tem link, mãe. Não pede nada.
 
-26
-00:01:22,594 --> 00:01:25,367
+27
+00:01:27,112 --> 00:01:29,885
 Ainda. Golpe bom não pede
 nada no primeiro dia.
 
-27
-00:01:25,718 --> 00:01:28,461
+28
+00:01:30,236 --> 00:01:30,937
+Dia um.
+
+29
+00:01:31,287 --> 00:01:34,022
 Naquele dia, o Juninho fez
 as entregas de sempre. E,
 
-28
-00:01:28,461 --> 00:01:31,831
+30
+00:01:34,022 --> 00:01:37,382
 às onze da noite, caíram cinquenta
 reais a mais na conta dele.
 
-29
-00:01:32,182 --> 00:01:35,030
+31
+00:01:37,733 --> 00:01:40,580
 Cinquenta reais. Remetente, Dia um.
 
-30
-00:01:35,109 --> 00:01:38,928
+32
+00:01:40,661 --> 00:01:44,479
 Cinquenta conto? Isso aí é o
 que você tira num dia ruim.
 
-31
-00:01:39,009 --> 00:01:41,920
+33
+00:01:44,560 --> 00:01:47,471
 Mas o aplicativo já tinha
 me pagado. Esse veio a mais.
 
-32
-00:01:42,001 --> 00:01:45,906
+34
+00:01:47,552 --> 00:01:51,457
 Então tá. Amanhã vem cem e
 depois de amanhã vem duzentos.
 
-33
-00:01:45,986 --> 00:01:47,573
+35
+00:01:51,537 --> 00:01:53,125
 Foi o que a mensagem disse.
 
-34
-00:01:47,653 --> 00:01:50,463
+36
+00:01:53,204 --> 00:01:56,015
 Juninho, ninguém dobra o
 salário de ninguém. Nem uma vez.
 
-35
-00:01:50,813 --> 00:01:54,456
-No segundo dia, caíram cem
-reais. No terceiro, duzentos.
-
-36
-00:01:54,807 --> 00:01:56,057
-Tavinho. Caiu.
-
 37
-00:01:56,138 --> 00:01:57,007
-Duzentos?
+00:01:56,364 --> 00:01:59,315
+Dia dois, cem reais. Dia três, duzentos.
 
 38
-00:01:57,087 --> 00:01:58,710
-Duzentos. Certinho.
+00:01:59,665 --> 00:02:00,916
+Tavinho. Caiu.
 
 39
-00:01:58,790 --> 00:02:05,637
+00:02:00,996 --> 00:02:01,866
+Duzentos?
+
+40
+00:02:01,947 --> 00:02:03,569
+Duzentos. Certinho.
+
+41
+00:02:03,650 --> 00:02:10,496
 Tá. Isso aí paga uma pizza e meia. Me
 chama quando der pra comprar uma moto.
 
-40
-00:02:11,038 --> 00:02:14,457
+42
+00:02:15,896 --> 00:02:18,844
 Dia quatro, quatrocentos
 reais. Dia cinco, oitocentos.
 
-41
-00:02:14,807 --> 00:02:16,930
+43
+00:02:19,194 --> 00:02:21,164
 Oitocentos reais? De onde, Juninho?
 
-42
-00:02:17,009 --> 00:02:19,710
+44
+00:02:21,245 --> 00:02:23,947
 Eu não sei, mãe. Mas
 paguei a sua conta de luz.
 
-43
-00:02:19,790 --> 00:02:21,460
+45
+00:02:24,026 --> 00:02:25,697
 Pagou a atrasada também?
 
-44
-00:02:21,540 --> 00:02:22,436
+46
+00:02:25,776 --> 00:02:26,671
 As duas.
 
-45
-00:02:22,515 --> 00:02:25,741
+47
+00:02:26,752 --> 00:02:29,977
 Hum. Continua sendo golpe.
 Mas é um golpe educado.
 
-46
-00:02:26,092 --> 00:02:29,931
+48
+00:02:30,326 --> 00:02:35,245
 No dia seis, mil e seiscentos.
 No dia sete, três mil e duzentos.
 
-47
-00:02:30,282 --> 00:02:33,415
+49
+00:02:35,594 --> 00:02:38,729
 Peraí. Peraí. Me dá esse guardanapo.
 
-48
-00:02:33,496 --> 00:02:34,207
+50
+00:02:38,810 --> 00:02:39,521
 Pra quê?
 
-49
-00:02:34,288 --> 00:02:37,328
+51
+00:02:39,602 --> 00:02:42,640
 Se dobra todo dia, eu quero
 ver onde isso termina.
 
-50
-00:02:37,407 --> 00:02:41,465
+52
+00:02:42,721 --> 00:02:46,779
 Dia oito, seis mil e
 quatrocentos. Dia nove,
 
-51
-00:02:41,465 --> 00:02:47,376
+53
+00:02:46,779 --> 00:02:52,689
 doze mil e oitocentos. Dia dez,
 vinte e cinco mil e seiscentos.
 
-52
-00:02:47,455 --> 00:02:49,162
+54
+00:02:52,770 --> 00:02:54,475
 Vinte e cinco mil num dia só?
 
-53
-00:02:49,241 --> 00:02:52,866
+55
+00:02:54,556 --> 00:02:58,180
 Calma, que piora. Dia vinte,
 vinte e seis milhões.
 
-54
-00:02:52,947 --> 00:02:54,716
+56
+00:02:58,260 --> 00:03:00,028
 Para de inventar, Tavinho.
 
-55
-00:02:54,795 --> 00:02:58,044
+57
+00:03:00,109 --> 00:03:03,358
 Eu não tô inventando. Eu
 tô multiplicando por dois.
 
-56
-00:02:58,395 --> 00:03:01,456
+58
+00:03:03,709 --> 00:03:06,612
 É assim que funciona um
 crescimento exponencial. No começo,
 
-57
-00:03:01,456 --> 00:03:02,853
+59
+00:03:06,612 --> 00:03:07,942
 parece que nada acontece.
 
-58
-00:03:03,204 --> 00:03:07,243
+60
+00:03:08,293 --> 00:03:12,849
 Uma folha de papel tem só um décimo de
 milímetro de espessura. Dobrada ao meio,
 
-59
-00:03:07,243 --> 00:03:08,212
+61
+00:03:12,849 --> 00:03:13,930
 fica com o dobro.
 
-60
-00:03:08,562 --> 00:03:11,539
+62
+00:03:14,280 --> 00:03:17,555
 Se fosse possível dobrar a mesma
 folha quarenta e duas vezes,
 
-61
-00:03:11,539 --> 00:03:12,762
+63
+00:03:17,555 --> 00:03:18,890
 ela chegaria até a Lua.
 
-62
-00:03:13,111 --> 00:03:17,020
+64
+00:03:19,241 --> 00:03:23,150
 Juninho. No dia trinta, você
 ganha vinte e seis bilhões.
 
-63
-00:03:17,100 --> 00:03:17,854
+65
+00:03:23,230 --> 00:03:23,984
 Por mês?
 
-64
-00:03:17,935 --> 00:03:18,591
+66
+00:03:24,064 --> 00:03:24,721
 Por dia.
 
-65
-00:03:19,270 --> 00:03:20,920
+67
+00:03:25,401 --> 00:03:27,049
 Tavinho, isso não existe.
 
-66
-00:03:21,001 --> 00:03:26,068
+68
+00:03:27,129 --> 00:03:32,198
 Até semana passada, cinquenta reais
 caindo do nada também não existiam.
 
-67
-00:03:31,468 --> 00:03:34,429
+69
+00:03:37,598 --> 00:03:40,346
 Dia dez. Vinte e cinco
 mil e seiscentos reais.
 
-68
-00:03:34,778 --> 00:03:39,111
+70
+00:03:40,695 --> 00:03:45,692
 Somando tudo, o Juninho já tinha recebido
 mais de cinquenta mil reais em dez dias.
 
-69
-00:03:39,461 --> 00:03:40,810
+71
+00:03:46,043 --> 00:03:47,390
 Mãe, fecha o olho.
 
-70
-00:03:40,889 --> 00:03:42,525
+72
+00:03:47,471 --> 00:03:49,106
 Se for bicho, eu não quero.
 
-71
-00:03:42,605 --> 00:03:43,325
+73
+00:03:49,187 --> 00:03:49,906
 Pode abrir.
 
-72
-00:03:43,406 --> 00:03:46,163
+74
+00:03:49,986 --> 00:03:52,745
 Juninho! Uma máquina
 de costura industrial?
 
-73
-00:03:46,243 --> 00:03:48,796
+75
+00:03:52,824 --> 00:03:55,377
 A senhora vive dizendo que
 a sua faz barulho de trator.
 
-74
-00:03:48,877 --> 00:03:52,195
+76
+00:03:55,457 --> 00:03:58,776
 E faz! Ai, meu filho. Isso
 deve ter custado uma fortuna.
 
-75
-00:03:52,276 --> 00:03:53,655
+77
+00:03:58,856 --> 00:04:00,235
 Custou o dia de ontem.
 
-76
-00:03:53,735 --> 00:03:55,632
+78
+00:04:00,316 --> 00:04:02,213
 E se esse dinheiro sumir amanhã?
 
-77
-00:03:55,712 --> 00:03:58,852
+79
+00:04:02,294 --> 00:04:05,432
 Então a senhora fica com a
 máquina e eu volto pra moto.
 
-78
-00:03:59,201 --> 00:04:04,299
+80
+00:04:05,782 --> 00:04:09,963
 No dia onze, ele recebeu cinquenta e um
 mil reais. No dia doze, mais de cem mil.
 
-79
-00:04:04,649 --> 00:04:08,213
+81
+00:04:10,313 --> 00:04:13,878
 Bora comemorar! Churrasco na
 laje, eu chamo a rua inteira.
 
-80
-00:04:08,294 --> 00:04:09,329
+82
+00:04:13,959 --> 00:04:14,995
 Não chama ninguém.
 
-81
-00:04:09,409 --> 00:04:11,134
+83
+00:04:15,074 --> 00:04:16,800
 Por quê, Dona Lurdes?
 
-82
-00:04:11,215 --> 00:04:14,609
+84
+00:04:16,879 --> 00:04:20,275
 Porque dinheiro que aparece
 rápido chama gente rápido também.
 
-83
-00:04:14,960 --> 00:04:18,576
+85
+00:04:20,625 --> 00:04:24,874
 A Dona Lurdes tinha razão. Mas o
 primeiro a aparecer não foi um vizinho.
 
-84
-00:04:18,925 --> 00:04:19,689
+86
+00:04:25,223 --> 00:04:26,052
 Foi o banco.
 
-85
-00:04:25,088 --> 00:04:28,953
+87
+00:04:31,452 --> 00:04:36,335
 Dia treze. Às nove da manhã,
 o aplicativo do banco mostrou um aviso novo.
 
-86
-00:04:29,302 --> 00:04:33,689
+88
+00:04:36,685 --> 00:04:41,070
 Conta em análise. Compareça à sua
 agência. Mãe, bloquearam a minha conta!
 
-87
-00:04:33,769 --> 00:04:35,094
+89
+00:04:41,149 --> 00:04:42,475
 Eu falei que era golpe.
 
-88
-00:04:35,173 --> 00:04:36,622
+90
+00:04:42,555 --> 00:04:44,004
 Golpe que deposita, mãe?
 
-89
-00:04:36,701 --> 00:04:42,205
+91
+00:04:44,084 --> 00:04:49,587
 Senhor Juninho, sente, por favor. Eu
 sou o Moacir, gerente da sua conta.
 
-90
-00:04:42,285 --> 00:04:44,906
+92
+00:04:49,665 --> 00:04:52,287
 Seu Moacir, eu não fiz nada de errado.
 
-91
-00:04:44,985 --> 00:04:49,487
+93
+00:04:52,367 --> 00:04:56,869
 Eu não disse que fez. Mas a sua conta
 recebia mil e poucos reais por mês. E agora
 
-92
-00:04:49,487 --> 00:04:52,200
+94
+00:04:56,869 --> 00:04:59,582
 recebeu mais de quatrocentos
 mil em treze dias.
 
-93
-00:04:52,279 --> 00:04:53,360
+95
+00:04:59,661 --> 00:05:00,741
 É que tá dobrando.
 
-94
-00:04:53,439 --> 00:04:54,427
+96
+00:05:00,821 --> 00:05:01,809
 Dobrando o quê?
 
-95
-00:04:54,507 --> 00:04:55,980
+97
+00:05:01,889 --> 00:05:03,361
 Tudo. Todo dia.
 
-96
-00:04:56,329 --> 00:05:00,525
+98
+00:05:03,711 --> 00:05:07,985
 No Brasil, os bancos são obrigados por lei
 a comunicar movimentações fora do padrão
 
-97
-00:05:00,525 --> 00:05:04,568
+99
+00:05:07,985 --> 00:05:12,103
 ao COAF, o órgão de inteligência financeira
 que combate a lavagem de dinheiro.
 
-98
-00:05:04,918 --> 00:05:08,831
+100
+00:05:12,452 --> 00:05:16,375
 Isso não quer dizer que a pessoa é culpada.
 Quer dizer que ela vai precisar explicar
 
-99
-00:05:08,831 --> 00:05:10,050
+101
+00:05:16,375 --> 00:05:17,596
 de onde o dinheiro veio.
 
-100
-00:05:10,399 --> 00:05:13,229
+102
+00:05:17,946 --> 00:05:20,774
 O senhor sabe quem está
 mandando esse dinheiro?
 
-101
-00:05:13,309 --> 00:05:16,757
+103
+00:05:20,853 --> 00:05:24,302
 Sei não, senhor. Chega uma
 mensagem e depois chega o dinheiro.
 
-102
-00:05:16,836 --> 00:05:20,879
+104
+00:05:24,382 --> 00:05:28,425
 Então a primeira coisa que o senhor
 vai fazer é guardar todas essas
 
-103
-00:05:20,879 --> 00:05:22,004
+105
+00:05:28,425 --> 00:05:29,551
 mensagens. Todas.
 
-104
-00:05:22,084 --> 00:05:27,019
+106
+00:05:29,630 --> 00:05:34,565
 A segunda é arrumar um contador. Dinheiro
 que entra precisa ser declarado no imposto
 
-105
-00:05:27,019 --> 00:05:27,648
+107
+00:05:34,565 --> 00:05:35,194
 de renda.
 
-106
-00:05:27,728 --> 00:05:29,168
+108
+00:05:35,274 --> 00:05:36,713
 Imposto até de milagre?
 
-107
-00:05:29,247 --> 00:05:31,570
+109
+00:05:36,793 --> 00:05:39,115
 Principalmente de milagre, Senhor Juninho.
 
-108
-00:05:31,920 --> 00:05:35,192
+110
+00:05:39,464 --> 00:05:42,693
 A conta foi liberada no dia seguinte,
 depois de muitos documentos.
 
-109
-00:05:35,541 --> 00:05:39,141
+111
+00:05:43,043 --> 00:05:46,766
 E, no dia catorze, caíram mais
 quatrocentos e nove mil reais.
 
-110
-00:05:39,492 --> 00:05:43,362
+112
+00:05:47,117 --> 00:05:50,987
 Senhor Juninho? É o Moacir de
 novo. O senhor tem um minutinho?
 
-111
-00:05:48,762 --> 00:05:51,683
+113
+00:05:56,387 --> 00:05:58,660
 Dia quinze. Oitocentos
 e dezenove mil reais.
 
-112
-00:05:52,033 --> 00:05:54,138
+114
+00:05:59,009 --> 00:06:00,972
+Mas o Juninho não contava com uma coisa,
+
+115
+00:06:00,972 --> 00:06:03,723
+o próprio melhor amigo ia
+contar tudo para a internet.
+
+116
+00:06:04,072 --> 00:06:06,602
 E foi nesse dia que o
 Tavinho postou um vídeo.
 
-113
-00:05:54,487 --> 00:06:02,294
+117
+00:06:06,951 --> 00:06:14,758
 Galera, esse aqui é o meu parceiro
 Juninho. O salário dele dobra todo dia. Não
 
-114
-00:06:02,294 --> 00:06:03,195
+118
+00:06:14,758 --> 00:06:15,659
 é piada!
 
-115
-00:06:03,274 --> 00:06:05,293
+119
+00:06:15,738 --> 00:06:17,757
 Tavinho, apaga isso!
 
-116
-00:06:05,372 --> 00:06:07,436
+120
+00:06:17,836 --> 00:06:19,900
 Já tem cinquenta mil visualizações.
 
-117
-00:06:07,516 --> 00:06:08,245
+121
+00:06:19,980 --> 00:06:20,709
 Apaga!
 
-118
-00:06:08,324 --> 00:06:09,040
+122
+00:06:20,788 --> 00:06:21,504
 Cem mil.
 
-119
-00:06:09,389 --> 00:06:12,314
+123
+00:06:21,853 --> 00:06:25,033
+Pronto. O segredo do Juninho
+já não era mais segredo.
+
+124
+00:06:25,382 --> 00:06:28,789
 Em poucas horas, o Juninho tinha
 primos que ele nem conhecia.
 
-120
-00:06:12,663 --> 00:06:16,275
+125
+00:06:29,139 --> 00:06:32,751
 Juninho, meu querido! Lembra de
 mim? Eu trocava a sua fralda!
 
-121
-00:06:16,355 --> 00:06:18,569
+126
+00:06:32,831 --> 00:06:35,044
 A senhora mudou pra cá no ano passado.
 
-122
-00:06:18,649 --> 00:06:23,816
+127
+00:06:35,124 --> 00:06:40,292
 Mas a fralda eu trocava antes. Escuta,
 o meu sobrinho tem um projeto.
 
-123
-00:06:24,165 --> 00:06:26,605
+128
+00:06:40,641 --> 00:06:43,348
 No dia dezesseis, o celular tocou de novo.
 
-124
-00:06:26,956 --> 00:06:31,712
+129
+00:06:43,697 --> 00:06:48,454
 Senhor Juninho? Aqui é da central de
 segurança do seu banco. Detectamos uma invasão
 
-125
-00:06:31,712 --> 00:06:32,558
+130
+00:06:48,454 --> 00:06:49,300
 na sua conta.
 
-126
-00:06:32,637 --> 00:06:35,195
+131
+00:06:49,379 --> 00:06:51,937
 De novo? O Seu Moacir sabe disso?
 
-127
-00:06:35,274 --> 00:06:39,426
+132
+00:06:52,016 --> 00:06:56,168
 Para proteger o seu dinheiro, eu preciso
 que o senhor confirme a sua senha e o
 
-128
-00:06:39,426 --> 00:06:41,389
+133
+00:06:56,168 --> 00:06:58,131
 código que vai chegar por mensagem.
 
-129
-00:06:41,468 --> 00:06:42,524
+134
+00:06:58,211 --> 00:06:59,266
 A minha senha?
 
-130
-00:06:42,603 --> 00:06:44,835
+135
+00:06:59,346 --> 00:07:01,576
 Desliga esse telefone, Juninho.
 
-131
-00:06:44,915 --> 00:06:46,588
+136
+00:07:01,656 --> 00:07:03,330
 Mas e se for verdade, mãe?
 
-132
-00:06:46,668 --> 00:06:51,629
+137
+00:07:03,410 --> 00:07:08,372
 Banco não pede senha. Nunca. Desliga e liga
 você pro número que tá atrás do cartão.
 
-133
-00:06:51,980 --> 00:06:54,630
+138
+00:07:08,721 --> 00:07:11,361
 Ele desligou e ligou para
 o número oficial do banco,
 
-134
-00:06:54,630 --> 00:06:57,076
+139
+00:07:11,361 --> 00:07:13,796
 impresso no cartão. Não
 havia invasão nenhuma.
 
-135
-00:06:57,425 --> 00:07:01,591
+140
+00:07:14,146 --> 00:07:18,456
 Quem fica conhecido por ter dinheiro vira
 alvo de golpe. E o golpista muitas vezes
 
-136
-00:07:01,591 --> 00:07:04,181
+141
+00:07:18,456 --> 00:07:21,132
 já sabe o nome, o banco
 e até o bairro da vítima.
 
-137
-00:07:04,531 --> 00:07:06,513
+142
+00:07:21,482 --> 00:07:23,465
 Mãe, como a senhora sabia?
 
-138
-00:07:06,593 --> 00:07:09,257
+143
+00:07:23,545 --> 00:07:26,208
 Porque a sua tia Neide
 caiu nesse mesmo golpe.
 
-139
-00:07:09,607 --> 00:07:14,049
+144
+00:07:26,557 --> 00:07:31,034
 No dia dezessete, o Juninho recebeu três
 milhões e duzentos mil reais. E ainda não
 
-140
-00:07:14,049 --> 00:07:15,612
+145
+00:07:31,034 --> 00:07:32,608
 sabia o que fazer com eles.
 
-141
-00:07:21,012 --> 00:07:23,744
+146
+00:07:38,007 --> 00:07:40,469
 Dia dezoito. Seis milhões e meio de reais.
 
-142
-00:07:24,093 --> 00:07:26,187
+147
+00:07:40,819 --> 00:07:43,059
 O Juninho largou o aplicativo de entregas.
 
-143
-00:07:26,536 --> 00:07:28,763
+148
+00:07:43,408 --> 00:07:45,635
 Mãe, olha. Terno italiano.
 
-144
-00:07:28,843 --> 00:07:30,737
+149
+00:07:45,714 --> 00:07:47,610
 Tá parecendo cantor de casamento.
 
-145
-00:07:30,817 --> 00:07:32,790
+150
+00:07:47,689 --> 00:07:49,664
 É um terno de doze mil reais, mãe.
 
-146
-00:07:32,870 --> 00:07:35,173
+151
+00:07:49,744 --> 00:07:52,045
 Então é um cantor de casamento caro.
 
-147
-00:07:35,523 --> 00:07:38,838
+152
+00:07:52,394 --> 00:07:55,924
 No dia dezenove, ele comprou
 um carro importado. À vista.
 
-148
-00:07:39,189 --> 00:07:42,783
+153
+00:07:56,274 --> 00:07:59,867
 Juninho! Que carro é
 esse? Me dá uma volta!
 
-149
-00:07:42,862 --> 00:07:45,004
+154
+00:07:59,947 --> 00:08:02,090
 Depois, Tavinho. Eu tenho uma reunião.
 
-150
-00:07:45,084 --> 00:07:47,427
+155
+00:08:02,170 --> 00:08:04,512
 Reunião? Você? Com quem?
 
-151
-00:07:47,507 --> 00:07:49,682
+156
+00:08:04,591 --> 00:08:06,766
 Com um consultor. De investimentos.
 
-152
-00:07:49,762 --> 00:07:54,240
+157
+00:08:06,846 --> 00:08:11,324
 Ô, consultor. Eu também tenho uma
 ideia de investimento. A hamburgueria.
 
-153
-00:07:54,319 --> 00:07:57,590
+158
+00:08:11,403 --> 00:08:14,675
 Tavinho, agora todo mundo
 me pede alguma coisa.
 
-154
-00:07:57,670 --> 00:08:02,546
+159
+00:08:14,754 --> 00:08:19,630
 Eu não tô pedindo. Eu tô te chamando pra
 ser meu sócio. Como a gente falava desde
 
-155
-00:08:02,546 --> 00:08:03,188
+160
+00:08:19,630 --> 00:08:20,272
 a escola.
 
-156
-00:08:03,267 --> 00:08:04,980
+161
+00:08:20,351 --> 00:08:22,064
 Eu não preciso mais de sócio.
 
-157
-00:08:05,860 --> 00:08:08,626
+162
+00:08:22,944 --> 00:08:25,710
 Tá certo. Você não
 precisa mais de nada, né?
 
-158
-00:08:08,975 --> 00:08:12,612
+163
+00:08:26,060 --> 00:08:29,124
 Dia vinte. Vinte e seis
 milhões de reais. Em um dia.
 
-159
-00:08:12,963 --> 00:08:15,643
+164
+00:08:29,473 --> 00:08:32,153
 O Tavinho passou aqui.
 Tava com cara de choro.
 
-160
-00:08:15,723 --> 00:08:16,826
+165
+00:08:32,234 --> 00:08:33,338
 Ele exagera, mãe.
 
-161
-00:08:16,906 --> 00:08:20,266
+166
+00:08:33,418 --> 00:08:36,778
 Juninho, dinheiro não muda
 quem a gente é. Só mostra.
 
-162
-00:08:20,346 --> 00:08:23,750
+167
+00:08:36,857 --> 00:08:40,260
 Mãe, eu ganho mais num dia do
 que o pai ganhou a vida inteira.
 
-163
-00:08:23,829 --> 00:08:26,510
+168
+00:08:40,341 --> 00:08:43,021
 E o seu pai nunca deixou um
 amigo plantado na calçada.
 
-164
-00:08:31,910 --> 00:08:34,950
+169
+00:08:48,421 --> 00:08:51,364
 Dia vinte e um. Cinquenta
 e dois milhões de reais.
 
-165
-00:08:35,299 --> 00:08:39,311
+170
+00:08:51,714 --> 00:08:56,173
 Agora, o Brasil inteiro sabia o nome
 do Juninho. E sabia onde ele morava.
 
-166
-00:08:39,660 --> 00:08:43,122
+171
+00:08:56,523 --> 00:08:59,985
 Senhor Juninho, a partir de hoje
 o senhor não sai sem a gente.
 
-167
-00:08:43,201 --> 00:08:44,334
+172
+00:09:00,065 --> 00:09:01,197
 Nem pra padaria?
 
-168
-00:08:44,413 --> 00:08:48,104
+173
+00:09:01,277 --> 00:09:04,966
 Principalmente pra padaria. É o lugar
 onde todo mundo sabe que o senhor vai.
 
-169
-00:08:48,453 --> 00:08:51,306
+174
+00:09:05,317 --> 00:09:08,637
 Quem fica rico de repente,
 como um ganhador de loteria,
 
-170
-00:08:51,306 --> 00:08:55,247
+175
+00:09:08,637 --> 00:09:13,226
 costuma ouvir os mesmos conselhos,
 discrição, rotina variada e cuidado com o
 
-171
-00:08:55,247 --> 00:08:55,970
+176
+00:09:13,226 --> 00:09:14,051
 que publica.
 
-172
-00:08:56,320 --> 00:09:00,459
+177
+00:09:14,400 --> 00:09:18,478
 Mas, para o Juninho, já era tarde.
 Tinha gente acampada na frente da casa.
 
-173
-00:09:00,808 --> 00:09:04,975
+178
+00:09:18,827 --> 00:09:22,995
 Juninho, tem trinta pessoas no
 portão. Uma delas trouxe um bolo.
 
-174
-00:09:05,056 --> 00:09:06,023
+179
+00:09:23,075 --> 00:09:24,042
 Não abre, mãe.
 
-175
-00:09:06,102 --> 00:09:08,186
+180
+00:09:24,121 --> 00:09:26,206
 Eu não ia abrir. Mas o bolo parece bom.
 
-176
-00:09:08,535 --> 00:09:12,718
+181
+00:09:26,556 --> 00:09:30,805
 No dia vinte e dois, ele recebeu cento
 e quatro milhões. E não saiu de casa
 
-177
-00:09:12,718 --> 00:09:13,488
+182
+00:09:30,805 --> 00:09:31,585
 nenhuma vez.
 
-178
-00:09:13,837 --> 00:09:18,213
+183
+00:09:31,934 --> 00:09:36,311
 Mãe, eu tenho mais de cem milhões e
 não posso nem comer um pastel na feira.
 
-179
-00:09:18,293 --> 00:09:20,831
+184
+00:09:36,390 --> 00:09:38,928
 A feira continua lá. Quem mudou foi você.
 
-180
-00:09:21,182 --> 00:09:25,137
+185
+00:09:39,278 --> 00:09:43,385
 No dia vinte e três, um helicóptero pousou
 no campinho do bairro. Era para levar o
 
-181
-00:09:25,137 --> 00:09:27,023
+186
+00:09:43,385 --> 00:09:45,338
 Juninho a uma reunião com banqueiros.
 
-182
-00:09:27,373 --> 00:09:30,364
+187
+00:09:45,687 --> 00:09:48,678
 Mãe, se o Tavinho aparecer,
 fala que eu liguei.
 
-183
-00:09:30,443 --> 00:09:33,673
+188
+00:09:48,759 --> 00:09:51,988
 Liga de novo. Uma ligação não
 paga vinte anos de amizade.
 
-184
-00:09:39,072 --> 00:09:42,692
+189
+00:09:57,388 --> 00:10:01,260
 Dia vinte e quatro. Quatrocentos
 e dezenove milhões de reais.
 
-185
-00:09:43,043 --> 00:09:46,745
+190
+00:10:01,610 --> 00:10:04,901
 Dia vinte e cinco, oitocentos e
 trinta e oito milhões. Somando tudo,
 
-186
-00:09:46,745 --> 00:09:49,623
+191
+00:10:04,901 --> 00:10:07,470
 o Juninho passou de um
 bilhão e seiscentos milhões.
 
-187
-00:09:49,972 --> 00:09:53,945
+192
+00:10:07,820 --> 00:10:11,792
 Senhor Juninho, com todo o respeito.
 O senhor precisa de mais de um banco.
 
-188
-00:09:54,024 --> 00:09:55,653
+193
+00:10:11,871 --> 00:10:13,500
 Como assim, Seu Moacir?
 
-189
-00:09:55,734 --> 00:09:58,365
+194
+00:10:13,581 --> 00:10:16,213
 O senhor virou um cliente
 que não cabe numa agência.
 
-190
-00:09:58,446 --> 00:10:00,004
+195
+00:10:16,293 --> 00:10:17,850
 E se eu quiser sacar tudo?
 
-191
-00:10:00,085 --> 00:10:04,834
+196
+00:10:17,931 --> 00:10:22,681
 Não existe esse dinheiro em nota
 aqui. Nem em lugar nenhum perto daqui.
 
-192
-00:10:05,183 --> 00:10:09,404
+197
+00:10:23,030 --> 00:10:27,194
 A maior parte do dinheiro do mundo não
 existe em notas. São números guardados nos
 
-193
-00:10:09,404 --> 00:10:10,547
+198
+00:10:27,194 --> 00:10:28,322
 sistemas dos bancos.
 
-194
-00:10:10,897 --> 00:10:13,586
+199
+00:10:28,673 --> 00:10:31,532
 E aí começou a pergunta que
 ninguém conseguia responder.
 
-195
-00:10:13,937 --> 00:10:18,350
+200
+00:10:31,881 --> 00:10:36,294
 Economistas querem saber, de onde vem
 o dinheiro que cai todo dia na conta do
 
-196
-00:10:18,350 --> 00:10:19,883
+201
+00:10:36,294 --> 00:10:37,826
 entregador da Zona Leste?
 
-197
-00:10:19,962 --> 00:10:23,742
+202
+00:10:37,907 --> 00:10:41,686
 Se for dinheiro novo, criado do
 nada, quanto mais ele cresce,
 
-198
-00:10:23,742 --> 00:10:27,250
+203
+00:10:41,686 --> 00:10:45,195
 mais ele pode fazer o real
 valer menos para todo mundo.
 
-199
-00:10:27,600 --> 00:10:31,686
+204
+00:10:45,544 --> 00:10:49,835
 Quando uma quantidade enorme de dinheiro
 entra na economia sem que existam mais
 
-200
-00:10:31,686 --> 00:10:35,821
+205
+00:10:49,835 --> 00:10:54,172
 comida, mais casas e mais produtos,
 os preços tendem a subir. Isso é inflação.
 
-201
-00:10:36,171 --> 00:10:39,736
+206
+00:10:54,522 --> 00:10:58,089
 Juninho, a moça da feira falou
 que o tomate subiu por sua causa.
 
-202
-00:10:39,817 --> 00:10:41,959
+207
+00:10:58,168 --> 00:11:00,310
 Mãe, o tomate não é culpa minha.
 
-203
-00:10:42,038 --> 00:10:43,086
+208
+00:11:00,389 --> 00:11:01,437
 Ela disse que é.
 
-204
-00:10:43,437 --> 00:10:48,387
+209
+00:11:01,788 --> 00:11:06,408
 Dia vinte e seis. Um bilhão, seiscentos
 e setenta e sete milhões de reais. Em
 
-205
-00:10:48,387 --> 00:10:48,937
+210
+00:11:06,408 --> 00:11:06,927
 um dia.
 
-206
-00:10:49,288 --> 00:10:51,700
+211
+00:11:07,278 --> 00:11:09,690
 Seu Moacir, isso tá ficando grande demais.
 
-207
-00:10:51,779 --> 00:10:54,885
+212
+00:11:09,769 --> 00:11:12,875
 Senhor Juninho, isso ficou
 grande demais lá no dia vinte.
 
-208
-00:11:00,285 --> 00:11:04,630
+213
+00:11:18,274 --> 00:11:22,807
 Dia vinte e sete. Três bilhões,
 trezentos e cinquenta e cinco milhões.
 
-209
-00:11:04,980 --> 00:11:09,714
+214
+00:11:23,157 --> 00:11:28,021
 Naquela noite, o Juninho saiu sem os
 seguranças pela primeira vez. De moto. Com o
 
-210
-00:11:09,714 --> 00:11:10,691
+215
+00:11:28,021 --> 00:11:29,022
 capacete velho.
 
-211
-00:11:11,041 --> 00:11:11,838
+216
+00:11:29,371 --> 00:11:30,209
 Tavinho.
 
-212
-00:11:11,918 --> 00:11:14,505
+217
+00:11:30,288 --> 00:11:32,877
 Olha só. O bilionário lembrou o caminho.
 
-213
-00:11:14,586 --> 00:11:15,903
+218
+00:11:32,956 --> 00:11:34,274
 Eu fui um idiota.
 
-214
-00:11:15,984 --> 00:11:16,574
+219
+00:11:34,355 --> 00:11:34,911
 Foi.
 
-215
-00:11:16,653 --> 00:11:18,139
+220
+00:11:34,990 --> 00:11:36,517
 A hamburgueria. Ainda tá de pé?
 
-216
-00:11:18,220 --> 00:11:21,700
+221
+00:11:36,596 --> 00:11:40,076
 Juninho, eu não quero o seu
 dinheiro. Eu queria o meu amigo.
 
-217
-00:11:21,779 --> 00:11:25,120
+222
+00:11:40,157 --> 00:11:43,497
 Então você fica com o amigo. E
 a hamburgueria vem de brinde.
 
-218
-00:11:25,200 --> 00:11:26,615
+223
+00:11:43,576 --> 00:11:44,992
 Com o meu nome na placa?
 
-219
-00:11:26,695 --> 00:11:28,108
+224
+00:11:45,072 --> 00:11:46,485
 Com o seu nome na placa.
 
-220
-00:11:28,457 --> 00:11:32,870
+225
+00:11:46,835 --> 00:11:51,487
 No dia vinte e oito, ele recebeu seis
 bilhões e setecentos milhões de reais. E fez
 
-221
-00:11:32,870 --> 00:11:35,230
+226
+00:11:51,487 --> 00:11:53,970
 uma reunião diferente, na cozinha de casa.
 
-222
-00:11:35,580 --> 00:11:38,558
+227
+00:11:54,320 --> 00:11:57,298
 O posto de saúde do bairro
 tá sem pediatra faz um ano.
 
-223
-00:11:38,639 --> 00:11:40,526
+228
+00:11:57,379 --> 00:11:59,266
 Então a gente começa por ele.
 
-224
-00:11:40,605 --> 00:11:43,561
+229
+00:11:59,346 --> 00:12:02,301
 E a escola da esquina,
 que alaga toda vez que chove.
 
-225
-00:11:43,640 --> 00:11:46,475
+230
+00:12:02,380 --> 00:12:05,215
 E a quadra. A quadra não tem nem rede.
 
-226
-00:11:46,556 --> 00:11:49,819
+231
+00:12:05,294 --> 00:12:08,557
 Seu Moacir, quanto custa
 arrumar um bairro inteiro?
 
-227
-00:11:49,899 --> 00:11:53,990
+232
+00:12:08,638 --> 00:12:12,730
 Senhor Juninho, com o que o senhor ganhou
 só hoje, dá pra arrumar muitos bairros.
 
-228
-00:11:54,341 --> 00:11:57,252
+233
+00:12:13,080 --> 00:12:16,681
 Doar muito dinheiro também
 exige cuidado, projetos sérios,
 
-229
-00:11:57,252 --> 00:12:00,163
+234
+00:12:16,681 --> 00:12:20,283
 prestação de contas e gente
 que entende do assunto. Senão,
 
-230
-00:12:00,163 --> 00:12:01,819
+235
+00:12:20,283 --> 00:12:22,308
 o dinheiro se perde no caminho.
 
-231
-00:12:02,168 --> 00:12:05,351
+236
+00:12:22,658 --> 00:12:26,105
 Mas, no fim do dia vinte e oito,
 chegou uma mensagem diferente.
 
-232
-00:12:10,751 --> 00:12:15,170
+237
+00:12:31,505 --> 00:12:35,924
 No fim do dia trinta, você vai escolher.
 Continuar dobrando por mais trinta dias. Ou
 
-233
-00:12:15,170 --> 00:12:17,216
+238
+00:12:35,924 --> 00:12:37,971
 parar, e ficar com tudo o que já tem.
 
-234
-00:12:17,297 --> 00:12:19,762
+239
+00:12:38,051 --> 00:12:40,516
 Continua! É óbvio que continua!
 
-235
-00:12:20,111 --> 00:12:23,772
+240
+00:12:40,865 --> 00:12:44,668
 Dia vinte e nove. Treze bilhões
 e quatrocentos milhões de reais.
 
-236
-00:12:24,121 --> 00:12:27,159
+241
+00:12:45,019 --> 00:12:48,057
 Senhor Juninho, eu fiz
 as contas. Posso mostrar?
 
-237
-00:12:27,240 --> 00:12:30,843
+242
+00:12:48,136 --> 00:12:51,740
 Se o senhor continuar, no dia
 trinta e nove o senhor vai ganhar,
 
-238
-00:12:30,843 --> 00:12:34,266
+243
+00:12:51,740 --> 00:12:55,163
 num único dia, mais do que o
 Brasil inteiro produz num ano.
 
-239
-00:12:34,615 --> 00:12:37,489
+244
+00:12:55,513 --> 00:12:58,623
 Em dois mil e vinte e quatro,
 tudo o que o Brasil produziu,
 
-240
-00:12:37,489 --> 00:12:41,484
+245
+00:12:58,623 --> 00:13:02,945
 o PIB, somou cerca de onze trilhões e
 setecentos bilhões de reais. No dia trinta e
 
-241
-00:12:41,484 --> 00:12:43,971
+246
+00:13:02,945 --> 00:13:05,629
 nove, o Juninho receberia
 mais de treze trilhões.
 
-242
-00:12:44,321 --> 00:12:48,155
+247
+00:13:05,979 --> 00:13:09,813
 E no dia sessenta, seria muito mais
 dinheiro do que existe no mundo inteiro,
 
-243
-00:12:48,155 --> 00:12:49,466
+248
+00:13:09,813 --> 00:13:11,124
 somando todos os países.
 
-244
-00:12:49,546 --> 00:12:52,283
+249
+00:13:11,203 --> 00:13:13,942
 E o que acontece com todo
 mundo, se isso acontecer?
 
-245
-00:12:52,364 --> 00:12:55,235
+250
+00:13:14,022 --> 00:13:16,894
 Se esse dinheiro for
 de verdade e for gasto,
 
-246
-00:12:55,235 --> 00:13:00,296
+251
+00:13:16,894 --> 00:13:21,955
 os preços disparam. O dinheiro de todo
 mundo perde o valor. Inclusive o seu.
 
-247
-00:13:00,375 --> 00:13:04,686
+252
+00:13:22,034 --> 00:13:26,344
 Então, no fim, você ia ser o homem mais
 rico de um país onde ninguém consegue
 
-248
-00:13:04,686 --> 00:13:05,570
+253
+00:13:26,344 --> 00:13:27,228
 comprar arroz.
 
-249
-00:13:05,649 --> 00:13:07,557
+254
+00:13:27,307 --> 00:13:29,216
 Tá, falando assim fica feio.
 
-250
-00:13:08,707 --> 00:13:13,256
+255
+00:13:30,365 --> 00:13:34,381
 Dia trinta. Vinte e seis bilhões e oitocentos
 milhões de reais. Somando os trinta
 
-251
-00:13:13,256 --> 00:13:15,547
+256
+00:13:34,381 --> 00:13:36,415
 dias, mais de cinquenta e três bilhões.
 
-252
-00:13:15,897 --> 00:13:18,736
+257
+00:13:36,764 --> 00:13:39,627
 Onze e cinquenta da noite.
 Faltavam dez minutos.
 
-253
-00:13:19,086 --> 00:13:21,659
+258
+00:13:39,976 --> 00:13:42,550
 Juninho, aperta! Aperta logo!
 
-254
-00:13:21,740 --> 00:13:23,474
+259
+00:13:42,629 --> 00:13:44,364
 Não aperta nada, menino!
 
-255
-00:13:23,553 --> 00:13:26,036
+260
+00:13:44,443 --> 00:13:46,926
 Mãe, são cinquenta e
 três bilhões de reais.
 
-256
-00:13:26,115 --> 00:13:27,908
+261
+00:13:47,005 --> 00:13:48,709
 E amanhã seriam cento e sete!
 
-257
-00:13:27,989 --> 00:13:32,295
+262
+00:13:48,788 --> 00:13:53,095
 Juninho, se você continuar, o banco
 não aguenta. O país não aguenta.
 
-258
-00:13:32,375 --> 00:13:35,017
+263
+00:13:53,174 --> 00:13:55,817
 Faltam dez minutos. E eu preciso escolher.
 
-259
-00:13:35,697 --> 00:13:38,043
+264
+00:13:56,496 --> 00:13:58,843
 Mãe. Quanto custou a máquina de costura?
 
-260
-00:13:38,123 --> 00:13:39,599
+265
+00:13:58,923 --> 00:14:00,399
 Que pergunta é essa agora?
 
-261
-00:13:39,678 --> 00:13:43,228
+266
+00:14:00,479 --> 00:14:04,028
 Foi a melhor coisa que eu comprei.
 E custou o dinheiro de um dia.
 
-262
-00:13:43,908 --> 00:13:44,745
+267
+00:14:04,707 --> 00:14:05,547
 Eu vou parar.
 
-263
-00:13:45,096 --> 00:13:46,268
+268
+00:14:05,897 --> 00:14:07,346
 E ele apertou o botão.
 
-264
-00:13:46,618 --> 00:13:48,437
+269
+00:14:07,697 --> 00:14:09,516
 Você recusou trilhões de reais.
 
-265
-00:13:48,517 --> 00:13:52,029
+270
+00:14:09,596 --> 00:14:13,109
 Eu recusei quebrar o país, Tavinho.
 Cinquenta e três bilhões tá bom.
 
-266
-00:13:52,110 --> 00:13:53,663
+271
+00:14:13,188 --> 00:14:14,743
 Tá bom? Tá ótimo!
 
-267
-00:13:55,464 --> 00:13:59,221
+272
+00:14:16,543 --> 00:14:20,651
 Dia trinta e um. Pela primeira vez
 em um mês, não caiu nada na conta.
 
-268
-00:13:59,571 --> 00:14:01,772
+273
+00:14:21,000 --> 00:14:23,201
 Juninho! Acabou o gás de novo.
 
-269
-00:14:01,851 --> 00:14:04,470
+274
+00:14:23,282 --> 00:14:25,901
 Mãe, a gente tem cinquenta e três bilhões.
 
-270
-00:14:04,549 --> 00:14:07,000
+275
+00:14:25,980 --> 00:14:28,430
 E o botijão continua vazio. Vai lá buscar.
 
-271
-00:14:07,350 --> 00:14:11,417
+276
+00:14:28,779 --> 00:14:32,856
 Com a ajuda de contadores e de gente séria,
 a maior parte do dinheiro foi para um
 
-272
-00:14:11,417 --> 00:14:15,284
+277
+00:14:32,856 --> 00:14:36,732
 fundo que reformou o posto de saúde,
 a escola e a quadra do bairro. E depois,
 
-273
-00:14:15,284 --> 00:14:16,639
+278
+00:14:36,732 --> 00:14:38,091
 de muitos outros bairros.
 
-274
-00:14:16,990 --> 00:14:20,940
+279
+00:14:38,441 --> 00:14:42,226
 A hamburgueria do Tavinho abriu dois
 meses depois. Com o nome dele na placa.
 
-275
-00:14:21,289 --> 00:14:23,060
+280
+00:14:42,576 --> 00:14:44,346
 E o lanche do dia se chama Dobrou.
 
-276
-00:14:23,139 --> 00:14:25,057
+281
+00:14:44,427 --> 00:14:46,345
 Isso não tem graça nenhuma, Tavinho.
 
-277
-00:14:25,136 --> 00:14:27,476
+282
+00:14:46,424 --> 00:14:48,764
 Tem sim. Tá vendendo que nem água.
 
-278
-00:14:27,826 --> 00:14:32,133
+283
+00:14:49,115 --> 00:14:53,269
 E o Juninho? Às vezes ainda sai de moto
 pra fazer uma entrega. Só pra lembrar
 
-279
-00:14:32,133 --> 00:14:32,736
+284
+00:14:53,269 --> 00:14:53,855
 como era.
 
-280
-00:14:33,086 --> 00:14:37,134
+285
+00:14:54,205 --> 00:14:58,730
 Esta foi uma simulação. Um cenário
 hipotético e fictício. Na vida real,
 
-281
-00:14:37,134 --> 00:14:38,945
+286
+00:14:58,730 --> 00:15:00,743
 nenhum salário dobra todo dia.
 
-282
-00:14:39,294 --> 00:14:43,051
+287
+00:15:01,092 --> 00:15:05,480
 Mas o crescimento exponencial existe.
 Nos juros de uma dívida que ninguém paga,
 
-283
-00:14:43,051 --> 00:14:45,528
+288
+00:15:05,480 --> 00:15:08,358
 num golpe que se espalha
 e num vídeo que viraliza.
 
-284
-00:14:45,879 --> 00:14:49,551
+289
+00:15:08,707 --> 00:15:12,849
 Desconfie de qualquer promessa de
 dinheiro fácil. E nunca passe a sua senha
 
-285
-00:14:49,551 --> 00:14:50,288
+290
+00:15:12,849 --> 00:15:13,667
 para ninguém.
 
-286
-00:14:50,638 --> 00:14:55,557
+291
+00:15:14,017 --> 00:15:19,420
 E você? Pararia no dia trinta ou continuaria
 dobrando? Conta aqui nos comentários.
 
