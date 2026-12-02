@@ -8,8 +8,8 @@
  {
   "personagem": "lurdes",
   "texto": "Oitocentos reais? De onde, Juninho?",
-  "ouvido": "800 reais, de onde juninho?",
-  "semelhanca": 0.8
+  "ouvido": "800 reais de onde juninho.",
+  "semelhanca": 1.0
  },
  {
   "personagem": "juninho",

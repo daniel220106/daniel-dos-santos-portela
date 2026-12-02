@@ -20,8 +20,8 @@
  {
   "personagem": "tavinho",
   "texto": "E amanhã seriam cento e sete!",
-  "ouvido": "E amanhã seriam 107.",
-  "semelhanca": 0.6
+  "ouvido": "e amanhã seriam 107.",
+  "semelhanca": 1.0
  },
  {
   "personagem": "moacir",
