@@ -165,7 +165,7 @@ for b in blocos:
     if b['tipo'] == 'fim': fx.add(impacto(3.0), b['a'] + 0.2, 0.5); mus.add(estereo(pad([hz(n) for n in [60, 64, 67, 72]], b['b'] - b['a'], 1600, 1, 3), 0, 1), b['a'], 0.4)
 
 # ---------------- depósitos (som de dinheiro) e mensagens ----------------
-DEPS = [(0, 'Cinquenta reais no primeiro'), (1, 'Cinquenta reais. Remetente'), (1, 'No segundo dia'), (2, 'Dia quatro'), (2, 'No dia seis'),
+DEPS = [(0, 'Cinquenta reais no primeiro'), (1, 'Cinquenta reais. Remetente'), (1, 'Dia dois'), (2, 'Dia quatro'), (2, 'No dia seis'),
         (3, 'Dia dez.'), (3, 'No dia onze'), (4, 'E, no dia catorze'), (5, 'Dia quinze'), (5, 'No dia dezessete'), (6, 'Dia dezoito'),
         (6, 'Dia vinte. Vinte e seis'), (7, 'Dia vinte e um'), (8, 'Dia vinte e quatro'), (8, 'Dia vinte e seis'), (9, 'Dia vinte e sete'),
         (9, 'No dia vinte e oito'), (10, 'Dia vinte e nove')]
