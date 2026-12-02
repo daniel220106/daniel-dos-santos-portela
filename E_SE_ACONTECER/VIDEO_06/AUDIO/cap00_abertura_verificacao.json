@@ -1,0 +1,80 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Você já imaginou se o seu salário dobrasse a cada dia?",
+  "ouvido": "Você já imaginou se o seu salário dobrasse a cada dia?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Juninho, aperta! Aperta logo!",
+  "ouvido": "Juninho, aperta! Aperta logo!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Não aperta nada, menino!",
+  "ouvido": "Não aperta nada, menino!",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, são cinquenta e três bilhões de reais.",
+  "ouvido": "Mãe, são 53 bilhões de reais.",
+  "semelhanca": 0.7142857142857143
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "E amanhã seriam cento e sete!",
+  "ouvido": "e amanhã seriam 107.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Juninho, se você continuar, o banco não aguenta. O país não aguenta.",
+  "ouvido": "Juninho, se você continuar, o banco não aguenta, o país não aguenta.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Faltam dez minutos. E eu preciso escolher.",
+  "ouvido": "Faltam 10 minutos e eu preciso escolher.",
+  "semelhanca": 0.8571428571428571
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Trinta dias antes, o Juninho ganhava cinquenta reais por dia.",
+  "ouvido": "Trinta dias antes, o Juninho ganhava 50 reais por dia.",
+  "semelhanca": 0.9
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Esta é uma simulação. Um cenário hipotético e fictício.",
+  "ouvido": "Esta é uma simulação, um cenário hipotético e fictício.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Foi exatamente isso que aconteceu com ele.",
+  "ouvido": "Foi exatamente isso que aconteceu com ele.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Cinquenta reais no primeiro dia. Cem no segundo. Duzentos no terceiro.",
+  "ouvido": "50 reais no primeiro dia, 100 no segundo, 200 no terceiro.",
+  "semelhanca": 0.818
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Parece pouco. Mas em trinta dias, uma única pessoa vai ter nas mãos um dinheiro capaz de abalar um país inteiro.",
+  "ouvido": "parece pouco, mas, em 30 dias, uma única pessoa vai ter nas mãos um dinheiro capaz  de abalar um país inteiro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "E ainda vai ter que decidir se quer continuar.",
+  "ouvido": "e ainda vai ter que decidir se quer continuar.",
+  "semelhanca": 1.0
+ }
+]
