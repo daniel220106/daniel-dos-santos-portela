@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Série 1 · Parte 1</title>
+<style>
+@font-face{font-family:Oswald;font-weight:700;src:url(../fontes/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../fontes/inter-latin-600-normal.woff2)}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="tela" width="1080" height="1920"></canvas>
+<script src="../video06/bonecos.js"></script><script src="personagens.js"></script><script src="cenas01.js"></script>
+<script>
+// Página de render da Parte 1 (vertical). renderizar.js chama prepararVideo(linha_tempo) e render(t).
+let L;
+window.prepararVideo = d => { L = d; L.frases.forEach((f, i) => { f.palavras = L.palavras.filter(p => p.f === i); }); window.DURACAO = L.duracao; };
+const ctx = document.getElementById('tela').getContext('2d');
+
+function legenda(c, t) {
+  const P = L.palavras; let wi = -1;
+  for (let i = 0; i < P.length; i++) if (P[i].a <= t + 0.02) wi = i;
+  if (wi < 0 || t > P[P.length - 1].b + 0.6) return;
+  const bi = L.blocos.findIndex(b => b.includes(wi)), bloco = L.blocos[bi];
+  const t0 = P[bloco[0]].a, k = Math.min(1, (t - t0) / 0.12);
+  const ws = bloco.map(i => P[i].t.toUpperCase());
+  let tam = 112; c.font = `700 ${tam}px Oswald`;
+  const larg = () => ws.reduce((a, w) => a + c.measureText(w).width, 0) + 28 * (ws.length - 1);
+  while (larg() > 960) { tam -= 4; c.font = `700 ${tam}px Oswald`; }
+  c.save(); c.translate(540, 420); const s = 0.85 + 0.15 * k; c.scale(s, s);
+  let x = -larg() / 2; c.textBaseline = 'middle'; c.lineJoin = 'round';
+  ws.forEach((w, j) => {
+    const at = bloco[j] === wi;
+    c.lineWidth = 24; c.strokeStyle = '#120d18'; c.strokeText(w, x, 0);
+    c.fillStyle = at ? '#ffd23a' : '#ffffff'; c.fillText(w, x, 0);
+    x += c.measureText(w).width + 28;
+  });
+  c.restore();
+}
+function interface_(c, t, fi) {
+  // selo SIMULAÇÃO
+  c.fillStyle = 'rgba(20,16,26,0.78)'; c.beginPath(); c.roundRect(805, 70, 235, 58, 12); c.fill();
+  c.fillStyle = '#ff4d5a'; c.beginPath(); c.arc(834, 99, 9, 0, 7); c.fill();
+  c.fillStyle = '#fff'; c.font = '600 30px Inter'; c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillText('SIMULAÇÃO', 855, 100);
+  // contador de dinheiro do Caio
+  const caixa_ = fi < 3 ? 'R$ 100' : fi < 5 ? 'R$ 20 + BIKE' : fi < 8 ? 'R$ 0 + BIKE' : 'R$ 200';
+  c.fillStyle = '#ffd23a'; c.strokeStyle = '#120d18'; c.lineWidth = 6; c.beginPath(); c.roundRect(40, 66, 400, 70, 14); c.fill(); c.stroke();
+  c.fillStyle = '#120d18'; c.font = '700 44px Oswald'; c.fillText('CAIO: ' + caixa_, 64, 103);
+  c.fillStyle = 'rgba(255,255,255,0.92)'; c.font = '700 34px Oswald'; c.strokeStyle = '#120d18'; c.lineWidth = 8; c.strokeText('PARTE 1', 44, 178); c.fillText('PARTE 1', 44, 178);
+  c.textBaseline = 'alphabetic';
+}
+function cartelaFinal(c, t, t0) {
+  const k = Math.min(1, (t - t0) / 0.35);
+  c.fillStyle = `rgba(12,8,18,${0.82 * k})`; c.fillRect(0, 0, 1080, 1920);
+  c.save(); c.translate(540, 860); c.scale(0.8 + 0.2 * k, 0.8 + 0.2 * k); c.globalAlpha = k;
+  txt(c, 'PARTE 2', 0, -120, 170, '#ffd23a'); txt(c, 'O CELULAR BOM DEMAIS', 0, 40, 76, '#fff');
+  txt(c, 'Segue pra ver o que acontece', 0, 170, 44, '#d8d2e6', 600, 'Inter');
+  c.restore();
+}
+window.render = t => {
+  const c = ctx; c.setTransform(1, 0, 0, 1, 0, 0);
+  let fi = 0; L.frases.forEach((f, i) => { if (t >= f.a - 0.08) fi = i; });
+  const F = L.frases[fi], l = Math.max(0, t - F.a + 0.08), dur = (L.frases[fi + 1] ? L.frases[fi + 1].a : L.duracao) - F.a;
+  c.save(); const z = 1 + 0.05 * Math.min(1, l / Math.max(1, dur)); c.translate(540, 960); c.scale(z, z); c.translate(-540, -960);
+  CENAS[fi](c, t, l, F); c.restore();
+  if (l < 0.12) { c.fillStyle = `rgba(255,255,255,${0.5 * (1 - l / 0.12)})`; c.fillRect(0, 0, 1080, 1920); }
+  interface_(c, t, fi);
+  const tFim = L.palavras[L.palavras.length - 1].b + 0.35;
+  if (t > tFim) cartelaFinal(c, t, tFim); else legenda(c, t);
+};
+// pré-visualização direta no navegador: parte01.html?t=12
+const q = new URLSearchParams(location.search);
+if (q.get('t') !== null) fetch('../../SERIE_01/PROJETO/parte01_linha_tempo.json').then(r => r.json()).then(d => { prepararVideo(d); render(+q.get('t')); });
+</script></body></html>

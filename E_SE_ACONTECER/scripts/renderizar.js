@@ -9,7 +9,7 @@ const FPS = +opt('fps', 30), WORKERS = +opt('workers', 4);
 const dados = JSON.parse(fs.readFileSync(dadosArq, 'utf8'));
 
 async function abrir(browser) {
-  const p = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
+  const p = await browser.newPage({ viewport: { width: +opt('largura', 1920), height: +opt('altura', 1080) }, deviceScaleFactor: 1 });
   p.on('pageerror', e => console.error('ERRO NA PÁGINA:', e.message));
   await p.goto('file://' + path.resolve(pagina));
   await p.evaluate(async d => { await document.fonts.ready; await Promise.all([...document.fonts].map(f => f.load())); window.prepararVideo(d); window.SEM_LEGENDA = d.semLegenda; }, { ...dados, semLegenda: args.includes('--sem-legenda') });
