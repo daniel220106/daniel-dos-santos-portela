@@ -29,7 +29,7 @@ frases = []
 for f in range(frase + 1):
     ws = [p for p in palavras if p['f'] == f]
     if ws: frases.append({'a': ws[0]['a'], 'b': ws[-1]['b']})
-dur = round(fim[-1] + 2.2, 2)
-json.dump({'palavras': palavras, 'blocos': blocos, 'frases': frases, 'duracao': dur, 'audio': f'SERIE_01/AUDIO/parte{N}_narracao.mp3'},
+dur = round(fim[-1] + 3.0, 2)
+json.dump({'palavras': palavras, 'blocos': blocos, 'frases': frases, 'duracao': dur, 'audio': f'SERIE_01/AUDIO/parte{N}_narracao_completa.mp3' if __import__('os').path.exists(f'{B}/AUDIO/parte{N}_narracao_completa.mp3') else f'SERIE_01/AUDIO/parte{N}_narracao.mp3'},
           open(f'{B}/PROJETO/parte{N}_linha_tempo.json', 'w'), ensure_ascii=False, indent=1)
 print(len(palavras), 'palavras', len(blocos), 'blocos', len(frases), 'frases', dur, 's')

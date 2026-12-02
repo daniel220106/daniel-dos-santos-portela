@@ -60,7 +60,7 @@ window.render = t => {
   if (l < 0.12) { c.fillStyle = `rgba(255,255,255,${0.5 * (1 - l / 0.12)})`; c.fillRect(0, 0, 1080, 1920); }
   interface_(c, t, fi);
   const tFim = L.palavras[L.palavras.length - 1].b + 0.35;
-  if (t > tFim) cartelaFinal(c, t, tFim); else legenda(c, t);
+  if (fi < 12) legenda(c, t);
 };
 // pré-visualização direta no navegador: parte01.html?t=12
 const q = new URLSearchParams(location.search);

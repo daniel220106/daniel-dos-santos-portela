@@ -67,8 +67,7 @@ for i in range(12): add(fx, ding(1760), f7['a'] + 0.08 + dur7 * (1 - (1 - i / 12
 add(fx, caixa_reg(), tp('vendeu') + 0.2, 0.5)
 add(fx, sobe(), F[9]['a'] + 0.9, 0.35); add(fx, caixa_reg(), F[9]['a'] + 2.2, 0.5)
 add(fx, pop_(), F[10]['a'] + 2.2, 0.5)
-fimfala = P[-1]['b'] + 0.35
-add(fx, whoosh(0.5), fimfala - 0.2, 0.5); add(fx, ding(1046), fimfala + 0.1, 0.5)
+for r in ['compra', 'escuta', 'comenta']: add(fx, pop_(), tp(r) - 0.12, 0.6)
 
 def salvar(arq, x):
     import wave

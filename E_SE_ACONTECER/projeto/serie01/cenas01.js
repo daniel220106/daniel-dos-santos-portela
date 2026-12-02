@@ -182,6 +182,25 @@ const CENAS = [
     radial(c, '#c2414e', '#4a1520');
     c.save(); c.translate(540, 1150); c.scale(2.7, 2.7); c.rotate(Math.sin(t * 1.5) * 0.03); cabecaBoneco(c, ELENCO.cida, { expr: 'convencido', olhar: [-0.6, 0] }); c.restore();
   },
+  // 12: enquete final, quem comenta escolhe a Parte 2
+  (c, t, l, F) => {
+    radial(c, '#3a2f6b', '#120d24'); raios(c, t, 'rgba(255,255,255,0.05)');
+    txt(c, 'O QUE O CAIO FAZ?', 540, 330, 104, '#ffd23a');
+    const op = (n, y, cor, titulo, quem, expr, pose, k, dest) => {
+      c.save(); c.translate(540, y); c.scale(k * (dest ? 1.04 : 1), k * (dest ? 1.04 : 1));
+      caixa(c, -470, -270, 940, 540, cor, 40, dest ? 12 : 8);
+      c.fillStyle = '#120d18'; c.beginPath(); c.arc(-370, -170, 70, 0, 7); c.fill(); txt(c, n, -370, -164, 100, '#fff');
+      txt(c, titulo[0], -60, -40, 78, '#fff'); txt(c, titulo[1], -60, 50, 78, '#fff');
+      boneco(c, 320, 255, 0.8, quem);
+      c.restore();
+    };
+    const t1 = palavraT(F, 'compra'), t2 = palavraT(F, 'escuta'), tc = palavraT(F, 'comenta');
+    const k1 = t1 !== null ? pop((t - t1 + 0.15) / 0.35) : 1, k2 = t2 !== null ? pop((t - t2 + 0.15) / 0.35) : 1;
+    const d1 = t1 !== null && t > t1 && (t2 === null || t < t2), d2 = t2 !== null && t > t2 && (tc === null || t < tc);
+    if (k1 > 0) op('1', 760, '#1d9a5b', ['COMPRA O', 'CELULAR'], { quem: 'caio', expr: 'feliz', pose: 'celular', telaCelular: '#6b7bd6' }, 0, 0, k1, d1);
+    if (k2 > 0) op('2', 1360, '#c2414e', ['ESCUTA A', 'DONA CIDA'], { quem: 'cida', expr: 'convencido', pose: 'bracos_cruzados' }, 0, 0, k2, d2);
+    if (tc !== null && t > tc - 0.1) { const k = pop((t - tc + 0.1) / 0.35); c.save(); c.translate(540, 1760); c.scale(k, k); caixa(c, -430, -75, 860, 150, '#ffd23a', 75, 8); txt(c, 'COMENTA 1 OU 2', 0, 6, 72, '#120d18'); c.restore(); }
+  },
 ];
 
 function palavraT(F, raiz) { const p = F.palavras.find(w => w.t.toLowerCase().startsWith(raiz)); return p ? p.a : null; }
