@@ -1,0 +1,50 @@
+[
+ {
+  "personagem": "narra",
+  "texto": "Esse é o Caio. Ele tem dezessete anos e um celular com a tela trincada.",
+  "ouvido": "Esse é o Caio, ele tem 17 anos e um celular com a tela trincada.",
+  "semelhanca": 0.933
+ },
+ {
+  "personagem": "narra",
+  "texto": "Mas ontem ele descobriu um negócio no Marketplace que mudou tudo.",
+  "ouvido": "mas ontem ele descobriu um negócio no Marketplace que mudou tudo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrb",
+  "texto": "Esse é o Caio. Ele tem dezessete anos e um celular com a tela trincada.",
+  "ouvido": "Esse é o Caio, ele tem 17 anos e um celular com a tela trincada.",
+  "semelhanca": 0.933
+ },
+ {
+  "personagem": "narrb",
+  "texto": "Mas ontem ele descobriu um negócio no Marketplace que mudou tudo.",
+  "ouvido": "Mas ontem ele descobriu um negócio no Marketplace e que mudou tudo.",
+  "semelhanca": 0.957
+ },
+ {
+  "personagem": "narrc",
+  "texto": "Esse é o Caio. Ele tem dezessete anos e um celular com a tela trincada.",
+  "ouvido": "Esse é o Caio, ele tem 17 anos e um celular com a tela trincada.",
+  "semelhanca": 0.933
+ },
+ {
+  "personagem": "narrc",
+  "texto": "Mas ontem ele descobriu um negócio no Marketplace que mudou tudo.",
+  "ouvido": "Mas ontem ele descobriu um negócio no Marketplace, que mudou tudo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrd",
+  "texto": "Esse é o Caio. Ele tem dezessete anos e um celular com a tela trincada.",
+  "ouvido": "Esse é o Caio. Ele tem 17 anos e um celular com a tela trincada.",
+  "semelhanca": 0.933
+ },
+ {
+  "personagem": "narrd",
+  "texto": "Mas ontem ele descobriu um negócio no Marketplace que mudou tudo.",
+  "ouvido": "Mas ontem ele descobriu um negócio no Marketplace que mudou tudo.",
+  "semelhanca": 1.0
+ }
+]

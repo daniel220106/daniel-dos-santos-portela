@@ -1,0 +1,32 @@
+# SÉRIE 1 · "O Caio do Marketplace" · Parte 1 (rascunho para aprovação)
+# Vertical 1080x1920, ~75 s. Narrador em 3ª pessoa, legenda palavra por palavra.
+# Simulação fictícia: personagens, valores e conversas inventados.
+
+[cena: rua colorida da Zona Norte, de dia. Caio acenando, celular trincado na mão]
+NARRADOR: Esse é o Caio. Ele tem dezessete anos, cem reais guardados e um celular com a tela trincada.
+[cena: quarto do Caio, à noite, rolando o Marketplace]
+NARRADOR: Uma noite, rolando o Marketplace, ele viu uma bicicleta por oitenta reais. Com o pneu furado.
+CAIO: Oitenta? Pneu furado custa quinze pra arrumar.
+NARRADOR: E aí ele teve uma ideia.
+[cena: Vó Cida na porta, braços cruzados]
+VO_CIDA: Caio, você vai gastar seu dinheiro numa bicicleta quebrada?
+CAIO: Vou, vó. E vou vender ela por duzentos.
+VO_CIDA: Duzentos? Nem nova ela vale isso.
+[cena: Caio pedalando de volta com a bicicleta, Dudu na calçada]
+DUDU: Ô Caio, isso aí é sucata.
+CAIO: Hoje é sucata. Amanhã é lucro.
+[cena: oficina improvisada na garagem; Caio troca o pneu, lava, a Vó Cida espia]
+NARRADOR: Ele gastou quinze no pneu, cinco num sabão e uma tarde inteira limpando.
+[cena: celular com anúncio: "Bike revisada · R$ 220"]
+NARRADOR: Tirou uma foto bonita, no sol. E anunciou por duzentos e vinte.
+[cena: notificações caindo no celular]
+NARRADOR: Em vinte minutos, chegaram doze mensagens.
+CAIO: Doze?
+[cena: comprador na porta entregando o dinheiro; Vó Cida de boca aberta]
+NARRADOR: Vendeu no mesmo dia. Por duzentos reais.
+NARRADOR: Cem reais viraram duzentos. Em um dia.
+VO_CIDA: Tá. Mas isso foi sorte.
+[cena: Caio olhando o celular, nova notificação com um iPhone barato demais]
+NARRADOR: Só que, no dia seguinte, ele achou um celular por um preço bom demais pra ser verdade.
+NARRADOR: E dessa vez, a Vó Cida tinha razão de desconfiar.
+[cartela: PARTE 2 · segue o Caio]

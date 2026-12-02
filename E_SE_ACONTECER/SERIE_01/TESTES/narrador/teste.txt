@@ -1,0 +1,13 @@
+# teste de narrador da série
+NARRA: Esse é o Caio. Ele tem dezessete anos e um celular com a tela trincada.
+NARRA: Mas ontem ele descobriu um negócio no Marketplace que mudou tudo.
+[pausa 1.2]
+NARRB: Esse é o Caio. Ele tem dezessete anos e um celular com a tela trincada.
+NARRB: Mas ontem ele descobriu um negócio no Marketplace que mudou tudo.
+[pausa 1.2]
+NARRC: Esse é o Caio. Ele tem dezessete anos e um celular com a tela trincada.
+NARRC: Mas ontem ele descobriu um negócio no Marketplace que mudou tudo.
+[pausa 1.2]
+NARRD: Esse é o Caio. Ele tem dezessete anos e um celular com a tela trincada.
+NARRD: Mas ontem ele descobriu um negócio no Marketplace que mudou tudo.
+[pausa 1.2]
