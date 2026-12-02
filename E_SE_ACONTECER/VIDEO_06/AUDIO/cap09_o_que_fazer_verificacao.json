@@ -1,0 +1,122 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Dia vinte e sete. Três bilhões, trezentos e cinquenta e cinco milhões.",
+  "ouvido": "DIA 27 3.355.000.000",
+  "semelhanca": 0.222
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Naquela noite, o Juninho saiu sem os seguranças pela primeira vez. De moto. Com o capacete velho.",
+  "ouvido": "Naquela noite, o Juninho saiu sem os seguranças pela primeira vez, de moto, com o capacete  velho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Tavinho.",
+  "ouvido": "Tavinho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Olha só. O bilionário lembrou o caminho.",
+  "ouvido": "Olha só, o bilionário lembrou o caminho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Eu fui um idiota.",
+  "ouvido": "Eu fui um idiota.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Foi.",
+  "ouvido": "Foi.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "A hamburgueria. Ainda tá de pé?",
+  "ouvido": "A hamburgueria ainda tá de pé?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Juninho, eu não quero o seu dinheiro. Eu queria o meu amigo.",
+  "ouvido": "Juninho, eu não quero o seu dinheiro, eu queria o meu amigo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Então você fica com o amigo. E a hamburgueria vem de brinde.",
+  "ouvido": "Então você fica com um amigo e a hamburgueria vem de brinde.",
+  "semelhanca": 0.9166666666666666
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Com o meu nome na placa?",
+  "ouvido": "com o meu nome na placa?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Com o seu nome na placa.",
+  "ouvido": "com o seu nome na placa.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No dia vinte e oito, ele recebeu seis bilhões e setecentos milhões de reais. E fez uma reunião diferente, na cozinha de casa.",
+  "ouvido": "No dia 28, ele recebeu 6 bilhões e 700 milhões de reais e fez uma reunião diferente na cozinha  de casa.",
+  "semelhanca": 0.818
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "O posto de saúde do bairro tá sem pediatra faz um ano.",
+  "ouvido": "O posto de saúde do bairro está sem pediatra faz um ano.",
+  "semelhanca": 0.9166666666666666
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Então a gente começa por ele.",
+  "ouvido": "Então, a gente começa por ele.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "E a escola da esquina, que alaga toda vez que chove.",
+  "ouvido": "e a escola da esquina, que alaga toda vez que chove.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "E a quadra. A quadra não tem nem rede.",
+  "ouvido": "E a quadra?  A quadra não tem nem rede.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Seu Moacir, quanto custa arrumar um bairro inteiro?",
+  "ouvido": "Seu Moacir, quanto custa arrumar um bairro inteiro?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "moacir",
+  "texto": "Senhor Juninho, com o que o senhor ganhou só hoje, dá pra arrumar muitos bairros.",
+  "ouvido": "Senhor Juninho, com o que o senhor ganhou só hoje, dá pra arrumar muitos bairros.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Doar muito dinheiro também exige cuidado, projetos sérios, prestação de contas e gente que entende do assunto. Senão, o dinheiro se perde no caminho.",
+  "ouvido": "Doar muito dinheiro também exige cuidado, projetos sérios, prestação de contas e gente que entende do assunto.  Senão, o dinheiro se perde no caminho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Mas, no fim do dia vinte e oito, chegou uma mensagem diferente.",
+  "ouvido": "Mas, no fim do dia 28, chegou uma mensagem diferente.",
+  "semelhanca": 0.818
+ }
+]
