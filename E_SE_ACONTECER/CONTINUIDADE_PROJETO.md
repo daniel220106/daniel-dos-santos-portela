@@ -1,14 +1,15 @@
 # CONTINUIDADE DO PROJETO: E SE ACONTECER?
 
-Atualizado em 01/12/2026, no fim da sessão `session_0176vtWdHsDHoiEjZ5iFUeLW`.
+Atualizado em 02/12/2026, no fim da sessão `session_0176vtWdHsDHoiEjZ5iFUeLW`.
 Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel220106/daniel-dos-santos-portela`.
 **Leia este arquivo e o `CLAUDE.md` antes de fazer qualquer coisa.**
 
-> **ATUALIZAÇÃO (01/12, ~20h UTC): VÍDEO 6 EM PRODUÇÃO: "E se o seu salário DOBRASSE todo dia?"** (formato novo aprovado pelo usuário).
-> - Elenco novo de cabeça redonda (aprovado: "Amei tudo os personagens"): Juninho, Dona Lurdes, Tavinho, Seu Moacir. Desenho em `projeto/video06/bonecos.js`; o motor usa `atores06.js`. Folha: `VIDEO_06/PERSONAGENS/`.
-> - Roteiro: `VIDEO_06/ROTEIRO/` (12 capítulos, ~15:30); contas e fontes em `FATOS_CONFERIDOS.md`. Vozes novas (CML-TTS) em `VIDEO_06/PROJETO/elenco_video06.json`.
-> - Rodando: `scripts/vozes_video06.sh` (log `logs/vozes_video06.log`) e, encadeado, `scripts/video06_final.sh` (linha do tempo → render → som → exportação → legenda/descrição → auditoria; log `logs/video06_final.log`). Se o container reiniciar: rode de novo os dois (as vozes pulam o que já tem).
-> - Depois: revisar a auditoria, folha de quadros final, CONTINUIDADE e entregar 720p + thumbnail + SRT + descrição. Título: "E se o seu salário DOBRASSE todo dia?" (thumb "R$ 26 BILHÕES").
+> **ATUALIZAÇÃO (02/12, ~03h UTC): VÍDEO 6 PRONTO E AUDITADO ("E se o seu salário DOBRASSE todo dia?", 15:04). Não publicado.**
+> - Arquivos: `VIDEO_06/EXPORTACAO/E_SE_ACONTECER_VIDEO_06_youtube_1080p.mp4` (668 MB, fora do Git) e `_720p.mp4` (58 MB, no Git); thumbnail `VIDEO_06/EXPORTACAO/thumbnail/` ("R$ 26 BILHÕES", Dia 1 → Dia 18 → Dia 30); SRT `VIDEO_06/LEGENDAS/video06_pt-BR.srt`; descrição `VIDEO_06/EXPORTACAO/video06_descricao_youtube.txt`.
+> - Elenco de cabeça redonda (aprovado: "Amei tudo os personagens"): Juninho, Dona Lurdes, Tavinho, Seu Moacir (+ vizinha, segurança, golpista, repórter). Desenho `projeto/video06/bonecos.js`, motor `atores06.js`, cenários `cenarios06.js`, direção `video06.js`.
+> - Pipeline: `scripts/vozes_video06.sh` → `scripts/video06_final.sh`. Correção: a chave de fala (K) ignora aspas. 1ª auditoria: 6 falas reais regravadas (`scripts/video06_regravar.sh`); remix/exportação/auditoria com `scripts/video06_reexportar.sh`.
+> - Auditoria final (`VIDEO_06/TESTES/auditoria_final/`): -14,2 LUFS, pico -1,3 dBFS, sincronia 0,013 s, sem erros de decodificação, precisão 91,4%. Os 34 alertas restantes são falsos: números em dígitos, "Apaga"→"A paga", "Foi" (com contexto o Whisper ouve "Foi"), "cortada?" de "Reunião…" e "A hamburgueria…" (ouvidas inteiras). 238 quadros revistos.
+> - Escolha das vozes foi por tom (f0) e Whisper, sem ouvir: perguntar ao usuário se alguma não combina.
 
 > **ATUALIZAÇÃO (01/12, ~08h UTC): VÍDEO 4 LONGO PRONTO E AUDITADO ("E se a internet acabasse", 15:28).**
 > - `VIDEO_04/EXPORTACAO/E_SE_ACONTECER_VIDEO_04_youtube_1080p.mp4` (fora do Git) e `_720p.mp4` (47 MB, no Git); thumbnail em `VIDEO_04/EXPORTACAO/thumbnail/`; SRT `VIDEO_04/LEGENDAS/video04_pt-BR.srt`; descrição `VIDEO_04/EXPORTACAO/video04_descricao_youtube.txt`.

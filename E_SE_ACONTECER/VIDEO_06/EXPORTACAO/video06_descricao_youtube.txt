@@ -16,7 +16,7 @@ CAPÍTULOS
 9:34 Dia 24: Bilionário
 10:55 Dia 27: O que fazer com tudo isso
 12:06 Dia 29: A escolha
-13:54 Dia 31: encerramento
+13:54 Dia 31: O dia seguinte
 
 As contas do vídeo: o ganho do dia N é 50 × 2^(N−1). No dia 20, R$ 26.214.400. No dia 30, R$ 26.843.545.600 (total acumulado: R$ 53.687.091.150). No dia 39, mais de R$ 13 trilhões em um só dia, acima do PIB do Brasil de 2024 inteiro (R$ 11,7 trilhões, segundo o IBGE).
 

@@ -2,27 +2,26 @@
 
 - Arquivo: `VIDEO_06/EXPORTACAO/E_SE_ACONTECER_VIDEO_06_youtube_1080p.mp4`
 - Duração: 904.57 s · sincronia A/V: 0.013 s
-- Volume: -14.2 LUFS · pico -1.2 dBFS
+- Volume: -14.2 LUFS · pico -1.3 dBFS
 - Decodificação integral: sem erros
-- Falas: 238 · precisão média no áudio final: 91.2%
+- Falas: 238 · precisão média no áudio final: 91.4%
 - Legenda: 286 blocos
-- Tom médio por personagem (Hz): {'tavinho': 121, 'lurdes': 176, 'juninho': 135, 'moacir': 96, 'narrador': 160, 'vizinha': 209, 'golpista': 110, 'seguranca': 102, 'reporter': 205}
+- Tom médio por personagem (Hz): {'tavinho': 122, 'lurdes': 176, 'juninho': 135, 'moacir': 96, 'narrador': 160, 'vizinha': 209, 'golpista': 110, 'seguranca': 102, 'reporter': 205}
 
-## Problemas (36)
+## Problemas (34)
 - [fala] 5.47 s: juninho: "Mãe, são cinquenta e três bilhões de reais." → ouvido "Mãe, são 53 bilhões de reais." (71%)
-- [fala] 8.03 s: tavinho: "E amanhã seriam cento e sete!" → ouvido "E amanhã seriam 17h" (60%)
+- [fala] 8.03 s: tavinho: "E amanhã seriam cento e sete!" → ouvido "E amanhã seriam 107" (60%)
 - [fala] 92.18 s: juninho: "Cinquenta reais. Remetente, Dia um." → ouvido "R$ 50,00.  Remetente dia 1." (73%)
-- [fala] 110.81 s: narrador: "No segundo dia, caíram cem reais. No terceiro, duzentos." → ouvido "No segundo dia, caíram R$ 100,00. No terceiro, R$ 200,00." (57%)
-- [fala] 116.14 s: tavinho: "Duzentos?" → ouvido "200" (0%)
+- [fala] 116.14 s: tavinho: "Duzentos?" → ouvido "200." (0%)
 - [fala] 117.09 s: juninho: "Duzentos. Certinho." → ouvido "200, certinho." (50%)
-- [fala] 131.04 s: narrador: "Dia quatro, quatrocentos reais. Dia cinco, oitocentos." → ouvido "Dia 4, 400 reais.  Dia 5, 800." (71%)
-- [fala] 134.81 s: lurdes: "Oitocentos reais? De onde, Juninho?" → ouvido "800 reais de 1 de junho." (36%)
+- [fala] 131.04 s: narrador: "Dia quatro, quatrocentos reais. Dia cinco, oitocentos." → ouvido "Dia 4, R$ 400.  Dia 5, R$ 800." (53%)
 - [fala] 146.09 s: narrador: "No dia seis, mil e seiscentos. No dia sete, três mil e duzentos." → ouvido "no dia 6.600, no dia 7.3200." (38%)
 - [fala] 157.41 s: tavinho: "Dia oito, seis mil e quatrocentos. Dia nove, doze mil e oitocentos. Dia dez, vinte e cinco mil e seiscentos." → ouvido "Dia 8, 6.400  Dia 9, 12.800  Dia 10, 25.600" (31%)
 - [fala] 167.46 s: juninho: "Vinte e cinco mil num dia só?" → ouvido "25 mil num dia só?" (67%)
 - [fala] 169.24 s: tavinho: "Calma, que piora. Dia vinte, vinte e seis milhões." → ouvido "Calma que piora, dia 20, 26 milhões." (62%)
 - [fala] 211.47 s: narrador: "Dia dez. Vinte e cinco mil e seiscentos reais." → ouvido "dia 10, 25 mil e 600 reais." (50%)
-- [fala] 258.93 s: narrador: "Foi o banco." → ouvido "Feio Banco." (40%)
+- [fala] 239.2 s: narrador: "No dia onze, ele recebeu cinquenta e um mil reais. No dia doze, mais de cem mil." → ouvido "No dia 11, ele recebeu R$50.000 e R$1.000, no dia 12 mais de R$100.000." (65%)
+- [fala] 258.93 s: narrador: "Foi o banco." → ouvido "Feio Banco" (40%)
 - [fala] 335.54 s: narrador: "E, no dia catorze, caíram mais quatrocentos e nove mil reais." → ouvido "e, no dia 14, caíram mais 409 mil reais." (70%)
 - [fala] 348.76 s: narrador: "Dia quinze. Oitocentos e dezenove mil reais." → ouvido "Dia 15. 819 mil reais." (67%)
 - [fala] 367.52 s: juninho: "Apaga!" → ouvido "A paga." (0%)
@@ -30,18 +29,17 @@
 - [fala] 429.61 s: narrador: "No dia dezessete, o Juninho recebeu três milhões e duzentos mil reais. E ainda não sabia o que fazer com eles." → ouvido "No dia 17, o Juninho recebeu R$ 3.200.000 e ainda não sabia o que fazer com eles." (70%)
 - [fala] 448.84 s: lurdes: "Tá parecendo cantor de casamento." → ouvido "está parecendo o cantor de casamento." (73%)
 - [cortada?] 465.08 s: tavinho: "Reunião? Você? Com quem?" termina com energia alta
-- [fala] 488.98 s: narrador: "Dia vinte. Vinte e seis milhões de reais. Em um dia." → ouvido "Dia 20, 26 milhões de reais, em um dia." (70%)
+- [fala] 488.98 s: narrador: "Dia vinte. Vinte e seis milhões de reais. Em um dia." → ouvido "Dia 20, 26 milhões de reais em um dia." (70%)
 - [fala] 583.04 s: narrador: "Dia vinte e cinco, oitocentos e trinta e oito milhões. Somando tudo, o Juninho passou de um bilhão e seiscentos milhões." → ouvido "Dia 25, 838 milhões.  Somando tudo, o Juninho passou de 1 bilhão e 600 milhões." (67%)
 - [fala] 643.44 s: narrador: "Dia vinte e seis. Um bilhão, seiscentos e setenta e sete milhões de reais. Em um dia." → ouvido "Dia 26, R$ 1.677.000.000 em um dia." (37%)
 - [fala] 660.29 s: narrador: "Dia vinte e sete. Três bilhões, trezentos e cinquenta e cinco milhões." → ouvido "Dia 27, 3.355.000.000" (11%)
-- [voz_trocada?] 671.04 s: juninho com tom 89 Hz (o dele é ~135 Hz): "Tavinho."
 - [fala] 675.98 s: tavinho: "Foi." → ouvido "Fui." (0%)
-- [fala] 676.65 s: juninho: "A hamburgueria. Ainda tá de pé?" → ouvido "Fogueria, ainda tá de pé?" (73%)
-- [fala] 740.11 s: narrador: "Dia vinte e nove. Treze bilhões e quatrocentos milhões de reais." → ouvido "Dia 29, leis de bilhões e 400 milhões de reais." (57%)
+- [cortada?] 676.65 s: juninho: "A hamburgueria. Ainda tá de pé?" termina com energia alta
+- [fala] 740.11 s: narrador: "Dia vinte e nove. Treze bilhões e quatrocentos milhões de reais." → ouvido "Dia 29. Leise bilhões e 400 milhões de reais." (60%)
 - [fala] 754.62 s: narrador: "Em dois mil e vinte e quatro, tudo o que o Brasil produziu, o PIB, somou cerca de onze trilhões e setecentos bilhões de reais. No dia trinta e nove, o Juninho receberia mais de treze trilhões." → ouvido "Em 2024, tudo o que o Brasil produziu, o PIB, somou cerca de 11 trilhões e 700 bilhões de reais.  No dia 39, o Juninho receberia mais de 13 trilhões." (75%)
 - [fala] 788.71 s: narrador: "Dia trinta. Vinte e seis bilhões e oitocentos milhões de reais. Somando os trinta dias, mais de cinquenta e três bilhões." → ouvido "Dia 30. 26 bilhões e 800 milhões de reais, somando os 30 dias mais de 53 bilhões." (74%)
 - [fala] 795.9 s: narrador: "Onze e cinquenta da noite. Faltavam dez minutos." → ouvido "11h50 da noite, faltavam 10 minutos." (57%)
 - [fala] 803.55 s: juninho: "Mãe, são cinquenta e três bilhões de reais." → ouvido "Mãe, são 53 bilhões de reais." (71%)
-- [fala] 806.12 s: tavinho: "E amanhã seriam cento e sete!" → ouvido "E amanhã seriam 17h" (60%)
+- [fala] 806.12 s: tavinho: "E amanhã seriam cento e sete!" → ouvido "E amanhã seriam 107" (60%)
 - [fala] 841.85 s: juninho: "Mãe, a gente tem cinquenta e três bilhões." → ouvido "Mãe, a gente tem 53 bilhões." (71%)
 - [legenda] 889.55 s: bloco 285 rápido demais (0.74s): 'para ninguém.'

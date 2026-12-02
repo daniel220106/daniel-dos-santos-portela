@@ -61,7 +61,7 @@ print('legenda:', i, 'blocos')
 caps = ['0:00 Dia 30, 23:50: a escolha']
 for b in L['blocos']:
     if b['tipo'] == 'cartela': caps.append(f"{ts(b['a'], False)} {b['dia'].title()}: {nome_cap(b['titulo'])}")
-enc = next(b for b in L['blocos'] if b['tipo'] == 'cap' and b['cap'] == 11); caps.append(f"{ts(enc['a'], False)} Dia 31: encerramento")
+enc = next(b for b in L['blocos'] if b['tipo'] == 'cap' and b['cap'] == 11); caps.append(f"{ts(enc['a'], False)} Dia 31: O dia seguinte")
 desc = f"""E se o seu salário DOBRASSE todo dia?
 
 Cinquenta reais no primeiro dia. Cem no segundo. Duzentos no terceiro. Parece pouco, até a conta chegar ao dia 30. Acompanhe o Juninho, entregador da Zona Leste de São Paulo, a Dona Lurdes, o Tavinho e o Seu Moacir, gerente do banco, em 30 dias em que o dinheiro cresce rápido demais, e uma escolha no fim que pode abalar o país inteiro.
