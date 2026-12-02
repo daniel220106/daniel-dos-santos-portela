@@ -54,7 +54,7 @@ DIR[0] = q => {
     [LK(q, 'Faltam dez minutos'), tom(1.0, 960, 540, (c, T, t0) => celular06(c, T, t0, { tipo: 'botoes', fundo: ['#14141c', '#0b0b10'] }), 0.02, 0.6)],
     [LK(q, 'Trinta dias antes'), tom(1.0, 960, 540, (c, T) => rua06(c, T, {}), 0.015)],
     [LK(q, 'Esta é uma simulação'), tom(1.0, 960, 540, (c, T, t0) => graficoExp06(c, T, t0), 0.005, 0.4)],
-    [LK(q, 'E se, a partir de hoje'), tom(1.0, 960, 540, (c, T) => { fundoCor6(c, T, '#2fb36b', '#1d6b42'); boneco(c, 960, 1020, 1.05, { quem: 'juninho', expr: 'choque', pose: 'celular', boca: 0.3 }); chuvaDinheiro06(c, T, 20); }, 0.02)],
+    [LK(q, 'Foi exatamente'), tom(1.0, 960, 540, (c, T) => { fundoCor6(c, T, '#2fb36b', '#1d6b42'); boneco(c, 960, 1020, 1.05, { quem: 'juninho', expr: 'choque', pose: 'celular', boca: 0.3 }); chuvaDinheiro06(c, T, 20); }, 0.02)],
     [LK(q, 'Cinquenta reais no primeiro'), tom(1.0, 960, 540, (c, T, t0) => celular06(c, T, t0, { tipo: 'deposito', valor: 50, rem: 'Dia um' }), 0.01)],
     [LK(q, 'Parece pouco'), tom(1.0, 960, 540, (c, T, t0) => celular06(c, T, t0, { tipo: 'saldo', saldo: 53687091150, fundo: ['#ffd54a', '#f2a321'] }), 0.02)],
     [LK(q, 'E ainda vai ter'), tom(1.4, 900, 420, (c, T) => desenhaPalco(c, T, E), 0.02)],
@@ -72,11 +72,11 @@ DIR[1] = q => {
     [LK(q, 'Foi aí que o celular'), tomadaPalco(C2, 'close', 'juninho')],
     [LK(q, '"A partir de hoje'), MSG('A partir de hoje,|o que você ganha por dia|vai dobrar.|Todo dia.|Durante 30 dias.')],
     ...cobertura(q, K(q, 'É golpe'), K(q, 'Ainda. Golpe bom'), C2, { abre: false }),
-    [LK(q, 'Naquele dia'), tom(1.0, 960, 540, (c, T) => rua06(c, T, { noite: 1 }), 0.02)],
+    [LK(q, 'Dia um.'), tom(1.0, 960, 540, (c, T) => rua06(c, T, { noite: 1 }), 0.02)],
     [LK(q, 'Cinquenta reais. Remetente'), DEP(50, 'Dia um')],
     [LK(q, 'Cinquenta conto'), ver(1.0, 960, 540, R)],
     ...cobertura(q, K(q, 'Mas o aplicativo'), K(q, 'Juninho, ninguém dobra'), R, { abre: false }),
-    [LK(q, 'No segundo dia'), DEP(200, 'Dia três')],
+    [LK(q, 'Dia dois'), DEP(200, 'Dia três')],
     ...cobertura(q, K(q, 'Tavinho. Caiu'), q.n - 1, R),
   ];
 };
@@ -141,9 +141,11 @@ DIR[5] = q => {
   const C = COZ({ lurdes: { x: 620, dir: 1, repouso: 'bravo' }, juninho: { x: 1060, dir: -1, ...J_MOL, pose: 'celular', telaCelular: '#ffcc4d' } }, { maquina: 1 });
   return [
     [q.a, DEP(819200, 'Dia quinze')],
+    [LK(q, 'Mas o Juninho não contava'), tomadaPalco(R, 'close', 'tavinho')],
     [LK(q, 'E foi nesse dia'), CEL({ tipo: 'video', views: 100000, fundo: ['#8d6ac9', '#6b4fa8'] })],
     [LK(q, 'Tavinho, apaga'), ver(1.0, 960, 540, R)],
     ...cobertura(q, K(q, 'Já tem cinquenta'), K(q, 'Cem mil'), R, { abre: false }),
+    [LK(q, 'Pronto. O segredo'), CEL({ tipo: 'video', views: 1000000, fundo: ['#8d6ac9', '#6b4fa8'] })],
     [LK(q, 'Em poucas horas'), tom(1.0, 960, 540, (c, T) => rua06(c, T, { gente: 1 }), 0.02)],
     [LK(q, 'Juninho, meu querido'), ver(1.0, 960, 540, V)],
     ...cobertura(q, K(q, 'A senhora mudou'), K(q, 'Mas a fralda'), V, { abre: false }),

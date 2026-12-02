@@ -12,6 +12,7 @@ JUNINHO: "A partir de hoje, o que você ganha por dia vai dobrar. Todo dia. Dura
 LURDES: É golpe. Apaga isso.
 JUNINHO: Não tem link, mãe. Não pede nada.
 LURDES: Ainda. Golpe bom não pede nada no primeiro dia.
+NARRADOR: Dia um.
 NARRADOR: Naquele dia, o Juninho fez as entregas de sempre. E, às onze da noite, caíram cinquenta reais a mais na conta dele.
 JUNINHO: Cinquenta reais. Remetente: "Dia um".
 TAVINHO: Cinquenta conto? Isso aí é o que você tira num dia ruim.
@@ -19,7 +20,7 @@ JUNINHO: Mas o aplicativo já tinha me pagado. Esse veio a mais.
 TAVINHO: Então tá. Amanhã vem cem e depois de amanhã vem duzentos.
 JUNINHO: Foi o que a mensagem disse.
 TAVINHO: Juninho, ninguém dobra o salário de ninguém. Nem uma vez.
-NARRADOR: No segundo dia, caíram cem reais. No terceiro, duzentos.
+NARRADOR: Dia dois: cem reais. Dia três: duzentos.
 JUNINHO: Tavinho. Caiu.
 TAVINHO: Duzentos?
 JUNINHO: Duzentos. Certinho.

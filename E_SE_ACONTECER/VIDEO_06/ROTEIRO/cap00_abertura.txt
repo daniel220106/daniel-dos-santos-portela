@@ -1,5 +1,7 @@
 # ABERTURA — DIA 30 · 23:50: A ESCOLHA. Gancho; paga no Cap. 10.
 [Sala escura. Juninho de terno, celular na mão. Na tela, dois botões.]
+NARRADOR: Você já imaginou se o seu salário dobrasse a cada dia?
+[pausa 0.6]
 TAVINHO: Juninho, aperta! Aperta logo!
 LURDES: Não aperta nada, menino!
 JUNINHO: Mãe, são cinquenta e três bilhões de reais.
@@ -9,7 +11,7 @@ JUNINHO: Faltam dez minutos. E eu preciso escolher.
 [pausa 0.8]
 NARRADOR: Trinta dias antes, o Juninho ganhava cinquenta reais por dia.
 NARRADOR: Esta é uma simulação. Um cenário hipotético e fictício.
-NARRADOR: E se, a partir de hoje, o seu salário dobrasse todo dia?
+NARRADOR: Foi exatamente isso que aconteceu com ele.
 NARRADOR: Cinquenta reais no primeiro dia. Cem no segundo. Duzentos no terceiro.
 NARRADOR: Parece pouco. Mas em trinta dias, uma única pessoa vai ter nas mãos um dinheiro capaz de abalar um país inteiro.
 NARRADOR: E ainda vai ter que decidir se quer continuar.

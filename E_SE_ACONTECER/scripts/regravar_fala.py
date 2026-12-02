@@ -33,7 +33,7 @@ melhor = None
 for t in range(200, 200 + a.tentativas):
     torch.manual_seed(p.get('seed', 7) + 101 * t + k)
     w = aparar(m.generate(a.texto, language_id='pt', exaggeration=p.get('exaggeration', 0.5), cfg_weight=p.get('cfg', 0.4), temperature=p.get('temp', 0.75))[0].numpy(), m.sr)
-    aud = tratar(w, m.sr, tel, p.get('velocidade', 1.0)); dur = len(aud) / SR_OUT
+    aud = tratar(w, m.sr, tel, p.get('velocidade', 1.0), p.get('graves', 0)); dur = len(aud) / SR_OUT
     # confere duas vezes (beam diferente não existe no faster-whisper sem custo; usa o áudio final tratado)
     if limite < dur <= limite * a.encolher:  # acelera um pouco (sem mudar o tom) para caber
         aud = librosa.effects.time_stretch(aud, rate=dur / (limite - 0.02)); dur = len(aud) / SR_OUT

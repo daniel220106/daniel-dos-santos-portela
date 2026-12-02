@@ -56,13 +56,14 @@ def ler_roteiro(arq):
     return itens
 
 
-def tratar(w, sr, telefone=False, tempo=1.0):
+def tratar(w, sr, telefone=False, tempo=1.0, graves=0):
     with tempfile.TemporaryDirectory() as td:
         sf.write(f'{td}/a.wav', w, sr)
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{td}/a.wav', '-af',
                         ('highpass=f=380,lowpass=f=3300,acompressor=threshold=-24dB:ratio=4:attack=5:release=80:makeup=3,aecho=0.8:0.5:6:0.12' if telefone else
                          'highpass=f=75,lowpass=f=11500,deesser=i=0.3,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2')
-                        + (f',atempo={tempo:.3f}' if abs(tempo - 1) > 0.001 else ''),  # acelera sem mudar o tom
+                        + (f',atempo={tempo:.3f}' if abs(tempo - 1) > 0.001 else '')  # acelera sem mudar o tom
+                        + (f',bass=g={graves}:f=110' if graves else ''),  # reforço de graves (narrador de voz grossa)
                         '-ar', str(SR_OUT), '-ac', '1', f'{td}/b.wav'], check=True)
         y, _ = sf.read(f'{td}/b.wav', dtype='float32')
     rms = librosa.feature.rms(y=y, frame_length=2048, hop_length=512)[0]
@@ -148,7 +149,7 @@ def main():
         print(f"[{k+1}/{len(itens)}] {it['personagem']:9} {sem:5.0%} cps={cps:4.1f}  {texto}  ->  {ouvido.strip()}", flush=True)
         log.append({'personagem': it['personagem'], 'texto': texto, 'ouvido': ouvido.strip(), 'semelhanca': round(sem, 3)})
         tempo = 1.0 if it['personagem'] in piper else p.get('velocidade', 1.0)  # Piper já sai na velocidade certa
-        aud = tratar(w, sr, tel, tempo)
+        aud = tratar(w, sr, tel, tempo, p.get('graves', 0))
         np.savez(arq_cache, audio=aud, ouvido=ouvido.strip(), sem=sem)
         falas.append({**it, 'texto': texto, 'audio': aud})
 

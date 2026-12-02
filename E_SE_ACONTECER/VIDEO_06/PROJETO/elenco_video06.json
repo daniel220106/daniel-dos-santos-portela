@@ -1,9 +1,13 @@
 {
  "narrador": {
-  "motor": "piper",
-  "voz": "../VOZES/piper/pt_BR-faber-medium.onnx",
-  "velocidade": 1.2,
-  "pan": 0.0
+  "voz": "../VOZES/referencias/ref_8655.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.45,
+  "temp": 0.7,
+  "pan": 0.0,
+  "seed": 403,
+  "velocidade": 1.22,
+  "graves": 3
  },
  "juninho": {
   "voz": "../VOZES/referencias/ref_2959.wav",

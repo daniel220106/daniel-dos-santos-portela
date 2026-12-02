@@ -46,3 +46,5 @@ VIDEO_06/AUDIO/cache_falas/
 VIDEO_06/EXPORTACAO/*1080p*
 VIDEO_06/TESTES/elenco/
 render/video06_*
+VIDEO_06/AUDIO/versao_anterior/*.wav
+VIDEO_06/EXPORTACAO/versao_anterior/*1080p*
