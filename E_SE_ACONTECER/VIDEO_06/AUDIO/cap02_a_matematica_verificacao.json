@@ -1,0 +1,140 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Dia quatro, quatrocentos reais. Dia cinco, oitocentos.",
+  "ouvido": "Dia 4, 400 reais.  Dia 5, 800.",
+  "semelhanca": 0.429
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Oitocentos reais? De onde, Juninho?",
+  "ouvido": "800 reais de onde juninho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Eu não sei, mãe. Mas paguei a sua conta de luz.",
+  "ouvido": "Eu não sei, mãe, mas paguei a sua conta de luz.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Pagou a atrasada também?",
+  "ouvido": "pagou a atrasada também.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "As duas.",
+  "ouvido": "as duas.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Hum. Continua sendo golpe. Mas é um golpe educado.",
+  "ouvido": "Hum, continua sendo golpe, mas é um golpe educado.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No dia seis, mil e seiscentos. No dia sete, três mil e duzentos.",
+  "ouvido": "No dia 6, 1.600 No dia 7, 3.200",
+  "semelhanca": 0.435
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Peraí. Peraí. Me dá esse guardanapo.",
+  "ouvido": "Peraí, peraí, me dá esse guardanapo.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Pra quê?",
+  "ouvido": "Pra quê?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Se dobra todo dia, eu quero ver onde isso termina.",
+  "ouvido": "se dobra todo dia, eu quero ver onde isso termina.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Dia oito, seis mil e quatrocentos. Dia nove, doze mil e oitocentos. Dia dez, vinte e cinco mil e seiscentos.",
+  "ouvido": "dia 8 6.400 dia 9 12.800 dia 10 25.600",
+  "semelhanca": 0.25
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Vinte e cinco mil num dia só?",
+  "ouvido": "25 mil num dia só?",
+  "semelhanca": 0.6666666666666666
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Calma, que piora. Dia vinte, vinte e seis milhões.",
+  "ouvido": "Calma que piora, dia 20, 26 milhões.",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Para de inventar, Tavinho.",
+  "ouvido": "para de inventar Tavinho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Eu não tô inventando. Eu tô multiplicando por dois.",
+  "ouvido": "Eu não tô inventando.  Eu tô multiplicando por 2.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "É assim que funciona um crescimento exponencial. No começo, parece que nada acontece.",
+  "ouvido": "É assim que funciona um crescimento exponencial.  No começo, parece que nada acontece.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Uma folha de papel tem só um décimo de milímetro de espessura. Dobrada ao meio, fica com o dobro.",
+  "ouvido": "Uma folha de papel tem só um décimo de milímetro de espessura.  Dobrada ao meio, fica com o dobro.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Se fosse possível dobrar a mesma folha quarenta e duas vezes, ela chegaria até a Lua.",
+  "ouvido": "Se fosse possível dobrar a mesma folha 42 vezes, ela chegaria até a lua.",
+  "semelhanca": 0.867
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Juninho. No dia trinta, você ganha vinte e seis bilhões.",
+  "ouvido": "Juninho, no dia 30, você ganha 26 bilhões",
+  "semelhanca": 0.7777777777777778
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Por mês?",
+  "ouvido": "por mês?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Por dia.",
+  "ouvido": "por dia.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Tavinho, isso não existe.",
+  "ouvido": "Tavinho?  Isso não existe.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Até semana passada, cinquenta reais caindo do nada também não existiam.",
+  "ouvido": "até semana passada. 50 reais caindo do nada também não existiam.",
+  "semelhanca": 0.9090909090909091
+ }
+]
