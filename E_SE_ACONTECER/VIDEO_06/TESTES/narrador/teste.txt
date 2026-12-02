@@ -1,0 +1,10 @@
+# teste do narrador
+NARRA: Você já imaginou se o seu salário dobrasse a cada dia?
+NARRA: Dia um. Cinquenta reais.
+[pausa 1.2]
+NARRB: Você já imaginou se o seu salário dobrasse a cada dia?
+NARRB: Dia um. Cinquenta reais.
+[pausa 1.2]
+NARRC: Você já imaginou se o seu salário dobrasse a cada dia?
+NARRC: Dia um. Cinquenta reais.
+[pausa 1.2]

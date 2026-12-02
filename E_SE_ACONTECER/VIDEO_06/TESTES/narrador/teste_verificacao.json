@@ -1,0 +1,38 @@
+[
+ {
+  "personagem": "narra",
+  "texto": "Você já imaginou se o seu salário dobrasse a cada dia?",
+  "ouvido": "Você já imaginou se o seu salário dobrasse a cada dia?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narra",
+  "texto": "Dia um. Cinquenta reais.",
+  "ouvido": "Dia 1, 50 reais.",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "narrb",
+  "texto": "Você já imaginou se o seu salário dobrasse a cada dia?",
+  "ouvido": "Você já imaginou se o seu salário dobrasse a cada dia?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrb",
+  "texto": "Dia um. Cinquenta reais.",
+  "ouvido": "Dia 1, 50 reais.",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "narrc",
+  "texto": "Você já imaginou se o seu salário dobrasse a cada dia?",
+  "ouvido": "Você já imaginou se o seu salário dobrasse a cada dia?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrc",
+  "texto": "Dia um. Cinquenta reais.",
+  "ouvido": "Dia 1. 50 reais.",
+  "semelhanca": 0.75
+ }
+]

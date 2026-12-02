@@ -1,0 +1,32 @@
+{
+ "narra": {
+  "voz": "../VOZES/referencias/ref_5417.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.45,
+  "temp": 0.7,
+  "pan": 0.0,
+  "seed": 401,
+  "velocidade": 1.05,
+  "ref": "5417"
+ },
+ "narrb": {
+  "voz": "../VOZES/referencias/ref_8655.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.45,
+  "temp": 0.7,
+  "pan": 0.0,
+  "seed": 403,
+  "velocidade": 1.05,
+  "ref": "8655"
+ },
+ "narrc": {
+  "voz": "../VOZES/referencias/ref_12710.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.45,
+  "temp": 0.7,
+  "pan": 0.0,
+  "seed": 405,
+  "velocidade": 1.05,
+  "ref": "12710"
+ }
+}
