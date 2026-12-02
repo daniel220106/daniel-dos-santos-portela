@@ -1,0 +1,110 @@
+[
+ {
+  "personagem": "narrador",
+  "texto": "Dia dez. Vinte e cinco mil e seiscentos reais.",
+  "ouvido": "Dia 10 25.600 reais",
+  "semelhanca": 0.286
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Somando tudo, o Juninho já tinha recebido mais de cinquenta mil reais em dez dias.",
+  "ouvido": "Somando tudo, o Juninho já tinha recebido mais de 50 mil reais em 10 dias.",
+  "semelhanca": 0.867
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Mãe, fecha o olho.",
+  "ouvido": "Mãe, fecha o olho.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Se for bicho, eu não quero.",
+  "ouvido": "Se for bicho, eu não quero.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Pode abrir.",
+  "ouvido": "Pode abrir.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Juninho! Uma máquina de costura industrial?",
+  "ouvido": "Juninho, uma máquina de costura industrial?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "A senhora vive dizendo que a sua faz barulho de trator.",
+  "ouvido": "A senhora vive dizendo que a sua faz barulho de trator.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "E faz! Ai, meu filho. Isso deve ter custado uma fortuna.",
+  "ouvido": "E faz, ai meu filho, isso deve ter custado uma fortuna.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Custou o dia de ontem.",
+  "ouvido": "custou o dia de ontem.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "E se esse dinheiro sumir amanhã?",
+  "ouvido": "E se esse dinheiro sumir amanhã?",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "juninho",
+  "texto": "Então a senhora fica com a máquina e eu volto pra moto.",
+  "ouvido": "Então a senhora fica com a máquina e eu volto pra moto.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "No dia onze, ele recebeu cinquenta e um mil reais. No dia doze, mais de cem mil.",
+  "ouvido": "No dia 11, ele recebeu 50 e 1 mil reais, no dia 12, mais de 100 mil.",
+  "semelhanca": 0.882
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Bora comemorar! Churrasco na laje, eu chamo a rua inteira.",
+  "ouvido": "Bora comemorar, churrasco na laje, eu chamo a rua inteira",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Não chama ninguém.",
+  "ouvido": "Não chama ninguém.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "tavinho",
+  "texto": "Por quê, Dona Lurdes?",
+  "ouvido": "Por que, Dona Lourdes?",
+  "semelhanca": 0.75
+ },
+ {
+  "personagem": "lurdes",
+  "texto": "Porque dinheiro que aparece rápido chama gente rápido também.",
+  "ouvido": "Porque dinheiro, que aparece rápido, chama gente rápido também.",
+  "semelhanca": 1.0
+ },
+ {
+  "personagem": "narrador",
+  "texto": "A Dona Lurdes tinha razão. Mas o primeiro a aparecer não foi um vizinho.",
+  "ouvido": "A dona Lourdes tinha razão, mas o primeiro a aparecer não foi um vizinho.",
+  "semelhanca": 0.929
+ },
+ {
+  "personagem": "narrador",
+  "texto": "Foi o banco.",
+  "ouvido": "Foi o banco.",
+  "semelhanca": 1.0
+ }
+]
