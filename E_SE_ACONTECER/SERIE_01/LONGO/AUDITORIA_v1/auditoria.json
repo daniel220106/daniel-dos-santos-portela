@@ -2,23 +2,18 @@
  "arquivo": "SERIE_01/LONGO/EXPORTACAO/E_SE_ACONTECER_SERIE_01_LONGO_v1_1080p.mp4",
  "problemas": [
   {
-   "tipo": "silencio",
-   "msg": "2.9s de silêncio",
-   "t": 662.89
-  },
-  {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 73 Hz (o dele é ~113 Hz): \"Daqui a trinta dias, ele vai estar parado na frent\"",
+   "msg": "narrador com tom 74 Hz (o dele é ~112 Hz): \"Daqui a trinta dias, ele vai estar parado na frent\"",
    "t": 6.45
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 71 Hz (o dele é ~113 Hz): \"Ele fez a conta: pneu, quinze reais. Sabão, cinco.\"",
+   "msg": "narrador com tom 71 Hz (o dele é ~112 Hz): \"Ele fez a conta: pneu, quinze reais. Sabão, cinco.\"",
    "t": 37.08
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Anunciou por duzentos e vinte. Em vinte minutos, doze mensagens.\" → ouvido \"Anunciou por 220. Em 20 minutos, 12 mensagens.\" (67%)",
+   "msg": "narrador: \"Anunciou por duzentos e vinte. Em vinte minutos, doze mensagens.\" → ouvido \"anunciou por 220. Em 20 minutos, 12 mensagens.\" (67%)",
    "t": 58.7
   },
   {
@@ -28,18 +23,13 @@
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 173 Hz (o dele é ~113 Hz): \"Dia dois. Com duzentos reais, ele achou um iPhone \"",
+   "msg": "narrador com tom 173 Hz (o dele é ~112 Hz): \"Dia dois. Com duzentos reais, ele achou um iPhone \"",
    "t": 79.32
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 261 Hz (o dele é ~113 Hz): \"Se você é tão bom de vender, vende isso aqui pra m\"",
+   "msg": "narrador com tom 263 Hz (o dele é ~112 Hz): \"Se você é tão bom de vender, vende isso aqui pra m\"",
    "t": 136.12
-  },
-  {
-   "tipo": "fala",
-   "msg": "narrador: \"O Caio perguntou pro ChatGPT. A resposta: uma vitrola dessas pode valer até mil e quinhentos reais. A dona Cida riu. Nesse estado? Não vale nem duzentos.\" → ouvido \"O Caio perguntou pro chat GPT, a resposta, uma vitrola dessas pode valer até R$ 1.500,00.  A dona cida riu, nesse estado, não vale nem R$ 200,00.\" (74%)",
-   "t": 139.29
   },
   {
    "tipo": "fala",
@@ -53,12 +43,12 @@
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 75 Hz (o dele é ~113 Hz): \"Dia seis. Saldo: trezentos reais.\"",
+   "msg": "narrador com tom 73 Hz (o dele é ~112 Hz): \"Dia seis. Saldo: trezentos reais.\"",
    "t": 181.7
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Ele separou tudo. Videogame, duzentos e cinquenta. Cada controle, sessenta. Cada jogo, vinte e cinco.\" → ouvido \"Ele separou tudo, videogame 250, cada controle 60, cada jogo 25.\" (62%)",
+   "msg": "narrador: \"Ele separou tudo. Videogame, duzentos e cinquenta. Cada controle, sessenta. Cada jogo, vinte e cinco.\" → ouvido \"Ele separou tudo!  Videogame 250  Cada controle 60  Cada jogo 25\" (62%)",
    "t": 204.49
   },
   {
@@ -73,12 +63,12 @@
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 71 Hz (o dele é ~113 Hz): \"Dia nove. Saldo: quinhentos e setenta.\"",
+   "msg": "narrador com tom 71 Hz (o dele é ~112 Hz): \"Dia nove. Saldo: quinhentos e setenta.\"",
    "t": 225.27
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 75 Hz (o dele é ~113 Hz): \"O Caio tem o olho pro negócio. Os dois apertaram a\"",
+   "msg": "narrador com tom 75 Hz (o dele é ~112 Hz): \"O Caio tem o olho pro negócio. Os dois apertaram a\"",
    "t": 234.16
   },
   {
@@ -88,42 +78,42 @@
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 166 Hz (o dele é ~113 Hz): \"E foi aí que ele relaxou.\"",
+   "msg": "narrador com tom 166 Hz (o dele é ~112 Hz): \"E foi aí que ele relaxou.\"",
    "t": 267.59
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 178 Hz (o dele é ~113 Hz): \"Dia doze. O Caio tinha comprado um patinete elétri\"",
+   "msg": "narrador com tom 178 Hz (o dele é ~112 Hz): \"Dia doze. O Caio tinha comprado um patinete elétri\"",
    "t": 272.08
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 184 Hz (o dele é ~113 Hz): \"Antes do motoboy chegar, chegou o comprovante do P\"",
+   "msg": "narrador com tom 183 Hz (o dele é ~112 Hz): \"Antes do motoboy chegar, chegou o comprovante do P\"",
    "t": 291.03
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Seiscentos reais de prejuízo. De oitocentos e quarenta, sobraram duzentos e quarenta.\" → ouvido \"R$ 600,00 de prejuízo  De R$ 840,00 sobraram R$ 240,00\" (32%)",
+   "msg": "narrador: \"Seiscentos reais de prejuízo. De oitocentos e quarenta, sobraram duzentos e quarenta.\" → ouvido \"600 reais de prejuízo  De 840, sobraram 240\" (50%)",
    "t": 309.5
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 169 Hz (o dele é ~113 Hz): \"Ele falou que ia desistir. Que aquilo não era pra \"",
+   "msg": "narrador com tom 169 Hz (o dele é ~112 Hz): \"Ele falou que ia desistir. Que aquilo não era pra \"",
    "t": 327.43
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 211 Hz (o dele é ~113 Hz): \"E eu parei de vender bolo? Parei de vender fiado.\"",
+   "msg": "narrador com tom 211 Hz (o dele é ~112 Hz): \"E eu parei de vender bolo? Parei de vender fiado.\"",
    "t": 342.05
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 184 Hz (o dele é ~113 Hz): \"O golpe não foi culpa sua, Caio. Mas a regra agora\"",
+   "msg": "narrador com tom 184 Hz (o dele é ~112 Hz): \"O golpe não foi culpa sua, Caio. Mas a regra agora\"",
    "t": 345.5
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 167 Hz (o dele é ~113 Hz): \"E a regra ficou assim: comprovante não é dinheiro.\"",
+   "msg": "narrador com tom 168 Hz (o dele é ~112 Hz): \"E a regra ficou assim: comprovante não é dinheiro.\"",
    "t": 349.35
   },
   {
@@ -138,17 +128,22 @@
   },
   {
    "tipo": "fala",
+   "msg": "narrador: \"Dia dezoito. O Caio viu um anúncio de dez fones de ouvido, originais, por trinta reais cada. Na loja, cada um custava cento e cinquenta.\" → ouvido \"Dia 18  O Caio viu um anúncio de 10 fones de ouvido originais, por R$ 30,00 cada  Na loja, cada um custava R$ 150,00\" (74%)",
+   "t": 411.29
+  },
+  {
+   "tipo": "fala",
    "msg": "narrador: \"Ele comprou os dez. Trezentos reais.\" → ouvido \"Ele comprou os 10, 300 reais.\" (67%)",
    "t": 421.41
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Dia vinte e um. Saldo: quatrocentos e cinquenta.\" → ouvido \"dia 21, saldo 450\" (33%)",
+   "msg": "narrador: \"Dia vinte e um. Saldo: quatrocentos e cinquenta.\" → ouvido \"Dia 21  Saldo 450\" (33%)",
    "t": 458.02
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 196 Hz (o dele é ~113 Hz): \"Trocaram o disco, limparam tudo, e o notebook liga\"",
+   "msg": "narrador com tom 196 Hz (o dele é ~112 Hz): \"Trocaram o disco, limparam tudo, e o notebook liga\"",
    "t": 480.73
   },
   {
@@ -163,17 +158,17 @@
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Saldo: dois mil e setecentos.\" → ouvido \"Saldo R$ 2.700\" (44%)",
+   "msg": "narrador: \"Saldo: dois mil e setecentos.\" → ouvido \"Saldo R$ 2.700.\" (44%)",
    "t": 512.0
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 74 Hz (o dele é ~113 Hz): \"Saldo: dois mil e setecentos.\"",
+   "msg": "narrador com tom 74 Hz (o dele é ~112 Hz): \"Saldo: dois mil e setecentos.\"",
    "t": 512.0
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 71 Hz (o dele é ~113 Hz): \"Dia vinte e seis. O celular do Caio não parava.\"",
+   "msg": "narrador com tom 71 Hz (o dele é ~112 Hz): \"Dia vinte e seis. O celular do Caio não parava.\"",
    "t": 518.18
   },
   {
@@ -188,133 +183,38 @@
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 72 Hz (o dele é ~113 Hz): \"Em três dias, mais nove vendas. Saldo: quatro mil \"",
+   "msg": "narrador com tom 73 Hz (o dele é ~112 Hz): \"Em três dias, mais nove vendas. Saldo: quatro mil \"",
    "t": 532.75
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 187 Hz (o dele é ~113 Hz): \"E foi aí que ele viu a moto.\"",
+   "msg": "narrador com tom 187 Hz (o dele é ~112 Hz): \"E foi aí que ele viu a moto.\"",
    "t": 538.31
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Dia vinte e oito. Uma moto cento e cinquenta, ano dois mil e doze, na garagem do seu Jorge, três ruas pra baixo. Seis mil reais.\" → ouvido \"dia 28 uma moto 150 ano 2012 na garagem do seu jorge três ruas para baixo 6 mil reais\" (62%)",
+   "msg": "narrador: \"Dia vinte e oito. Uma moto cento e cinquenta, ano dois mil e doze, na garagem do seu Jorge, três ruas pra baixo. Seis mil reais.\" → ouvido \"dia 28 uma moto 150 ano 2012 na garagem do seu george três ruas para baixo 6 mil reais\" (58%)",
    "t": 543.08
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 70 Hz (o dele é ~113 Hz): \"Cinco mil. Fechado.\"",
+   "msg": "narrador com tom 70 Hz (o dele é ~112 Hz): \"Cinco mil. Fechado.\"",
    "t": 577.04
   },
   {
    "tipo": "fala",
-   "msg": "narrador: \"Ainda faltavam oitocentos.\" → ouvido \"ainda faltavam 800.\" (67%)",
+   "msg": "narrador: \"Ainda faltavam oitocentos.\" → ouvido \"Ainda faltavam 800.\" (67%)",
    "t": 578.79
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 179 Hz (o dele é ~113 Hz): \"Mas o Caio não subiu nela.\"",
+   "msg": "narrador com tom 179 Hz (o dele é ~112 Hz): \"Mas o Caio não subiu nela.\"",
    "t": 602.68
-  },
-  {
-   "tipo": "fala",
-   "msg": "narrador: \"Cem reais. Trinta dias. Uma moto.\" → ouvido \"R$ 100, 30 dias  Uma moto\" (67%)",
-   "t": 619.58
   },
   {
    "tipo": "voz_trocada?",
-   "msg": "narrador com tom 175 Hz (o dele é ~113 Hz): \"Dois: comprovante não é dinheiro. Só entrega quand\"",
+   "msg": "narrador com tom 175 Hz (o dele é ~112 Hz): \"Dois: comprovante não é dinheiro. Só entrega quand\"",
    "t": 629.46
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 6 longo: 'Essa história é uma simulação.\\nPersonagens, valores e conversas são\\ninventados.'",
-   "t": 20.33
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 7 longo: 'Dia um. Rolando o Marketplace de\\nmadrugada, o Caio achou uma bicicleta por\\noitenta'",
-   "t": 28.54
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 13 fora de qualquer fala: 'O Dudu, vizinho, foi mais direto: isso aí\\né sucata.'",
-   "t": 49.09
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 20 fora de qualquer fala: 'Estava no trabalho que ninguém quis ter.'",
-   "t": 73.31
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 42 longo: 'E vocês mandaram ele esperar. Ele limpou\\ncada peça, testou com um disco do avô e\\ngravou'",
-   "t": 156.89
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 46 fora de qualquer fala: 'E deu cem reais pro Caio. Dez por cento.\\nEu não sou boba.'",
-   "t": 173.52
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 56 fora de qualquer fala: 'O Dudu ficou olhando o celular do Caio\\nvibrar e falou: Caio, me põe nessa.'",
-   "t": 217.49
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 58 longo: 'O Dudu tem dezenove anos, carteira de\\nmotorista e um tio com uma caminhonete de\\ncarreto.'",
-   "t": 228.31
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 68 fora de qualquer fala: 'E foi aí que ele relaxou.'",
-   "t": 267.59
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 69 longo: 'Dia doze. O Caio tinha comprado um\\npatinete elétrico parado por quinhentos\\nreais.'",
-   "t": 272.08
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 80 longo: 'Seiscentos reais de prejuízo. De\\noitocentos e quarenta, sobraram duzentos e\\nquarenta.'",
-   "t": 309.5
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 96 fora de qualquer fala: 'Fica com vinte por cento.'",
-   "t": 383.58
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 101 fora de qualquer fala: 'vender o que é dos outros.'",
-   "t": 406.31
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 114 fora de qualquer fala: 'Dia vinte e um. Saldo: quatrocentos e\\ncinquenta.'",
-   "t": 458.02
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 115 longo: 'Uma das vizinhas comentou que o notebook\\nda filha estava tão lento que ia jogar\\nfora.'",
-   "t": 461.98
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 127 fora de qualquer fala: 'Saldo: dois mil e setecentos.'",
-   "t": 512.0
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 151 fora de qualquer fala: 'Mas o Caio não subiu nela.'",
-   "t": 602.68
-  },
-  {
-   "tipo": "legenda",
-   "msg": "bloco 167 fora de qualquer fala: 'E comenta: qual foi a melhor decisão dele?'",
-   "t": 658.63
   }
  ],
  "decodificacao_erros": [],
@@ -342,15 +242,15 @@
   ],
   "format": {
    "duration": "665.760000",
-   "size": "216827549"
+   "size": "216870135"
   }
  },
  "duracao": 665.76,
  "sincronia_av_s": 0.027,
  "lufs": -14.4,
- "pico_dbfs": -1.3,
+ "pico_dbfs": -0.6,
  "tom_por_personagem_hz": {
-  "narrador": 113
+  "narrador": 112
  },
  "falas": [
   {
@@ -361,7 +261,7 @@
    "texto": "Esse é o Caio. Dezessete anos, cem reais no bolso e um celular com a tela trincada.",
    "ouvido": "Esse é o Caio, 17 anos, 100 reais no bolso e um celular com a tela trincada.",
    "sem": 0.882,
-   "f0": 109.85826593424343,
+   "f0": 111.761774089931,
    "cps": 14.2,
    "corte": false,
    "inicio": 0.3
@@ -374,7 +274,7 @@
    "texto": "Daqui a trinta dias, ele vai estar parado na frente de uma moto. Comprada com dinheiro que ele mesmo fez.",
    "ouvido": "Daqui a 30 dias, ele vai estar parado na frente de uma moto, comprada com o dinheiro que ele  mesmo fez.",
    "sem": 0.976,
-   "f0": 73.11410377688406,
+   "f0": 73.74019289571517,
    "cps": 16.4,
    "corte": false,
    "inicio": 6.452999999999999
@@ -398,7 +298,7 @@
    "k": 3,
    "personagem": "narrador",
    "texto": "E tudo começou com uma bicicleta que ninguém queria.",
-   "ouvido": "E tudo começou com uma bicicleta que ninguém queria.",
+   "ouvido": "E tudo começou com uma bicicleta que ninguém queria",
    "sem": 1.0,
    "f0": 103.0796940670368,
    "cps": 17.4,
@@ -411,7 +311,7 @@
    "k": 4,
    "personagem": "narrador",
    "texto": "Essa história é uma simulação. Personagens, valores e conversas são inventados.",
-   "ouvido": "Essa história é uma simulação.  Personagens, valores e conversas são inventados.",
+   "ouvido": "Essa história é uma simulação. Personagens, valores e conversas são inventados.",
    "sem": 1.0,
    "f0": 110.47808062740982,
    "cps": 15.0,
@@ -424,7 +324,7 @@
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia um. Rolando o Marketplace de madrugada, o Caio achou uma bicicleta por oitenta reais. Pneu furado, toda suja.",
-   "ouvido": "Dia 1. Rolando o Marketplace de madrugada, o Caio achou uma bicicleta por 80 reais. Pneu furado, toda suja.",
+   "ouvido": "Dia 1  Rolando o marketplace de madrugada, o Caio achou uma bicicleta por 80 reais.  Pneu furado, toda suja.",
    "sem": 0.947,
    "f0": 106.10015965572786,
    "cps": 13.6,
@@ -478,7 +378,7 @@
    "texto": "O Caio passou a tarde inteira na garagem. Trocou o pneu, lavou, e tirou uma foto no sol.",
    "ouvido": "O Caio passou a tarde inteira na garagem, trocou o pneu, lavou e tirou uma foto no sol.",
    "sem": 1.0,
-   "f0": 125.08708520366042,
+   "f0": 125.44834986767334,
    "cps": 15.5,
    "corte": false,
    "inicio": 52.733776
@@ -489,7 +389,7 @@
    "k": 5,
    "personagem": "narrador",
    "texto": "Anunciou por duzentos e vinte. Em vinte minutos, doze mensagens.",
-   "ouvido": "Anunciou por 220. Em 20 minutos, 12 mensagens.",
+   "ouvido": "anunciou por 220. Em 20 minutos, 12 mensagens.",
    "sem": 0.667,
    "f0": 111.761774089931,
    "cps": 13.1,
@@ -517,7 +417,7 @@
    "texto": "Cem reais viraram duzentos. E o Caio entendeu uma coisa: o valor não estava na bicicleta. Estava no trabalho que ninguém quis ter.",
    "ouvido": "100 reais viraram 200.  E o Caio entendeu uma coisa.  O valor não estava na bicicleta.  Estava no trabalho que ninguém quis ter.",
    "sem": 0.913,
-   "f0": 97.57608539074747,
+   "f0": 97.29427538896358,
    "cps": 13.7,
    "corte": false,
    "inicio": 66.851776
@@ -528,7 +428,7 @@
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia dois. Com duzentos reais, ele achou um iPhone por quatrocentos. Sem caixa, sem nota, urgente.",
-   "ouvido": "Dia 2, com 200 reais, ele achou um iPhone por 400, sem caixa, sem nota, urgente.",
+   "ouvido": "Dia 2  Com 200 reais, ele achou um iPhone por 400.  Sem caixa, sem nota, urgente.",
    "sem": 0.875,
    "f0": 172.85945416056498,
    "cps": 14.1,
@@ -541,9 +441,9 @@
    "k": 1,
    "personagem": "narrador",
    "texto": "Bom demais pra ser verdade. A dona Cida só falou uma coisa: pede o IMEI.",
-   "ouvido": "Bom demais pra ser verdade, a dona Sida só falou uma coisa, pede o e-mail.",
+   "ouvido": "Bom demais pra ser verdade. A dona Sida só falou uma coisa, pede o e-mail.",
    "sem": 0.839,
-   "f0": 94.68222959140823,
+   "f0": 105.92171211926569,
    "cps": 11.9,
    "corte": false,
    "inicio": 86.508225
@@ -556,7 +456,7 @@
    "texto": "O IMEI é tipo o RG do celular. Aparece quando você digita asterisco, jogo da velha, zero, seis, jogo da velha.",
    "ouvido": "O e-mail é tipo o RG do celular.  Aparece quando você digita asterisco, jogo da velha, zero, seis, jogo da velha.",
    "sem": 0.93,
-   "f0": 95.62281797280768,
+   "f0": 94.53080388235504,
    "cps": 12.2,
    "corte": false,
    "inicio": 92.696225
@@ -569,7 +469,7 @@
    "texto": "O vendedor enrolou. Depois eu mando. Tem outro interessado, faz o Pix agora.",
    "ouvido": "O vendedor enrolou.  Depois eu mando.  Tem outro interessado.  Faz o Pix agora.",
    "sem": 1.0,
-   "f0": 146.62117719488774,
+   "f0": 152.6710825731361,
    "cps": 13.6,
    "corte": false,
    "inicio": 101.822225
@@ -580,7 +480,7 @@
    "k": 4,
    "personagem": "narrador",
    "texto": "Pressa, sem nota e preço baixo demais. Três sinais de golpe de uma vez.",
-   "ouvido": "pressa sem nota e preço baixo demais, três sinais de golpe de uma vez.",
+   "ouvido": "pressa, sem nota e preço baixo demais.  Três sinais de golpe de uma vez.",
    "sem": 1.0,
    "f0": 111.11807363777396,
    "cps": 14.4,
@@ -595,7 +495,7 @@
    "texto": "O Caio consultou o número no site Celular Legal, da Anatel, que é de graça. Resultado: impedido. O celular tinha registro de roubo.",
    "ouvido": "O Caio consultou o número no site celular legal, da ANATEL, que é de graça.  Resultado impedido.  O celular tinha registro de roubo.",
    "sem": 1.0,
-   "f0": 107.95475777855586,
+   "f0": 107.64387095271395,
    "cps": 14.6,
    "corte": false,
    "inicio": 112.595225
@@ -619,9 +519,9 @@
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia três. A dona Cida abriu a garagem e tirou de lá uma vitrola antiga, coberta de pó.",
-   "ouvido": "Dia 3  A dona Sida abriu a garagem e tirou de lá uma vitrola antiga, coberta de pó.",
+   "ouvido": "Dia 3.  A dona Sida abriu a garagem e tirou de lá uma vitrola antiga, coberta de pó.",
    "sem": 0.889,
-   "f0": 87.68797352887937,
+   "f0": 91.85808046453474,
    "cps": 13.8,
    "corte": false,
    "inicio": 129.711837
@@ -632,9 +532,9 @@
    "k": 1,
    "personagem": "narrador",
    "texto": "Se você é tão bom de vender, vende isso aqui pra mim.",
-   "ouvido": "Se você é tão bom de vender, vende isso aqui pra mim.",
+   "ouvido": "Se você é tão bom de vender, vende isso aqui pra mim!",
    "sem": 1.0,
-   "f0": 261.249237630306,
+   "f0": 262.76263906792013,
    "cps": 17.6,
    "corte": false,
    "inicio": 136.120837
@@ -645,8 +545,8 @@
    "k": 2,
    "personagem": "narrador",
    "texto": "O Caio perguntou pro ChatGPT. A resposta: uma vitrola dessas pode valer até mil e quinhentos reais. A dona Cida riu. Nesse estado? Não vale nem duzentos.",
-   "ouvido": "O Caio perguntou pro chat GPT, a resposta, uma vitrola dessas pode valer até R$ 1.500,00.  A dona cida riu, nesse estado, não vale nem R$ 200,00.",
-   "sem": 0.737,
+   "ouvido": "O Caio perguntou pro chat GPT, a resposta, uma vitrola dessas pode valer até mil e quinhentos  reais  A dona Cida riu, nesse estado, não vale nem duzentos",
+   "sem": 0.945,
    "f0": 99.5684212738097,
    "cps": 13.4,
    "corte": false,
@@ -712,7 +612,7 @@
    "texto": "Dia seis. Saldo: trezentos reais.",
    "ouvido": "Dia 6  Saldo 300 reais",
    "sem": 0.6,
-   "f0": 74.59203511399389,
+   "f0": 73.11410377688406,
    "cps": 10.4,
    "corte": false,
    "inicio": 181.695919
@@ -725,7 +625,7 @@
    "texto": "Na feira de domingo, um senhor vendia uma caixa inteira: um videogame antigo, dois controles e seis jogos. Tudo por duzentos e cinquenta.",
    "ouvido": "Na feira de domingo, um senhor vendia uma caixa inteira, um videogame antigo, dois controles  e seis jogos.  Tudo por 250.",
    "sem": 0.909,
-   "f0": 142.4471568943761,
+   "f0": 139.1936593344566,
    "cps": 13.3,
    "corte": false,
    "inicio": 184.934919
@@ -749,7 +649,7 @@
    "k": 3,
    "personagem": "narrador",
    "texto": "Porque ninguém compra uma caixa de tralha. Mas muita gente compra um controle.",
-   "ouvido": "Porque ninguém compra uma caixa de tralha, mas muita gente compra um controle",
+   "ouvido": "Porque ninguém compra uma caixa de tralha, mas muita gente compra um controle.",
    "sem": 1.0,
    "f0": 82.76504502190036,
    "cps": 17.6,
@@ -762,9 +662,9 @@
    "k": 4,
    "personagem": "narrador",
    "texto": "Ele separou tudo. Videogame, duzentos e cinquenta. Cada controle, sessenta. Cada jogo, vinte e cinco.",
-   "ouvido": "Ele separou tudo, videogame 250, cada controle 60, cada jogo 25.",
+   "ouvido": "Ele separou tudo!  Videogame 250  Cada controle 60  Cada jogo 25",
    "sem": 0.615,
-   "f0": 106.10192966556183,
+   "f0": 105.48906770322031,
    "cps": 11.8,
    "corte": false,
    "inicio": 204.485919
@@ -777,7 +677,7 @@
    "texto": "Em três dias, vendeu peça por peça. Quinhentos e vinte reais.",
    "ouvido": "Em 3 dias, vendeu peça por peça, R$ 520.",
    "sem": 0.6,
-   "f0": 115.39294074376295,
+   "f0": 129.87227637178333,
    "cps": 14.8,
    "corte": false,
    "inicio": 213.19291900000002
@@ -829,7 +729,7 @@
    "texto": "O Caio tem o olho pro negócio. Os dois apertaram a mão: lucro dividido no meio.",
    "ouvido": "O Caio tem o olho para o negócio, os dois apertaram a mão, lucro dividido no meio",
    "sem": 0.909,
-   "f0": 75.02539396349687,
+   "f0": 75.24144759527019,
    "cps": 15.7,
    "corte": false,
    "inicio": 234.161572
@@ -868,7 +768,7 @@
    "texto": "Com borracha nova, limpa e com foto boa, a geladeira foi vendida por oitocentos e cinquenta.",
    "ouvido": "Com borracha nova, limpa e com foto boa, a geladeira foi vendida por R$ 850.",
    "sem": 0.839,
-   "f0": 109.5254526737087,
+   "f0": 109.20913164187229,
    "cps": 15.1,
    "corte": false,
    "inicio": 250.891572
@@ -881,7 +781,7 @@
    "texto": "Quinhentos e quarenta de lucro. Metade pra cada um.",
    "ouvido": "540 de lucro, metade para cada um.",
    "sem": 0.625,
-   "f0": 125.44834986767334,
+   "f0": 117.92194708871074,
    "cps": 14.5,
    "corte": false,
    "inicio": 257.277572
@@ -918,7 +818,7 @@
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia doze. O Caio tinha comprado um patinete elétrico parado por quinhentos reais. Bateria boa, só um fio solto.",
-   "ouvido": "Dia 12  O Caio tinha comprado um patinete elétrico parado por 500 reais.  Bateria boa, só um fio solto.",
+   "ouvido": "Dia 12, o Caio tinha comprado um patinete elétrico parado por 500 reais, bateria boa, só um fio solto.",
    "sem": 0.947,
    "f0": 178.43848782469672,
    "cps": 13.7,
@@ -931,7 +831,7 @@
    "k": 1,
    "personagem": "narrador",
    "texto": "Cem reais de conserto, e ele anunciou por mil.",
-   "ouvido": "100 reais de conserto. E ele anunciou por mil.",
+   "ouvido": "100 reais de conserto.  E ele anunciou por mil.",
    "sem": 0.889,
    "f0": 163.62881479857438,
    "cps": 14.8,
@@ -959,7 +859,7 @@
    "texto": "Antes do motoboy chegar, chegou o comprovante do Pix. Mil reais. Nome, data, hora. Tudo certinho.",
    "ouvido": "Antes do Motoboy chegar, chegou o comprovante do Pix, mil reais, nome, data, hora, tudo certinho.",
    "sem": 1.0,
-   "f0": 183.66713462124284,
+   "f0": 182.60928976717898,
    "cps": 13.8,
    "corte": false,
    "inicio": 291.02840899999995
@@ -972,7 +872,7 @@
    "texto": "O Caio entregou o patinete. O motoboy foi embora.",
    "ouvido": "O Caio entregou o patinete, o motoboy foi embora",
    "sem": 1.0,
-   "f0": 107.95475777855586,
+   "f0": 111.11807363777396,
    "cps": 16.7,
    "corte": false,
    "inicio": 298.238409
@@ -996,9 +896,9 @@
    "k": 6,
    "personagem": "narrador",
    "texto": "O comprovante era falso. Uma imagem editada. A moça bloqueou o Caio em todo lugar.",
-   "ouvido": "O comprovante era falso, uma imagem editada, a moça bloqueou o Caio em todo lugar",
+   "ouvido": "O comprovante era falso, uma imagem editada. A moça bloqueou o Caio em todo lugar.",
    "sem": 1.0,
-   "f0": 151.79176184219858,
+   "f0": 152.23142220766732,
    "cps": 13.3,
    "corte": false,
    "inicio": 303.067409
@@ -1009,8 +909,8 @@
    "k": 7,
    "personagem": "narrador",
    "texto": "Seiscentos reais de prejuízo. De oitocentos e quarenta, sobraram duzentos e quarenta.",
-   "ouvido": "R$ 600,00 de prejuízo  De R$ 840,00 sobraram R$ 240,00",
-   "sem": 0.32,
+   "ouvido": "600 reais de prejuízo  De 840, sobraram 240",
+   "sem": 0.5,
    "f0": 139.1936593344566,
    "cps": 14.6,
    "corte": false,
@@ -1035,9 +935,9 @@
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia treze. A dona Cida achou o Caio sentado no escuro, olhando a parede.",
-   "ouvido": "dia 13, a dona Sida achou Caio sentado no escuro, olhando a parede",
+   "ouvido": "Dia 13  A dona Sida achou Caio sentado no escuro, olhando a parede",
    "sem": 0.815,
-   "f0": 134.4522123071406,
+   "f0": 141.62672164226916,
    "cps": 12.8,
    "corte": false,
    "inicio": 321.504491
@@ -1102,7 +1002,7 @@
    "texto": "E a regra ficou assim: comprovante não é dinheiro. Só entrega quando o Pix aparecer no extrato, dentro do aplicativo do banco.",
    "ouvido": "E a regra ficou assim, comprovante não é dinheiro, só entrega quando o PIX aparecer  no extrato, dentro do aplicativo do banco.",
    "sem": 1.0,
-   "f0": 167.45345704323654,
+   "f0": 168.42350505149633,
    "cps": 14.8,
    "corte": false,
    "inicio": 349.345491
@@ -1167,7 +1067,7 @@
    "texto": "Em uma hora, tinha liquidificador, berço, bicicleta de criança e um sofá esperando.",
    "ouvido": "Em uma hora, tinha liquidificador, berço, bicicleta de criança e um sofá esperando.",
    "sem": 1.0,
-   "f0": 92.39020891127191,
+   "f0": 124.00745267433047,
    "cps": 15.1,
    "corte": false,
    "inicio": 385.8416949999999
@@ -1217,8 +1117,8 @@
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia dezoito. O Caio viu um anúncio de dez fones de ouvido, originais, por trinta reais cada. Na loja, cada um custava cento e cinquenta.",
-   "ouvido": "Dia 18  O Caio viu um anúncio de 10 fones de ouvido originais, por 30 reais cada  Na loja, cada um custava 150",
-   "sem": 0.833,
+   "ouvido": "Dia 18  O Caio viu um anúncio de 10 fones de ouvido originais, por R$ 30,00 cada  Na loja, cada um custava R$ 150,00",
+   "sem": 0.745,
    "f0": 111.11807363777396,
    "cps": 13.8,
    "corte": false,
@@ -1321,7 +1221,7 @@
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia vinte e um. Saldo: quatrocentos e cinquenta.",
-   "ouvido": "dia 21, saldo 450",
+   "ouvido": "Dia 21  Saldo 450",
    "sem": 0.333,
    "f0": 160.35464860154644,
    "cps": 13.3,
@@ -1347,9 +1247,9 @@
    "k": 2,
    "personagem": "narrador",
    "texto": "O primo do Dudu entende de computador. Disse que o problema era o disco velho. Um disco novo, tipo SSD, custava cento e cinquenta.",
-   "ouvido": "O primo do Dudu entende de computador  Disse que o problema era o disco velho  Um disco novo, tipo SSD, custava 150",
+   "ouvido": "O primo do Dudu entende de computador, disse que o problema era o disco velho  Um disco novo tipo SSD custava 150",
    "sem": 0.913,
-   "f0": 113.06038335200589,
+   "f0": 103.67682866005948,
    "cps": 13.5,
    "corte": false,
    "inicio": 470.8156329999998
@@ -1375,7 +1275,7 @@
    "texto": "Vendido por mil e trezentos reais. Saldo: mil e duzentos.",
    "ouvido": "Vendido por R$ 1.300.  Saldo R$ 1.200.",
    "sem": 0.316,
-   "f0": 118.42525333709824,
+   "f0": 112.4092034608727,
    "cps": 11.7,
    "corte": false,
    "inicio": 485.50263299999983
@@ -1425,7 +1325,7 @@
    "k": 8,
    "personagem": "narrador",
    "texto": "Saldo: dois mil e setecentos.",
-   "ouvido": "Saldo R$ 2.700",
+   "ouvido": "Saldo R$ 2.700.",
    "sem": 0.444,
    "f0": 73.95131185571887,
    "cps": 9.0,
@@ -1479,7 +1379,7 @@
    "texto": "Em três dias, mais nove vendas. Saldo: quatro mil e duzentos reais.",
    "ouvido": "Em 3 dias, mais 9 vendas.  Saldo, R$ 4.200.",
    "sem": 0.545,
-   "f0": 72.46854466889643,
+   "f0": 72.88835067743645,
    "cps": 12.6,
    "corte": false,
    "inicio": 532.7520409999998
@@ -1503,8 +1403,8 @@
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia vinte e oito. Uma moto cento e cinquenta, ano dois mil e doze, na garagem do seu Jorge, três ruas pra baixo. Seis mil reais.",
-   "ouvido": "dia 28 uma moto 150 ano 2012 na garagem do seu jorge três ruas para baixo 6 mil reais",
-   "sem": 0.622,
+   "ouvido": "dia 28 uma moto 150 ano 2012 na garagem do seu george três ruas para baixo 6 mil reais",
+   "sem": 0.578,
    "f0": 84.21315738348437,
    "cps": 12.9,
    "corte": false,
@@ -1529,7 +1429,7 @@
    "k": 2,
    "personagem": "narrador",
    "texto": "Mas a dona Cida é a melhor negociadora do bairro. E ela foi junto.",
-   "ouvido": "Mas a Dona Cida é a melhor negociadora do bairro, e ela foi junto.",
+   "ouvido": "Mas a Dona Cida é a melhor negociadora do bairro, e ela foi junto",
    "sem": 1.0,
    "f0": 78.57234338165611,
    "cps": 15.0,
@@ -1557,7 +1457,7 @@
    "texto": "Seu Jorge, essa moto precisa de quinhentos reais de peça. E o senhor quer vender hoje ou daqui a três meses?",
    "ouvido": "Seu Jorge, essa moto precisa de R$ 500,00 de peça  E o senhor quer vender hoje ou daqui a 3 meses?",
    "sem": 0.837,
-   "f0": 116.37330545999029,
+   "f0": 116.71037731019081,
    "cps": 16.7,
    "corte": false,
    "inicio": 570.4181429999998
@@ -1581,7 +1481,7 @@
    "k": 6,
    "personagem": "narrador",
    "texto": "Ainda faltavam oitocentos.",
-   "ouvido": "ainda faltavam 800.",
+   "ouvido": "Ainda faltavam 800.",
    "sem": 0.667,
    "f0": 138.39196284940545,
    "cps": 15.2,
@@ -1594,7 +1494,7 @@
    "k": 7,
    "personagem": "narrador",
    "texto": "Foi aí que o Dudu tirou a carteira do bolso. Eu entro com os oitocentos. Mas a moto vai trabalhar: a gente faz entrega e carreto pequeno com ela.",
-   "ouvido": "Foi aí que o Dudu tirou a carteira do bolso.  Eu entro com os 800, mas a moto vai trabalhar, a gente faz entrega e carreto pequeno com ela.",
+   "ouvido": "Foi aí que o Dudu tirou a carteira do bolso.  Eu entro com os 800, mas a moto vai trabalhar.  A gente faz entrega e carreto pequeno com ela.",
    "sem": 0.966,
    "f0": 140.40550587474974,
    "cps": 16.2,
@@ -1609,7 +1509,7 @@
    "texto": "E tinha um detalhe que o Caio não podia ignorar.",
    "ouvido": "E tinha um detalhe que o Caio não podia ignorar.",
    "sem": 1.0,
-   "f0": 106.10015965572786,
+   "f0": 107.95475777855586,
    "cps": 16.5,
    "corte": false,
    "inicio": 589.9461429999998
@@ -1620,9 +1520,9 @@
    "k": 0,
    "personagem": "narrador",
    "texto": "Dia trinta. A moto estava parada na frente da casa da dona Cida, lavada e brilhando.",
-   "ouvido": "Dia 30.  A moto estava parada na frente da casa da dona Cida, lavada e brilhando.",
-   "sem": 1.0,
-   "f0": 101.30884662082647,
+   "ouvido": "dia 30 a moto estava parada na frente da casa da dona sida lavada e brilhando",
+   "sem": 0.938,
+   "f0": 100.72535060075741,
    "cps": 12.7,
    "corte": false,
    "inicio": 595.7926529999997
@@ -1659,7 +1559,7 @@
    "k": 3,
    "personagem": "narrador",
    "texto": "A moto ficou no nome da dona Cida. Quem pilota é o Dudu, que tem carteira. E o Caio já se inscreveu na autoescola, pra quando fizer dezoito.",
-   "ouvido": "A moto ficou no nome da dona Sida, quem pilota é o Dudu, que tem carteira  E o Caio já se inscreveu na autoescola pra quando fizer 18",
+   "ouvido": "A moto ficou no nome da dona Sida. Quem pilota é o Dudu, que tem carteira.  E o Caio já se inscreveu na autoescola pra quando fizer 18.",
    "sem": 0.929,
    "f0": 126.90598947993546,
    "cps": 16.1,
@@ -1672,8 +1572,8 @@
    "k": 4,
    "personagem": "narrador",
    "texto": "Cem reais. Trinta dias. Uma moto.",
-   "ouvido": "R$ 100, 30 dias  Uma moto",
-   "sem": 0.667,
+   "ouvido": "100 reais, 30 dias, uma moto.",
+   "sem": 0.833,
    "f0": 85.43699699413362,
    "cps": 11.1,
    "corte": false,
@@ -1737,7 +1637,7 @@
    "k": 9,
    "personagem": "narrador",
    "texto": "Lembrando: essa história é uma simulação. Valores e prazos de verdade variam muito, e revenda tem risco.",
-   "ouvido": "Lembrando, essa história é uma simulação.  Valores e prazos de verdade variam muito, e revenda tem risco.",
+   "ouvido": "Lembrando, essa história é uma simulação.  Valores e prazos de verdade variam muito.  E revenda tem risco.",
    "sem": 1.0,
    "f0": 88.19447349264112,
    "cps": 14.6,
@@ -1750,9 +1650,9 @@
    "k": 10,
    "personagem": "narrador",
    "texto": "E agora, com a moto na rua, o Caio teve uma ideia nova. Uma ideia que pode dar muito dinheiro. Ou muito problema.",
-   "ouvido": "E agora, com a moto na rua, o Caio teve uma ideia nova.  Uma ideia que pode dar muito dinheiro, ou muito problema.",
+   "ouvido": "E agora, com a moto na rua, o Caio teve uma ideia nova  Uma ideia que pode dar muito dinheiro  Ou muito problema",
    "sem": 1.0,
-   "f0": 134.84164917830947,
+   "f0": 135.23108604947836,
    "cps": 14.3,
    "corte": false,
    "inicio": 645.7506529999997
@@ -1771,6 +1671,6 @@
    "inicio": 653.8666529999997
   }
  ],
- "precisao_media": 0.87,
- "legenda_blocos": 167
+ "precisao_media": 0.873,
+ "legenda_blocos": 174
 }

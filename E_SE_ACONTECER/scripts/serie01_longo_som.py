@@ -111,7 +111,7 @@ tmp = '/tmp/_longo_'; salvar(tmp + 'mus.wav', mus * 0.6); salvar(tmp + 'fx.wav',
 saida = L['audio'].replace('.wav', '_mix.wav')
 filtro = ("[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,asplit=2[voz][sc];[1:a]pan=stereo|c0=c0|c1=c0,volume=0.5[m];"
           "[m][sc]sidechaincompress=threshold=0.02:ratio=8:attack=10:release=300[duck];[2:a]pan=stereo|c0=c0|c1=c0[e];"
-          "[voz][duck][e]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=9,alimiter=limit=0.74:level=false[out]")
+          "[voz][duck][e]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=9,alimiter=limit=0.70:level=false[out]")
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', L['audio'], '-i', tmp + 'mus.wav', '-i', tmp + 'fx.wav',
                 '-filter_complex', filtro, '-map', '[out]', '-ar', '48000', '-t', str(D), saida], check=True)
 print('OK mix', saida)
