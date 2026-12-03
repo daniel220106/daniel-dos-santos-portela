@@ -1,0 +1,152 @@
+# SÉRIE 1 · VÍDEO LONGO: "Ele começou com R$ 100 e em 30 dias comprou uma MOTO"
+# Horizontal 1920x1080, ~12 min. Narrador Will (ElevenLabs, 1,1x). Simulação fictícia.
+# Referência de estrutura ("de X a Y", dia a dia): PESQUISA/2026-12-03_caio_video_longo.md. História, cenas e personagens são nossos.
+# Formato: "## CAP NN | título | DIA" abre capítulo; cada linha seguinte é uma frase da narração.
+# Fatos de segurança conferidos (03/12/2026): IMEI no Celular Legal (Anatel); comprovante de Pix pode ser falso,
+# conferir no extrato do app do banco antes de entregar (orientação de bancos/Febraban, via Tecnoblog/Nubank).
+# Legal: o Caio tem 17 anos. Não pilota. A moto fica no nome da dona Cida; quem pilota é o Dudu (19, habilitado).
+# Saldo do Caio: 100 → 200 (d1) → 200 (d2) → 300 (d3-5) → 570 (d6) → 840 (d9) → 240 (d12) → 500 (d15) → 450 (d18) → 1.200 (d21) → 2.700 (d23) → 4.200 (d26) → moto R$ 5.000 (d28).
+
+## CAP 00 | ABERTURA | -
+Esse é o Caio. Dezessete anos, cem reais no bolso e um celular com a tela trincada.
+Daqui a trinta dias, ele vai estar parado na frente de uma moto. Comprada com dinheiro que ele mesmo fez.
+Mas no dia doze, ele vai perder quase tudo o que juntou.
+E tudo começou com uma bicicleta que ninguém queria.
+Essa história é uma simulação. Personagens, valores e conversas são inventados.
+
+## CAP 01 | A BICICLETA | DIA 1
+Dia um. Rolando o Marketplace de madrugada, o Caio achou uma bicicleta por oitenta reais. Pneu furado, toda suja.
+Ele fez a conta: pneu, quinze reais. Sabão, cinco. O resto era braço.
+A dona Cida, avó dele, cruzou os braços. Você vai gastar seu dinheiro numa bicicleta quebrada?
+O Dudu, vizinho, foi mais direto: isso aí é sucata.
+O Caio passou a tarde inteira na garagem. Trocou o pneu, lavou, e tirou uma foto no sol.
+Anunciou por duzentos e vinte. Em vinte minutos, doze mensagens.
+Vendeu no mesmo dia, por duzentos reais.
+Cem reais viraram duzentos. E o Caio entendeu uma coisa: o valor não estava na bicicleta. Estava no trabalho que ninguém quis ter.
+
+## CAP 02 | O CELULAR BOM DEMAIS | DIA 2
+Dia dois. Com duzentos reais, ele achou um iPhone por quatrocentos. Sem caixa, sem nota, urgente.
+Bom demais pra ser verdade. A dona Cida só falou uma coisa: pede o IMEI.
+O IMEI é tipo o RG do celular. Aparece quando você digita asterisco, jogo da velha, zero, seis, jogo da velha.
+O vendedor enrolou. Depois eu mando. Tem outro interessado, faz o Pix agora.
+Pressa, sem nota e preço baixo demais. Três sinais de golpe de uma vez.
+O Caio consultou o número no site Celular Legal, da Anatel, que é de graça. Resultado: impedido. O celular tinha registro de roubo.
+Ele não comprou. E foi a primeira vez que escutar a avó valeu dinheiro.
+
+## CAP 03 | A VITROLA | DIA 3 A 5
+# PENDENTE: depende da enquete da Parte 2 (1 = espera os R$ 1.500 / 2 = aceita os R$ 200). Gravar só a versão vencedora.
+# Nas duas versões o saldo do Caio termina em R$ 300 (comissão de R$ 100).
+Dia três. A dona Cida abriu a garagem e tirou de lá uma vitrola antiga, coberta de pó.
+Se você é tão bom de vender, vende isso aqui pra mim.
+O Caio perguntou pro ChatGPT. A resposta: uma vitrola dessas pode valer até mil e quinhentos reais. A dona Cida riu. Nesse estado? Não vale nem duzentos.
+Ele anunciou por mil e quinhentos. Dois dias depois, uma única mensagem: dou duzentos.
+# [VERSÃO 1 · ESPERA]
+# E vocês mandaram ele esperar. Ele limpou cada peça, testou com um disco do avô e gravou um vídeo da vitrola tocando.
+# No dia cinco, um colecionador atravessou a cidade e pagou mil reais.
+# A dona Cida contou as notas duas vezes. E deu cem reais pro Caio. Dez por cento. Eu não sou boba.
+# [VERSÃO 2 · ACEITA]
+# E vocês mandaram ele aceitar. Duzentos reais, na hora, sem dor de cabeça.
+# Uma semana depois, a mesma vitrola apareceu num anúncio. Limpinha, tocando. Por mil e duzentos.
+# A dona Cida deu metade dos duzentos pro Caio. E ele aprendeu: às vezes a pressa custa mil reais.
+
+## CAP 04 | O LOTE DE VIDEOGAME | DIA 6
+Dia seis. Saldo: trezentos reais.
+Na feira de domingo, um senhor vendia uma caixa inteira: um videogame antigo, dois controles e seis jogos. Tudo por duzentos e cinquenta.
+O Dudu achou caro. O Caio achou que estava barato.
+Porque ninguém compra uma caixa de tralha. Mas muita gente compra um controle.
+Ele separou tudo. Videogame, duzentos e cinquenta. Cada controle, sessenta. Cada jogo, vinte e cinco.
+Em três dias, vendeu peça por peça. Quinhentos e vinte reais.
+O Dudu ficou olhando o celular do Caio vibrar e falou: Caio, me põe nessa.
+
+## CAP 05 | O SÓCIO | DIA 9
+Dia nove. Saldo: quinhentos e setenta.
+O Dudu tem dezenove anos, carteira de motorista e um tio com uma caminhonete de carreto.
+O Caio tem o olho pro negócio. Os dois apertaram a mão: lucro dividido no meio.
+O primeiro negócio da sociedade: uma geladeira que não gelava direito, por duzentos e cinquenta.
+O Caio pesquisou. O problema era só a borracha da porta. Sessenta reais.
+Com borracha nova, limpa e com foto boa, a geladeira foi vendida por oitocentos e cinquenta.
+Quinhentos e quarenta de lucro. Metade pra cada um.
+Saldo do Caio: oitocentos e quarenta reais. Ele nunca tinha visto tanto dinheiro na conta.
+E foi aí que ele relaxou.
+
+## CAP 06 | O GOLPE | DIA 12
+Dia doze. O Caio tinha comprado um patinete elétrico parado por quinhentos reais. Bateria boa, só um fio solto.
+Cem reais de conserto, e ele anunciou por mil.
+Uma moça respondeu na hora. Educada, rápida, sem pedir desconto. Ela mandou um motoboy buscar.
+Antes do motoboy chegar, chegou o comprovante do Pix. Mil reais. Nome, data, hora. Tudo certinho.
+O Caio entregou o patinete. O motoboy foi embora.
+E o dinheiro nunca caiu.
+O comprovante era falso. Uma imagem editada. A moça bloqueou o Caio em todo lugar.
+Seiscentos reais de prejuízo. De oitocentos e quarenta, sobraram duzentos e quarenta.
+Naquela noite, o Caio apagou o aplicativo.
+
+## CAP 07 | A CONVERSA | DIA 13
+Dia treze. A dona Cida achou o Caio sentado no escuro, olhando a parede.
+Ele falou que ia desistir. Que aquilo não era pra ele.
+Ela sentou do lado e contou uma história. Quando era moça, vendia bolo na porta da fábrica. Um dia, um homem levou vinte bolos fiado e nunca voltou.
+E eu parei de vender bolo? Parei de vender fiado.
+O golpe não foi culpa sua, Caio. Mas a regra agora é sua.
+E a regra ficou assim: comprovante não é dinheiro. Só entrega quando o Pix aparecer no extrato, dentro do aplicativo do banco.
+No dia seguinte, os dois foram fazer o boletim de ocorrência. E o Caio instalou o aplicativo de novo.
+
+## CAP 08 | O GRUPO DAS VIZINHAS | DIA 15
+Dia quinze. Saldo: duzentos e quarenta. Quase voltando pro começo.
+Só que a dona Cida tinha uma arma secreta: o grupo de mensagens das vizinhas da rua.
+Ela mandou uma mensagem só: meu neto vende as coisas que vocês não usam. Fica com vinte por cento.
+Em uma hora, tinha liquidificador, berço, bicicleta de criança e um sofá esperando.
+O Caio não gastou nenhum real. Só tirou foto, anunciou e entregou.
+Em três dias, duzentos e sessenta reais de comissão. Saldo: quinhentos.
+E sem perceber, ele tinha descoberto o negócio mais seguro de todos: vender o que é dos outros.
+
+## CAP 09 | OS FONES | DIA 18
+Dia dezoito. O Caio viu um anúncio de dez fones de ouvido, originais, por trinta reais cada. Na loja, cada um custava cento e cinquenta.
+Ele comprou os dez. Trezentos reais.
+Quando a caixa chegou, ele percebeu na hora. A embalagem torta, o som fino. Eram falsificados.
+O Dudu deu a ideia: fala que é original, ninguém vai perceber.
+O Caio pensou por um minuto. E anunciou do jeito certo: fone genérico, vinte e cinco reais.
+Vendeu os dez. Perdeu cinquenta reais.
+Mas cinco compradores voltaram pra deixar avaliação. Vendedor honesto. Recomendo.
+E no Marketplace, cinco estrelas valem mais do que cinquenta reais.
+
+## CAP 10 | OS NOTEBOOKS | DIA 21 A 23
+Dia vinte e um. Saldo: quatrocentos e cinquenta.
+Uma das vizinhas comentou que o notebook da filha estava tão lento que ia jogar fora. O Caio ofereceu quatrocentos reais.
+O primo do Dudu entende de computador. Disse que o problema era o disco velho. Um disco novo, tipo SSD, custava cento e cinquenta.
+Trocaram o disco, limparam tudo, e o notebook ligava em vinte segundos.
+Vendido por mil e trezentos reais. Saldo: mil e duzentos.
+O Caio fez a conta e achou o padrão: computador lento é barato. Computador rápido é caro. E a diferença é uma peça.
+Dia vinte e três. Ele comprou mais dois, por oitocentos. Gastou trezentos em peças. Vendeu os dois por dois mil e seiscentos.
+E dessa vez, antes de entregar, ele abriu o extrato. O dinheiro estava lá.
+Saldo: dois mil e setecentos.
+
+## CAP 11 | A REPUTAÇÃO | DIA 26
+Dia vinte e seis. O celular do Caio não parava.
+A moça da geladeira indicou ele pra irmã. O comprador do videogame queria mais jogos. As vizinhas mandavam coisas todo dia.
+As cinco estrelas tinham virado vinte e três.
+Em três dias, mais nove vendas. Saldo: quatro mil e duzentos reais.
+E foi aí que ele viu a moto.
+
+## CAP 12 | A MOTO | DIA 28
+Dia vinte e oito. Uma moto cento e cinquenta, ano dois mil e doze, na garagem do seu Jorge, três ruas pra baixo. Seis mil reais.
+O Caio tinha quatro mil e duzentos. Faltava muito.
+Mas a dona Cida é a melhor negociadora do bairro. E ela foi junto.
+Ela olhou o pneu. Careca. Olhou a corrente. Gasta. Pediu o documento e conferiu se tinha multa ou dívida atrasada.
+Seu Jorge, essa moto precisa de quinhentos reais de peça. E o senhor quer vender hoje ou daqui a três meses?
+Cinco mil. Fechado.
+Ainda faltavam oitocentos.
+Foi aí que o Dudu tirou a carteira do bolso. Eu entro com os oitocentos. Mas a moto vai trabalhar: a gente faz entrega e carreto pequeno com ela.
+E tinha um detalhe que o Caio não podia ignorar.
+
+## CAP 13 | O DIA 30 | DIA 30
+Dia trinta. A moto estava parada na frente da casa da dona Cida, lavada e brilhando.
+Mas o Caio não subiu nela.
+Ele tem dezessete anos. Sem habilitação, não pode pilotar. Nem na rua de casa.
+A moto ficou no nome da dona Cida. Quem pilota é o Dudu, que tem carteira. E o Caio já se inscreveu na autoescola, pra quando fizer dezoito.
+Cem reais. Trinta dias. Uma moto.
+E o que ele levou de verdade foram três regras.
+Um: se está barato demais, desconfia e confere.
+Dois: comprovante não é dinheiro. Só entrega quando aparecer no extrato.
+Três: honestidade dá mais lucro do que esperteza.
+Lembrando: essa história é uma simulação. Valores e prazos de verdade variam muito, e revenda tem risco.
+E agora, com a moto na rua, o Caio teve uma ideia nova. Uma ideia que pode dar muito dinheiro. Ou muito problema.
+Se você quer ver o que o Caio vai fazer com essa moto, se inscreve no canal. E comenta: qual foi a melhor decisão dele?

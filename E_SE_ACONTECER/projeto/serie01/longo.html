@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Caio · vídeo longo</title>
+<style>
+@font-face{font-family:Oswald;font-weight:700;src:url(../fontes/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../fontes/inter-latin-600-normal.woff2)}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="tela"></canvas>
+<script src="../video06/bonecos.js"></script><script src="personagens.js"></script>
+<script src="longo_base.js"></script><script src="longo_tomadas.js"></script>
+<script>
+// Página de render do vídeo longo do Caio e dos Shorts cortados dele.
+// O modo vem do tamanho da janela: deitada (1920x1080) = vídeo longo; em pé (1080x1920) = Short.
+// renderizar.js chama prepararVideo(linha_tempo) e render(t).
+let L;
+const tela = document.getElementById('tela'), ctx = tela.getContext('2d');
+function ajustar() { MODO = innerWidth >= innerHeight ? 'h' : 'v'; W = MODO === 'h' ? 1920 : 1080; H = MODO === 'h' ? 1080 : 1920; tela.width = W; tela.height = H; }
+window.prepararVideo = d => {
+  ajustar(); L = d;
+  L.frases.forEach((f, k) => { f.palavras = L.palavras.filter(p => p.f === k); });
+  window.DURACAO = L.duracao;
+};
+function saldoEm(cap, i) { const s = SALDO[cap] || []; let v = null; for (let k = 0; k <= i && k < s.length; k++) if (s[k] !== undefined) v = s[k]; return v; }
+function fimShort(c, t) {
+  // Shorts: chamada para o vídeo completo nos últimos segundos
+  const l = t - (L.duracao - 3.2); if (l < 0) return; const k = pop(l / 0.4);
+  c.fillStyle = `rgba(12,8,18,${0.8 * Math.min(1, l / 0.3)})`; c.fillRect(0, 0, W, H);
+  c.save(); c.translate(W / 2, H * 0.45); c.scale(k, k);
+  txt(c, 'HISTÓRIA COMPLETA', 0, -80, 96, '#ffd23a'); txt(c, 'DO R$ 100 À MOTO', 0, 40, 84, '#fff'); txt(c, 'no canal · link no perfil', 0, 150, 44, '#d8d2e6', 600, 'Inter');
+  c.restore();
+}
+window.render = t => {
+  const c = ctx; c.setTransform(1, 0, 0, 1, 0, 0);
+  let cap = L.caps[0]; for (const k of L.caps) if (t >= k.a) cap = k;
+  if (cap.cartela && t < cap.fala - 0.05) { cartela(c, t, cap); return; }
+  let fi = -1; L.frases.forEach((f, k) => { if (f.cap === cap.n && t >= f.a - 0.08) fi = k; });
+  if (fi < 0) fi = L.frases.findIndex(f => f.cap === cap.n);
+  const F = L.frases[fi], lista = tomadasCap(cap.n, L.versao);
+  let tom = lista[F.i] || lista[lista.length - 1];
+  let inicio = F.a;
+  if (Array.isArray(tom)) { let esc = tom[0]; for (const s of tom.slice(1)) { const tp = palavraT(F, s.de); if (tp !== null && t >= tp - 0.08) { esc = s; inicio = tp; } } tom = esc; }
+  const l = Math.max(0, t - inicio + 0.08), prox = L.frases[fi + 1], dur = (prox && prox.cap === cap.n ? prox.a : cap.b) - inicio;
+  c.save(); const z = 1 + 0.04 * Math.min(1, l / Math.max(1, dur)); c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-W / 2, -H / 2);
+  tom(c, t, Math.max(0, t - F.a + 0.08), F); c.restore();
+  if (l < 0.12) { c.fillStyle = `rgba(255,255,255,${0.45 * (1 - l / 0.12)})`; c.fillRect(0, 0, W, H); }
+  interface_(c, saldoEm(cap.n, F.i), cap.dia !== '-' ? cap.dia : null);
+  if (!window.SEM_LEGENDA) legenda(c, t, L);
+  if (MODO === 'v' && L.caps.length === 1) fimShort(c, t);
+};
+// pré-visualização: longo.html?t=300 (abre a linha do tempo completa)
+const q = new URLSearchParams(location.search);
+if (q.get('t') !== null) fetch(q.get('lt') || '../../SERIE_01/LONGO/PROJETO/linha_tempo.json').then(r => r.json()).then(d => { prepararVideo(d); render(+q.get('t')); });
+</script></body></html>
