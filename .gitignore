@@ -1,2 +1,5 @@
 # Local secrets written by `elevenlabs onboard`
 /.env
+
+# Áudio montado do vídeo longo: regerável pelos scripts serie01_longo_*.py
+E_SE_ACONTECER/SERIE_01/LONGO/AUDIO/narracao*.wav
