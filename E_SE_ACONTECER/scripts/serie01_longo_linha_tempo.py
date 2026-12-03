@@ -1,12 +1,13 @@
 """Vídeo longo do Caio: junta a narração dos capítulos numa linha do tempo única.
 Uso: python3 serie01_longo_linha_tempo.py v1|v2            -> vídeo longo (cap. 03 na versão escolhida pela enquete)
      python3 serie01_longo_linha_tempo.py v1|v2 --cap 06    -> só um capítulo (para os Shorts)
-Grava SERIE_01/LONGO/PROJETO/linha_tempo[_capNN].json e AUDIO/narracao[_capNN].wav."""
+Grava SERIE_01/LONGO/PROJETO/linha_tempo_v1|_v2|_capNN.json e AUDIO/narracao_….wav."""
 import json, re, subprocess, sys, os
 B = '../SERIE_01/LONGO'
 V = sys.argv[1] if len(sys.argv) > 1 else 'v1'
 SO = sys.argv[sys.argv.index('--cap') + 1] if '--cap' in sys.argv else None
 CARTELA, RESPIRO, INICIO, FIM = 2.4, 0.5, 0.3, 4.0
+if SO: CARTELA = 1.0   # Shorts: cartela curta para não atrasar o gancho
 caps_info = []
 for l in open(f'{B}/ROTEIRO/roteiro_longo.txt'):
     m = re.match(r'## CAP (\d+) \| ([^|]+) \| (.*)', l)
@@ -47,7 +48,7 @@ for ci, c in enumerate(caps_info):
     t0 = fala0 + dur + RESPIRO
     caps.append({**c, 'a': a_cap, 'fala': fala0, 'b': t0, 'cartela': tem_cartela})
 dur_total = round(t0 + FIM - RESPIRO, 2)
-suf = f'_cap{SO}' if SO else ''
+suf = f'_cap{SO}' if SO else f'_{V}'   # vídeo longo: um arquivo por versão da enquete
 # narração montada (mono 48 kHz) com os silêncios das cartelas
 os.makedirs(f'{B}/PROJETO', exist_ok=True)
 saida = f'{B}/AUDIO/narracao{suf}.wav'

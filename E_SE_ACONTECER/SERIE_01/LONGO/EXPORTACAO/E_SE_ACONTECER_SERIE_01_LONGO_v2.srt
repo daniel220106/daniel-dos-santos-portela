@@ -1,0 +1,778 @@
+1
+00:00:00,300 --> 00:00:06,433
+Esse é o Caio. Dezessete anos, cem reais
+no bolso e um celular com a tela trincada.
+
+2
+00:00:06,453 --> 00:00:10,532
+Daqui a trinta dias, ele vai estar parado
+na frente de uma moto.
+
+3
+00:00:10,552 --> 00:00:12,981
+Comprada com dinheiro que ele mesmo fez.
+
+4
+00:00:13,001 --> 00:00:17,091
+Mas no dia doze, ele vai perder quase tudo
+o que juntou.
+
+5
+00:00:17,111 --> 00:00:20,307
+E tudo começou com uma bicicleta que
+ninguém queria.
+
+6
+00:00:20,327 --> 00:00:25,909
+Essa história é uma simulação.
+Personagens, valores e conversas são
+inventados.
+
+7
+00:00:28,539 --> 00:00:33,860
+Dia um. Rolando o Marketplace de
+madrugada, o Caio achou uma bicicleta por
+oitenta
+
+8
+00:00:33,880 --> 00:00:37,064
+reais. Pneu furado, toda suja.
+
+9
+00:00:37,084 --> 00:00:40,059
+Ele fez a conta: pneu, quinze reais.
+
+10
+00:00:40,079 --> 00:00:43,252
+Sabão, cinco. O resto era braço.
+
+11
+00:00:43,272 --> 00:00:46,259
+A dona Cida, avó dele, cruzou os braços.
+
+12
+00:00:46,279 --> 00:00:49,069
+Você vai gastar seu dinheiro numa
+bicicleta quebrada?
+
+13
+00:00:49,089 --> 00:00:52,628
+O Dudu, vizinho, foi mais direto: isso aí
+é sucata.
+
+14
+00:00:52,734 --> 00:00:55,118
+O Caio passou a tarde inteira na garagem.
+
+15
+00:00:55,138 --> 00:00:58,682
+Trocou o pneu, lavou, e tirou uma foto no
+sol.
+
+16
+00:00:58,702 --> 00:01:03,871
+Anunciou por duzentos e vinte. Em vinte
+minutos, doze mensagens.
+
+17
+00:01:03,891 --> 00:01:06,832
+Vendeu no mesmo dia, por duzentos reais.
+
+18
+00:01:06,852 --> 00:01:10,791
+Cem reais viraram duzentos. E o Caio
+entendeu uma coisa:
+
+19
+00:01:10,811 --> 00:01:13,287
+o valor não estava na bicicleta.
+
+20
+00:01:13,307 --> 00:01:16,672
+Estava no trabalho que ninguém quis ter.
+
+21
+00:01:19,321 --> 00:01:23,968
+Dia dois. Com duzentos reais, ele achou um
+iPhone por quatrocentos.
+
+22
+00:01:23,988 --> 00:01:26,488
+Sem caixa, sem nota, urgente.
+
+23
+00:01:26,508 --> 00:01:32,676
+Bom demais pra ser verdade. A dona Cida só
+falou uma coisa: pede o IMEI.
+
+24
+00:01:32,696 --> 00:01:37,634
+O IMEI é tipo o RG do celular. Aparece
+quando você digita asterisco,
+
+25
+00:01:37,654 --> 00:01:41,802
+jogo da velha, zero, seis, jogo da velha.
+
+26
+00:01:41,822 --> 00:01:44,745
+O vendedor enrolou. Depois eu mando.
+
+27
+00:01:44,794 --> 00:01:47,514
+Tem outro interessado, faz o Pix agora.
+
+28
+00:01:47,534 --> 00:01:50,335
+Pressa, sem nota e preço baixo demais.
+
+29
+00:01:50,355 --> 00:01:52,575
+Três sinais de golpe de uma vez.
+
+30
+00:01:52,595 --> 00:01:56,325
+O Caio consultou o número no site Celular
+Legal, da Anatel,
+
+31
+00:01:56,345 --> 00:01:59,657
+que é de graça. Resultado: impedido.
+
+32
+00:01:59,677 --> 00:02:01,677
+O celular tinha registro de roubo.
+
+33
+00:02:01,697 --> 00:02:07,083
+Ele não comprou. E foi a primeira vez que
+escutar a avó valeu dinheiro.
+
+34
+00:02:09,712 --> 00:02:14,916
+Dia três. A dona Cida abriu a garagem e
+tirou de lá uma vitrola antiga,
+
+35
+00:02:14,936 --> 00:02:16,043
+coberta de pó.
+
+36
+00:02:16,063 --> 00:02:19,874
+Se você é tão bom de vender, vende isso
+aqui pra mim.
+
+37
+00:02:19,894 --> 00:02:25,307
+O Caio perguntou pro ChatGPT. A resposta:
+uma vitrola dessas pode valer até mil e
+
+38
+00:02:25,327 --> 00:02:28,228
+quinhentos reais. A dona Cida riu.
+
+39
+00:02:28,276 --> 00:02:31,774
+Nesse estado? Não vale nem duzentos.
+
+40
+00:02:31,794 --> 00:02:33,899
+Ele anunciou por mil e quinhentos.
+
+41
+00:02:33,919 --> 00:02:37,765
+Dois dias depois, uma única mensagem: dou
+duzentos.
+
+42
+00:02:37,785 --> 00:02:43,390
+E vocês mandaram ele aceitar. Duzentos
+reais, na hora, sem dor de cabeça.
+
+43
+00:02:43,497 --> 00:02:47,320
+Uma semana depois, a mesma vitrola
+apareceu num anúncio.
+
+44
+00:02:47,340 --> 00:02:51,046
+Limpinha, tocando. Por mil e duzentos.
+
+45
+00:02:51,066 --> 00:02:54,309
+A dona Cida deu metade dos duzentos pro
+Caio.
+
+46
+00:02:54,329 --> 00:02:58,402
+E ele aprendeu: às vezes a pressa custa
+mil reais.
+
+47
+00:03:01,043 --> 00:03:04,262
+Dia seis. Saldo: trezentos reais.
+
+48
+00:03:04,282 --> 00:03:08,628
+Na feira de domingo, um senhor vendia uma
+caixa inteira:
+
+49
+00:03:08,648 --> 00:03:14,711
+um videogame antigo, dois controles e seis
+jogos. Tudo por duzentos e cinquenta.
+
+50
+00:03:14,731 --> 00:03:19,204
+O Dudu achou caro. O Caio achou que estava
+barato.
+
+51
+00:03:19,224 --> 00:03:21,619
+Porque ninguém compra uma caixa de tralha.
+
+52
+00:03:21,639 --> 00:03:23,813
+Mas muita gente compra um controle.
+
+53
+00:03:23,833 --> 00:03:27,830
+Ele separou tudo. Videogame, duzentos e
+cinquenta.
+
+54
+00:03:27,850 --> 00:03:32,520
+Cada controle, sessenta. Cada jogo, vinte
+e cinco.
+
+55
+00:03:32,540 --> 00:03:36,816
+Em três dias, vendeu peça por peça.
+Quinhentos e vinte reais.
+
+56
+00:03:36,836 --> 00:03:41,977
+O Dudu ficou olhando o celular do Caio
+vibrar e falou: Caio, me põe nessa.
+
+57
+00:03:44,616 --> 00:03:47,638
+Dia nove. Saldo: quinhentos e setenta.
+
+58
+00:03:47,658 --> 00:03:53,489
+O Dudu tem dezenove anos, carteira de
+motorista e um tio com uma caminhonete de
+carreto.
+
+59
+00:03:53,509 --> 00:03:58,737
+O Caio tem o olho pro negócio. Os dois
+apertaram a mão: lucro dividido no meio.
+
+60
+00:03:58,757 --> 00:04:02,789
+O primeiro negócio da sociedade: uma
+geladeira que não gelava direito,
+
+61
+00:04:02,809 --> 00:04:04,507
+por duzentos e cinquenta.
+
+62
+00:04:04,527 --> 00:04:10,219
+O Caio pesquisou. O problema era só a
+borracha da porta. Sessenta reais.
+
+63
+00:04:10,239 --> 00:04:15,676
+Com borracha nova, limpa e com foto boa, a
+geladeira foi vendida por oitocentos e
+
+64
+00:04:15,696 --> 00:04:16,605
+cinquenta.
+
+65
+00:04:16,625 --> 00:04:20,401
+Quinhentos e quarenta de lucro. Metade pra
+cada um.
+
+66
+00:04:20,421 --> 00:04:23,919
+Saldo do Caio: oitocentos e quarenta
+reais.
+
+67
+00:04:23,939 --> 00:04:26,914
+Ele nunca tinha visto tanto dinheiro na
+conta.
+
+68
+00:04:26,934 --> 00:04:28,802
+E foi aí que ele relaxou.
+
+69
+00:04:31,427 --> 00:04:37,351
+Dia doze. O Caio tinha comprado um
+patinete elétrico parado por quinhentos
+reais.
+
+70
+00:04:37,371 --> 00:04:39,854
+Bateria boa, só um fio solto.
+
+71
+00:04:39,902 --> 00:04:43,302
+Cem reais de conserto, e ele anunciou por
+mil.
+
+72
+00:04:43,408 --> 00:04:47,893
+Uma moça respondeu na hora. Educada,
+rápida, sem pedir desconto.
+
+73
+00:04:47,913 --> 00:04:50,355
+Ela mandou um motoboy buscar.
+
+74
+00:04:50,375 --> 00:04:53,687
+Antes do motoboy chegar, chegou o
+comprovante do Pix.
+
+75
+00:04:53,707 --> 00:04:57,565
+Mil reais. Nome, data, hora. Tudo
+certinho.
+
+76
+00:04:57,585 --> 00:05:00,664
+O Caio entregou o patinete. O motoboy foi
+embora.
+
+77
+00:05:00,684 --> 00:05:02,394
+E o dinheiro nunca caiu.
+
+78
+00:05:02,414 --> 00:05:05,779
+O comprovante era falso. Uma imagem
+editada.
+
+79
+00:05:05,944 --> 00:05:08,826
+A moça bloqueou o Caio em todo lugar.
+
+80
+00:05:08,846 --> 00:05:14,910
+Seiscentos reais de prejuízo. De
+oitocentos e quarenta, sobraram duzentos e
+quarenta.
+
+81
+00:05:14,930 --> 00:05:18,214
+Naquela noite, o Caio apagou o aplicativo.
+
+82
+00:05:20,851 --> 00:05:26,752
+Dia treze. A dona Cida achou o Caio
+sentado no escuro, olhando a parede.
+
+83
+00:05:26,772 --> 00:05:30,560
+Ele falou que ia desistir. Que aquilo não
+era pra ele.
+
+84
+00:05:30,580 --> 00:05:33,393
+Ela sentou do lado e contou uma história.
+
+85
+00:05:33,413 --> 00:05:36,830
+Quando era moça, vendia bolo na porta da
+fábrica.
+
+86
+00:05:36,850 --> 00:05:41,353
+Um dia, um homem levou vinte bolos fiado e
+nunca voltou.
+
+87
+00:05:41,401 --> 00:05:44,801
+E eu parei de vender bolo? Parei de vender
+fiado.
+
+88
+00:05:44,849 --> 00:05:48,672
+O golpe não foi culpa sua, Caio. Mas a
+regra agora é sua.
+
+89
+00:05:48,692 --> 00:05:52,272
+E a regra ficou assim: comprovante não é
+dinheiro.
+
+90
+00:05:52,292 --> 00:05:57,503
+Só entrega quando o Pix aparecer no
+extrato, dentro do aplicativo do banco.
+
+91
+00:05:57,551 --> 00:06:01,049
+No dia seguinte, os dois foram fazer o
+boletim de ocorrência.
+
+92
+00:06:01,069 --> 00:06:03,830
+E o Caio instalou o aplicativo de novo.
+
+93
+00:06:06,462 --> 00:06:11,794
+Dia quinze. Saldo: duzentos e quarenta.
+Quase voltando pro começo.
+
+94
+00:06:11,814 --> 00:06:17,576
+Só que a dona Cida tinha uma arma secreta:
+o grupo de mensagens das vizinhas da rua.
+
+95
+00:06:17,596 --> 00:06:22,877
+Ela mandou uma mensagem só: meu neto vende
+as coisas que vocês não usam.
+
+96
+00:06:22,925 --> 00:06:25,083
+Fica com vinte por cento.
+
+97
+00:06:25,189 --> 00:06:30,811
+Em uma hora, tinha liquidificador, berço,
+bicicleta de criança e um sofá esperando.
+
+98
+00:06:30,831 --> 00:06:35,792
+O Caio não gastou nenhum real. Só tirou
+foto, anunciou e entregou.
+
+99
+00:06:35,812 --> 00:06:41,283
+Em três dias, duzentos e sessenta reais de
+comissão. Saldo: quinhentos.
+
+100
+00:06:41,303 --> 00:06:45,637
+E sem perceber, ele tinha descoberto o
+negócio mais seguro de todos:
+
+101
+00:06:45,657 --> 00:06:48,000
+vender o que é dos outros.
+
+102
+00:06:50,635 --> 00:06:54,748
+Dia dezoito. O Caio viu um anúncio de dez
+fones de ouvido,
+
+103
+00:06:54,768 --> 00:06:57,367
+originais, por trinta reais cada.
+
+104
+00:06:57,415 --> 00:07:00,739
+Na loja, cada um custava cento e
+cinquenta.
+
+105
+00:07:00,759 --> 00:07:03,764
+Ele comprou os dez. Trezentos reais.
+
+106
+00:07:03,812 --> 00:07:06,497
+Quando a caixa chegou, ele percebeu na
+hora.
+
+107
+00:07:06,517 --> 00:07:10,329
+A embalagem torta, o som fino. Eram
+falsificados.
+
+108
+00:07:10,349 --> 00:07:14,903
+O Dudu deu a ideia: fala que é original,
+ninguém vai perceber.
+
+109
+00:07:14,923 --> 00:07:19,849
+O Caio pensou por um minuto. E anunciou do
+jeito certo: fone genérico,
+
+110
+00:07:19,869 --> 00:07:21,451
+vinte e cinco reais.
+
+111
+00:07:21,471 --> 00:07:24,249
+Vendeu os dez. Perdeu cinquenta reais.
+
+112
+00:07:24,269 --> 00:07:29,880
+Mas cinco compradores voltaram pra deixar
+avaliação. Vendedor honesto. Recomendo.
+
+113
+00:07:29,900 --> 00:07:34,728
+E no Marketplace, cinco estrelas valem
+mais do que cinquenta reais.
+
+114
+00:07:37,369 --> 00:07:41,280
+Dia vinte e um. Saldo: quatrocentos e
+cinquenta.
+
+115
+00:07:41,328 --> 00:07:47,061
+Uma das vizinhas comentou que o notebook
+da filha estava tão lento que ia jogar
+fora.
+
+116
+00:07:47,168 --> 00:07:50,143
+O Caio ofereceu quatrocentos reais.
+
+117
+00:07:50,163 --> 00:07:53,238
+O primo do Dudu entende de computador.
+
+118
+00:07:53,345 --> 00:07:55,914
+Disse que o problema era o disco velho.
+
+119
+00:07:55,934 --> 00:08:00,058
+Um disco novo, tipo SSD, custava cento e
+cinquenta.
+
+120
+00:08:00,078 --> 00:08:04,830
+Trocaram o disco, limparam tudo, e o
+notebook ligava em vinte segundos.
+
+121
+00:08:04,850 --> 00:08:09,904
+Vendido por mil e trezentos reais. Saldo:
+mil e duzentos.
+
+122
+00:08:09,924 --> 00:08:14,270
+O Caio fez a conta e achou o padrão:
+computador lento é barato.
+
+123
+00:08:14,290 --> 00:08:17,706
+Computador rápido é caro. E a diferença é
+uma peça.
+
+124
+00:08:17,726 --> 00:08:21,445
+Dia vinte e três. Ele comprou mais dois,
+por oitocentos.
+
+125
+00:08:21,465 --> 00:08:26,239
+Gastou trezentos em peças. Vendeu os dois
+por dois mil e seiscentos.
+
+126
+00:08:26,259 --> 00:08:31,324
+E dessa vez, antes de entregar, ele abriu
+o extrato. O dinheiro estava lá.
+
+127
+00:08:31,344 --> 00:08:34,883
+Saldo: dois mil e setecentos.
+
+128
+00:08:37,529 --> 00:08:41,324
+Dia vinte e seis. O celular do Caio não
+parava.
+
+129
+00:08:41,430 --> 00:08:44,301
+A moça da geladeira indicou ele pra irmã.
+
+130
+00:08:44,321 --> 00:08:46,751
+O comprador do videogame queria mais
+jogos.
+
+131
+00:08:46,771 --> 00:08:49,131
+As vizinhas mandavam coisas todo dia.
+
+132
+00:08:49,151 --> 00:08:52,079
+As cinco estrelas tinham virado vinte e
+três.
+
+133
+00:08:52,099 --> 00:08:54,773
+Em três dias, mais nove vendas.
+
+134
+00:08:54,793 --> 00:08:57,640
+Saldo: quatro mil e duzentos reais.
+
+135
+00:08:57,660 --> 00:08:59,795
+E foi aí que ele viu a moto.
+
+136
+00:09:02,424 --> 00:09:07,942
+Dia vinte e oito. Uma moto cento e
+cinquenta, ano dois mil e doze,
+
+137
+00:09:07,962 --> 00:09:12,458
+na garagem do seu Jorge, três ruas pra
+baixo. Seis mil reais.
+
+138
+00:09:12,478 --> 00:09:15,686
+O Caio tinha quatro mil e duzentos.
+Faltava muito.
+
+139
+00:09:15,706 --> 00:09:20,376
+Mas a dona Cida é a melhor negociadora do
+bairro. E ela foi junto.
+
+140
+00:09:20,396 --> 00:09:24,295
+Ela olhou o pneu. Careca. Olhou a
+corrente.
+
+141
+00:09:24,344 --> 00:09:29,520
+Gasta. Pediu o documento e conferiu se
+tinha multa ou dívida atrasada.
+
+142
+00:09:29,765 --> 00:09:33,820
+Seu Jorge, essa moto precisa de quinhentos
+reais de peça.
+
+143
+00:09:33,840 --> 00:09:36,363
+E o senhor quer vender hoje ou daqui a
+três meses?
+
+144
+00:09:36,383 --> 00:09:38,116
+Cinco mil. Fechado.
+
+145
+00:09:38,136 --> 00:09:40,113
+Ainda faltavam oitocentos.
+
+146
+00:09:40,133 --> 00:09:42,795
+Foi aí que o Dudu tirou a carteira do
+bolso.
+
+147
+00:09:42,815 --> 00:09:48,124
+Eu entro com os oitocentos. Mas a moto vai
+trabalhar: a gente faz entrega e carreto
+
+148
+00:09:48,144 --> 00:09:49,273
+pequeno com ela.
+
+149
+00:09:49,293 --> 00:09:52,507
+E tinha um detalhe que o Caio não podia
+ignorar.
+
+150
+00:09:55,140 --> 00:10:02,005
+Dia trinta. A moto estava parada na frente
+da casa da dona Cida, lavada e brilhando.
+
+151
+00:10:02,025 --> 00:10:03,857
+Mas o Caio não subiu nela.
+
+152
+00:10:03,964 --> 00:10:09,900
+Ele tem dezessete anos. Sem habilitação,
+não pode pilotar. Nem na rua de casa.
+
+153
+00:10:09,920 --> 00:10:12,373
+A moto ficou no nome da dona Cida.
+
+154
+00:10:12,393 --> 00:10:15,113
+Quem pilota é o Dudu, que tem carteira.
+
+155
+00:10:15,133 --> 00:10:18,909
+E o Caio já se inscreveu na autoescola,
+pra quando fizer dezoito.
+
+156
+00:10:18,929 --> 00:10:22,113
+Cem reais. Trinta dias. Uma moto.
+
+157
+00:10:22,133 --> 00:10:25,283
+E o que ele levou de verdade foram três
+regras.
+
+158
+00:10:25,303 --> 00:10:28,789
+Um: se está barato demais, desconfia e
+confere.
+
+159
+00:10:28,809 --> 00:10:31,413
+Dois: comprovante não é dinheiro.
+
+160
+00:10:31,433 --> 00:10:33,758
+Só entrega quando aparecer no extrato.
+
+161
+00:10:33,778 --> 00:10:37,810
+Três: honestidade dá mais lucro do que
+esperteza.
+
+162
+00:10:37,830 --> 00:10:40,933
+Lembrando: essa história é uma simulação.
+
+163
+00:10:40,953 --> 00:10:45,078
+Valores e prazos de verdade variam muito,
+e revenda tem risco.
+
+164
+00:10:45,098 --> 00:10:48,974
+E agora, com a moto na rua, o Caio teve
+uma ideia nova.
+
+165
+00:10:49,022 --> 00:10:53,194
+Uma ideia que pode dar muito dinheiro. Ou
+muito problema.
+
+166
+00:10:53,214 --> 00:10:57,954
+Se você quer ver o que o Caio vai fazer
+com essa moto, se inscreve no canal.
+
+167
+00:10:57,974 --> 00:11:01,432
+E comenta: qual foi a melhor decisão dele?
