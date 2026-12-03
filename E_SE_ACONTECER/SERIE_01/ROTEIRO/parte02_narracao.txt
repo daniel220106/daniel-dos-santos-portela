@@ -1,0 +1,33 @@
+# SÉRIE 1 · "O Caio do Marketplace" · Parte 2 (rascunho para aprovação)
+# Vencedora da enquete da Parte 1, nas três redes: opção 2, "Escuta a dona Cida".
+# Vertical 1080x1920, ~65 s, narrador Will (ElevenLabs, 1,1x), legenda palavra por palavra.
+# Simulação fictícia: personagens, valores e conversas inventados.
+# Fato de segurança conferido (03/12/2026): consulta gratuita do IMEI no Celular Legal (Anatel);
+# aparelho com registro de roubo aparece como "impedido"; *#06# mostra o IMEI na tela.
+
+[0 · tela "VOCÊS ESCOLHERAM: 2" + Caio e Cida lado a lado]
+Vocês escolheram. O Caio escutou a dona Cida. E isso salvou ele.
+[1 · celular com o anúncio: iPhone, R$ 600, "quase novo"]
+O anúncio era um iPhone quase novo, por seiscentos reais.
+[2 · close da Cida, dedo levantado]
+A dona Cida só falou uma coisa: pede o IMEI.
+[3 · tela do celular mostrando *#06# e um número]
+O IMEI é tipo o RG do celular. Aparece quando você digita asterisco, jogo da velha, zero, seis, jogo da velha.
+[4 · conversa no chat com o vendedor, mensagens chegando]
+O vendedor enrolou. Nota não tenho. Mas tem outro interessado, faz o Pix agora.
+[5 · três placas vermelhas aparecendo: PRESSA · SEM NOTA · BARATO DEMAIS]
+Pressa, sem nota e preço baixo demais. Três sinais de golpe de uma vez.
+[6 · Caio no celular, site de consulta, barra carregando]
+Mesmo assim, o Caio pegou o número e consultou no site Celular Legal, da Anatel. É de graça.
+[7 · resultado grande em vermelho: IMPEDIDO]
+Resultado: impedido. O celular tinha registro de roubo.
+[8 · Caio aliviado segurando as notas, contador fica em R$ 200]
+O Caio não comprou. E os duzentos reais continuaram no bolso.
+[9 · close da Cida com o sorrisinho]
+A dona Cida nem precisou falar nada. Só deu aquele sorrisinho.
+[10 · portão da garagem abrindo, poeira, vitrola antiga]
+Aí ela abriu a garagem. E lá dentro tinha uma vitrola antiga, coberta de pó.
+[11 · Cida entregando a vitrola pro Caio]
+Se você é tão bom de vender, vende isso aqui pra mim.
+[12 · enquete: 1 verde "VENDE RÁPIDO POR R$ 150" · 2 vermelho "PESQUISA QUANTO VALE"]
+E aí? O Caio vende rápido por cento e cinquenta... ou pesquisa quanto ela vale de verdade? Comenta um ou dois!
