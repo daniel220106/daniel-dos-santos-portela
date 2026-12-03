@@ -55,19 +55,41 @@ def tp(raiz):
     for p in P:
         if p['t'].lower().startswith(raiz): return p['a']
 for f in F[1:]: add(fx, whoosh(), f['a'] - 0.25, 0.35)
-add(fx, ding(), tp('trincada') - 0.1, 0.25)
-add(fx, pop_(), tp('furado'), 0.5)
-add(fx, ding(1568), F[2]['a'] + 0.3, 0.35)                                       # ideia
-add(fx, pop_(), tp('sucata'), 0.6)
-for r in ['quinze', 'cinco']: add(fx, caixa_reg(), tp(r) + 0.45, 0.12)
-add(fx, clique(), F[6]['a'] + 0.9, 0.9)                                         # foto
-add(fx, pop_(), tp('anunciou'), 0.5)
-f7 = F[7]; dur7 = f7['b'] - f7['a'] - 0.4
-for i in range(12): add(fx, ding(1760), f7['a'] + 0.08 + dur7 * (1 - (1 - i / 12) ** 0.5) * 0.98, 0.22)
-add(fx, caixa_reg(), tp('vendeu') + 0.2, 0.5)
-add(fx, sobe(), F[9]['a'] + 0.9, 0.35); add(fx, caixa_reg(), F[9]['a'] + 2.2, 0.5)
-add(fx, pop_(), F[10]['a'] + 2.2, 0.5)
-for r in ['compra', 'escuta', 'comenta']: add(fx, pop_(), tp(r) - 0.12, 0.6)
+if N == '01':
+    add(fx, ding(), tp('trincada') - 0.1, 0.25)
+    add(fx, pop_(), tp('furado'), 0.5)
+    add(fx, ding(1568), F[2]['a'] + 0.3, 0.35)                                       # ideia
+    add(fx, pop_(), tp('sucata'), 0.6)
+    for r in ['quinze', 'cinco']: add(fx, caixa_reg(), tp(r) + 0.45, 0.12)
+    add(fx, clique(), F[6]['a'] + 0.9, 0.9)                                         # foto
+    add(fx, pop_(), tp('anunciou'), 0.5)
+    f7 = F[7]; dur7 = f7['b'] - f7['a'] - 0.4
+    for i in range(12): add(fx, ding(1760), f7['a'] + 0.08 + dur7 * (1 - (1 - i / 12) ** 0.5) * 0.98, 0.22)
+    add(fx, caixa_reg(), tp('vendeu') + 0.2, 0.5)
+    add(fx, sobe(), F[9]['a'] + 0.9, 0.35); add(fx, caixa_reg(), F[9]['a'] + 2.2, 0.5)
+    add(fx, pop_(), F[10]['a'] + 2.2, 0.5)
+    for r in ['compra', 'escuta', 'comenta']: add(fx, pop_(), tp(r) - 0.12, 0.6)
+elif N == '02':
+    def tp2(raiz, f=None, ult=False):
+        ws = [p for p in P if p['t'].lower().startswith(raiz) and (f is None or p['f'] == f)]
+        return (ws[-1] if ult else ws[0])['a']
+    add(fx, ding(1046), F[0]['a'] + 0.15, 0.4)                                   # vocês escolheram: 2
+    for r in ['caixa', 'nota']: add(fx, pop_(), tp2(r, 1), 0.5)
+    add(fx, ding(1568), tp2('imei', 2), 0.35)
+    for r in ['asterisco', 'jogo', 'zero', 'seis']: add(fx, clique(), tp2(r, 3), 0.7)
+    add(fx, clique(), tp2('jogo', 3, ult=True), 0.7)
+    for r in ['depois', 'outro', 'pix']: add(fx, ding(1760), tp2(r, 4), 0.22)
+    for r in ['pressa', 'sem', 'preço']: add(fx, pop_(), tp2(r, 5), 0.6)
+    add(fx, sobe(2.5), tp2('consultou', 6) + 0.3, 0.25)
+    add(fx, whoosh(0.5), tp2('impedido', 7) - 0.1, 0.6); add(fx, ding(220), tp2('impedido', 7), 0.5)
+    add(fx, caixa_reg(), F[8]['a'] + 1.6, 0.4)
+    add(fx, ding(1320), F[9]['a'] + 2.4, 0.25)
+    add(fx, whoosh(1.6), F[10]['a'] + 0.3, 0.4)                                  # portão subindo
+    add(fx, pop_(), tp2('vitrola', 10), 0.5)
+    add(fx, ding(1568), tp2('resposta', 12), 0.3); add(fx, caixa_reg(), tp2('mil', 12) + 0.3, 0.35)
+    add(fx, pop_(), tp2('mil', 13), 0.5); add(fx, pop_(), tp2('nem', 13), 0.6)
+    add(fx, whoosh(), tp2('dois', 14) - 0.2, 0.4); add(fx, ding(1760), tp2('dou', 14), 0.3)
+    for r in ['espera', 'aceita', 'comenta']: add(fx, pop_(), tp2(r, 15) - 0.12, 0.6)
 
 def salvar(arq, x):
     import wave

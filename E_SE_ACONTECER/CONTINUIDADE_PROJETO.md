@@ -4,6 +4,14 @@ Atualizado em 02/12/2026, no fim da sessão `session_0176vtWdHsDHoiEjZ5iFUeLW`.
 Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel220106/daniel-dos-santos-portela`.
 **Leia este arquivo e o `CLAUDE.md` antes de fazer qualquer coisa.**
 
+> **SÉRIE 1 VERTICAL "O Caio do Marketplace" (03/12/2026): formato que está dando mais resultado.**
+> - Formato: vertical 1080x1920, personagem fixo (Caio, Vó Cida, Dudu), narrador ElevenLabs "Will Deep" (`CstacWqMhJQlnfLPxRG4`, eleven_multilingual_v2, speed 1,1, mp3 128 kbps; plano Starter pago pelo usuário), legenda palavra por palavra, final com enquete "Comenta 1 ou 2" que decide a próxima parte.
+> - A chave da ElevenLabs fica nos segredos de rede do ambiente (host api.elevenlabs.io, header xi-api-key); os scripts mandam `xi-api-key: proxy-injected`. Nunca ler `.env`.
+> - Pipeline: `SERIE_01/ROTEIRO/parteNN_falas.txt` (uma frase por linha) → `scripts/serie01_narracao.py NN` → `serie01_linha_tempo.py NN` → cenas `projeto/serie01/cenasNN.js` + `parteNN.html` → `serie01_som.py NN` → `renderizar.js ... --largura 1080 --altura 1920` → mux em `SERIE_01/EXPORTACAO/`.
+> - Parte 1 postada pelo usuário no Instagram novo (@vocedecide.historias._), TikTok e YouTube Shorts. Resultados informados em 03/12: Insta 869 views (conta nova), TikTok 122 views com 12% de curtidas, Shorts 1,1 mil (o melhor Short do canal). Venceu a opção 2 (escuta a dona Cida) nas três redes.
+> - Parte 2 (03/12): IMEI/Celular Legal (Anatel, conferido) → IMPEDIDO; vitrola da dona Cida; IA diz até R$ 1.500; enquete "1 espera os R$ 1.500 / 2 aceita os R$ 200". Whisper ouve "IMEI" como "e-mail" (limitação do Whisper; a tela mostra IMEI escrito).
+> - Créditos ElevenLabs no ciclo atual (consulta de 03/12 pela API): 2.588 de 40.000.
+
 > **VÍDEO 6 PUBLICADO pelo usuário em 02/12/2026: https://youtu.be/Wvsj4cV6SJY ("E se o seu salário DOBRASSE por 30 dias?"). Pendências do usuário: subir o SRT no YouTube Studio e fixar comentário.**
 >
 > **ATUALIZAÇÃO (02/12, ~09h UTC): VÍDEO 6 REFEITO COM NARRADOR NOVO (15:28).**
