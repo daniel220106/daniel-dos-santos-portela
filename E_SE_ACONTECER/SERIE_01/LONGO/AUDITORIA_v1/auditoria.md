@@ -1,0 +1,74 @@
+# Auditoria do arquivo final
+
+- Arquivo: `SERIE_01/LONGO/EXPORTACAO/E_SE_ACONTECER_SERIE_01_LONGO_v1_1080p.mp4`
+- Duração: 665.76 s · sincronia A/V: 0.027 s
+- Volume: -14.4 LUFS · pico -1.3 dBFS
+- Decodificação integral: sem erros
+- Falas: 109 · precisão média no áudio final: 87.0%
+- Legenda: 167 blocos
+- Tom médio por personagem (Hz): {'narrador': 113}
+
+## Problemas (63)
+- [silencio] 662.89 s: 2.9s de silêncio
+- [voz_trocada?] 6.45 s: narrador com tom 73 Hz (o dele é ~113 Hz): "Daqui a trinta dias, ele vai estar parado na frent"
+- [voz_trocada?] 37.08 s: narrador com tom 71 Hz (o dele é ~113 Hz): "Ele fez a conta: pneu, quinze reais. Sabão, cinco."
+- [fala] 58.7 s: narrador: "Anunciou por duzentos e vinte. Em vinte minutos, doze mensagens." → ouvido "Anunciou por 220. Em 20 minutos, 12 mensagens." (67%)
+- [fala] 63.89 s: narrador: "Vendeu no mesmo dia, por duzentos reais." → ouvido "Vendeu no mesmo dia por R$ 200,00" (67%)
+- [voz_trocada?] 79.32 s: narrador com tom 173 Hz (o dele é ~113 Hz): "Dia dois. Com duzentos reais, ele achou um iPhone "
+- [voz_trocada?] 136.12 s: narrador com tom 261 Hz (o dele é ~113 Hz): "Se você é tão bom de vender, vende isso aqui pra m"
+- [fala] 139.29 s: narrador: "O Caio perguntou pro ChatGPT. A resposta: uma vitrola dessas pode valer até mil e quinhentos reais. A dona Cida riu. Nesse estado? Não vale nem duzentos." → ouvido "O Caio perguntou pro chat GPT, a resposta, uma vitrola dessas pode valer até R$ 1.500,00.  A dona cida riu, nesse estado, não vale nem R$ 200,00." (74%)
+- [fala] 150.85 s: narrador: "Ele anunciou por mil e quinhentos. Dois dias depois, uma única mensagem: dou duzentos." → ouvido "Ele anunciou por 1.500. Dois dias depois, uma única mensagem.  Dou 200." (74%)
+- [fala] 181.7 s: narrador: "Dia seis. Saldo: trezentos reais." → ouvido "Dia 6  Saldo 300 reais" (60%)
+- [voz_trocada?] 181.7 s: narrador com tom 75 Hz (o dele é ~113 Hz): "Dia seis. Saldo: trezentos reais."
+- [fala] 204.49 s: narrador: "Ele separou tudo. Videogame, duzentos e cinquenta. Cada controle, sessenta. Cada jogo, vinte e cinco." → ouvido "Ele separou tudo, videogame 250, cada controle 60, cada jogo 25." (62%)
+- [fala] 213.19 s: narrador: "Em três dias, vendeu peça por peça. Quinhentos e vinte reais." → ouvido "Em 3 dias, vendeu peça por peça, R$ 520." (60%)
+- [fala] 225.27 s: narrador: "Dia nove. Saldo: quinhentos e setenta." → ouvido "Dia 9  Saldo 570" (40%)
+- [voz_trocada?] 225.27 s: narrador com tom 71 Hz (o dele é ~113 Hz): "Dia nove. Saldo: quinhentos e setenta."
+- [voz_trocada?] 234.16 s: narrador com tom 75 Hz (o dele é ~113 Hz): "O Caio tem o olho pro negócio. Os dois apertaram a"
+- [fala] 257.28 s: narrador: "Quinhentos e quarenta de lucro. Metade pra cada um." → ouvido "540 de lucro, metade para cada um." (62%)
+- [voz_trocada?] 267.59 s: narrador com tom 166 Hz (o dele é ~113 Hz): "E foi aí que ele relaxou."
+- [voz_trocada?] 272.08 s: narrador com tom 178 Hz (o dele é ~113 Hz): "Dia doze. O Caio tinha comprado um patinete elétri"
+- [voz_trocada?] 291.03 s: narrador com tom 184 Hz (o dele é ~113 Hz): "Antes do motoboy chegar, chegou o comprovante do P"
+- [fala] 309.5 s: narrador: "Seiscentos reais de prejuízo. De oitocentos e quarenta, sobraram duzentos e quarenta." → ouvido "R$ 600,00 de prejuízo  De R$ 840,00 sobraram R$ 240,00" (32%)
+- [voz_trocada?] 327.43 s: narrador com tom 169 Hz (o dele é ~113 Hz): "Ele falou que ia desistir. Que aquilo não era pra "
+- [voz_trocada?] 342.05 s: narrador com tom 211 Hz (o dele é ~113 Hz): "E eu parei de vender bolo? Parei de vender fiado."
+- [voz_trocada?] 345.5 s: narrador com tom 184 Hz (o dele é ~113 Hz): "O golpe não foi culpa sua, Caio. Mas a regra agora"
+- [voz_trocada?] 349.35 s: narrador com tom 167 Hz (o dele é ~113 Hz): "E a regra ficou assim: comprovante não é dinheiro."
+- [fala] 367.11 s: narrador: "Dia quinze. Saldo: duzentos e quarenta. Quase voltando pro começo." → ouvido "Dia 15, saldo 240, quase voltando para o começo." (63%)
+- [fala] 396.46 s: narrador: "Em três dias, duzentos e sessenta reais de comissão. Saldo: quinhentos." → ouvido "Em 3 dias, R$ 260,00 de comissão.  Saldo, R$ 500,00." (44%)
+- [fala] 421.41 s: narrador: "Ele comprou os dez. Trezentos reais." → ouvido "Ele comprou os 10, 300 reais." (67%)
+- [fala] 458.02 s: narrador: "Dia vinte e um. Saldo: quatrocentos e cinquenta." → ouvido "dia 21, saldo 450" (33%)
+- [voz_trocada?] 480.73 s: narrador com tom 196 Hz (o dele é ~113 Hz): "Trocaram o disco, limparam tudo, e o notebook liga"
+- [fala] 485.5 s: narrador: "Vendido por mil e trezentos reais. Saldo: mil e duzentos." → ouvido "Vendido por R$ 1.300.  Saldo R$ 1.200." (32%)
+- [fala] 498.38 s: narrador: "Dia vinte e três. Ele comprou mais dois, por oitocentos. Gastou trezentos em peças. Vendeu os dois por dois mil e seiscentos." → ouvido "Dia 23, ele comprou mais dois por 800, gastou 300 em peças, vendeu os dois por 2600." (67%)
+- [fala] 512.0 s: narrador: "Saldo: dois mil e setecentos." → ouvido "Saldo R$ 2.700" (44%)
+- [voz_trocada?] 512.0 s: narrador com tom 74 Hz (o dele é ~113 Hz): "Saldo: dois mil e setecentos."
+- [voz_trocada?] 518.18 s: narrador com tom 71 Hz (o dele é ~113 Hz): "Dia vinte e seis. O celular do Caio não parava."
+- [fala] 529.8 s: narrador: "As cinco estrelas tinham virado vinte e três." → ouvido "As cinco estrelas tinham virado 23." (71%)
+- [fala] 532.75 s: narrador: "Em três dias, mais nove vendas. Saldo: quatro mil e duzentos reais." → ouvido "Em 3 dias, mais 9 vendas.  Saldo, R$ 4.200." (55%)
+- [voz_trocada?] 532.75 s: narrador com tom 72 Hz (o dele é ~113 Hz): "Em três dias, mais nove vendas. Saldo: quatro mil "
+- [voz_trocada?] 538.31 s: narrador com tom 187 Hz (o dele é ~113 Hz): "E foi aí que ele viu a moto."
+- [fala] 543.08 s: narrador: "Dia vinte e oito. Uma moto cento e cinquenta, ano dois mil e doze, na garagem do seu Jorge, três ruas pra baixo. Seis mil reais." → ouvido "dia 28 uma moto 150 ano 2012 na garagem do seu jorge três ruas para baixo 6 mil reais" (62%)
+- [voz_trocada?] 577.04 s: narrador com tom 70 Hz (o dele é ~113 Hz): "Cinco mil. Fechado."
+- [fala] 578.79 s: narrador: "Ainda faltavam oitocentos." → ouvido "ainda faltavam 800." (67%)
+- [voz_trocada?] 602.68 s: narrador com tom 179 Hz (o dele é ~113 Hz): "Mas o Caio não subiu nela."
+- [fala] 619.58 s: narrador: "Cem reais. Trinta dias. Uma moto." → ouvido "R$ 100, 30 dias  Uma moto" (67%)
+- [voz_trocada?] 629.46 s: narrador com tom 175 Hz (o dele é ~113 Hz): "Dois: comprovante não é dinheiro. Só entrega quand"
+- [legenda] 20.33 s: bloco 6 longo: 'Essa história é uma simulação.\nPersonagens, valores e conversas são\ninventados.'
+- [legenda] 28.54 s: bloco 7 longo: 'Dia um. Rolando o Marketplace de\nmadrugada, o Caio achou uma bicicleta por\noitenta'
+- [legenda] 49.09 s: bloco 13 fora de qualquer fala: 'O Dudu, vizinho, foi mais direto: isso aí\né sucata.'
+- [legenda] 73.31 s: bloco 20 fora de qualquer fala: 'Estava no trabalho que ninguém quis ter.'
+- [legenda] 156.89 s: bloco 42 longo: 'E vocês mandaram ele esperar. Ele limpou\ncada peça, testou com um disco do avô e\ngravou'
+- [legenda] 173.52 s: bloco 46 fora de qualquer fala: 'E deu cem reais pro Caio. Dez por cento.\nEu não sou boba.'
+- [legenda] 217.49 s: bloco 56 fora de qualquer fala: 'O Dudu ficou olhando o celular do Caio\nvibrar e falou: Caio, me põe nessa.'
+- [legenda] 228.31 s: bloco 58 longo: 'O Dudu tem dezenove anos, carteira de\nmotorista e um tio com uma caminhonete de\ncarreto.'
+- [legenda] 267.59 s: bloco 68 fora de qualquer fala: 'E foi aí que ele relaxou.'
+- [legenda] 272.08 s: bloco 69 longo: 'Dia doze. O Caio tinha comprado um\npatinete elétrico parado por quinhentos\nreais.'
+- [legenda] 309.5 s: bloco 80 longo: 'Seiscentos reais de prejuízo. De\noitocentos e quarenta, sobraram duzentos e\nquarenta.'
+- [legenda] 383.58 s: bloco 96 fora de qualquer fala: 'Fica com vinte por cento.'
+- [legenda] 406.31 s: bloco 101 fora de qualquer fala: 'vender o que é dos outros.'
+- [legenda] 458.02 s: bloco 114 fora de qualquer fala: 'Dia vinte e um. Saldo: quatrocentos e\ncinquenta.'
+- [legenda] 461.98 s: bloco 115 longo: 'Uma das vizinhas comentou que o notebook\nda filha estava tão lento que ia jogar\nfora.'
+- [legenda] 512.0 s: bloco 127 fora de qualquer fala: 'Saldo: dois mil e setecentos.'
+- [legenda] 602.68 s: bloco 151 fora de qualquer fala: 'Mas o Caio não subiu nela.'
+- [legenda] 658.63 s: bloco 167 fora de qualquer fala: 'E comenta: qual foi a melhor decisão dele?'

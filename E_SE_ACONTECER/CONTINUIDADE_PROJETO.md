@@ -10,7 +10,12 @@ Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel2
 > - Pipeline: `SERIE_01/ROTEIRO/parteNN_falas.txt` (uma frase por linha) → `scripts/serie01_narracao.py NN` → `serie01_linha_tempo.py NN` → cenas `projeto/serie01/cenasNN.js` + `parteNN.html` → `serie01_som.py NN` → `renderizar.js ... --largura 1080 --altura 1920` → mux em `SERIE_01/EXPORTACAO/`.
 > - Parte 1 postada pelo usuário no Instagram novo (@vocedecide.historias._), TikTok e YouTube Shorts. Resultados informados em 03/12: Insta 869 views (conta nova), TikTok 122 views com 12% de curtidas, Shorts 1,1 mil (o melhor Short do canal). Venceu a opção 2 (escuta a dona Cida) nas três redes.
 > - Parte 2 (03/12): IMEI/Celular Legal (Anatel, conferido) → IMPEDIDO; vitrola da dona Cida; IA diz até R$ 1.500; enquete "1 espera os R$ 1.500 / 2 aceita os R$ 200". Whisper ouve "IMEI" como "e-mail" (limitação do Whisper; a tela mostra IMEI escrito).
-> - Créditos ElevenLabs no ciclo atual (consulta de 03/12 pela API): 2.588 de 40.000.
+> - Créditos ElevenLabs no ciclo atual (consulta de 03/12 pela API): 2.588 de 40.000, antes da narração do vídeo longo (~9 mil caracteres a mais depois disso).
+> - **Vídeo longo do Caio (03/12): "Do R$ 100 a uma moto em 30 dias"**. Pesquisa em `PESQUISA/2026-12-03_caio_video_longo.md`; roteiro `SERIE_01/LONGO/ROTEIRO/roteiro_longo.txt` (14 capítulos; cap. 03 com versão v1 = esperar / v2 = aceitar, conforme a enquete da Parte 2, ainda sem resultado informado).
+>   - Pipeline: `serie01_longo_narracao.py` (mp3 por capítulo) → `serie01_longo_linha_tempo.py v1|v2 [--cap NN]` → `projeto/serie01/longo.html` (deitado = longo 1920x1080; em pé = Short 1080x1920) → `serie01_longo_som.py <linha_tempo.json>` → `renderizar.js` → mux. SRT: `serie01_longo_srt.py`. Thumb: `projeto/serie01/thumb_longo.html`.
+>   - Entregas em `SERIE_01/LONGO/EXPORTACAO/`: v1 em 720p (no Git) e 1080p (só no ambiente, 217 MB, acima do limite do GitHub), SRT v1/v2, descrição v1/v2 com capítulos; `THUMBNAIL/thumb_longo_1280x720.png`; 8 Shorts em `EXPORTACAO/SHORTS/` (cap. 04, 05, 06, 07, 08, 09, 10, 12).
+>   - Título escolhido: "Ele revendeu coisas usadas por 30 dias até comprar uma MOTO"; thumb "R$100 → R$5 MIL".
+>   - Se a enquete der 2 (aceitar): renderizar a v2 (`linha_tempo_v2.json`, mix `narracao_v2_mix.wav` já prontos) e usar `descricao_v2.txt` e o SRT v2.
 
 > **VÍDEO 6 PUBLICADO pelo usuário em 02/12/2026: https://youtu.be/Wvsj4cV6SJY ("E se o seu salário DOBRASSE por 30 dias?"). Pendências do usuário: subir o SRT no YouTube Studio e fixar comentário.**
 >

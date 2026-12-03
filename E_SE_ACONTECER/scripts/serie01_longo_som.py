@@ -62,7 +62,7 @@ def trecho(est, a, b):
 
 for c in L['caps']:
     ini = c['fala'] - 0.2 if c.get('cartela') else c['a']
-    fim = min(c['b'] + 0.6, D - 0.2)
+    fim = D - 0.2 if c is L['caps'][-1] else min(c['b'] + 0.6, D - 0.2)   # último capítulo: trilha até o fim do vídeo
     if fim > ini + 1: add(mus, trecho(ESTILO[CLIMA[c['n']]], ini, fim), ini)
 
 # ---------- efeitos ----------
