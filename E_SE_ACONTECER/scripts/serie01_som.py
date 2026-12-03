@@ -81,7 +81,8 @@ elif N == '02':
     for r in ['depois', 'outro', 'pix']: add(fx, ding(1760), tp2(r, 4), 0.22)
     for r in ['pressa', 'sem', 'preço']: add(fx, pop_(), tp2(r, 5), 0.6)
     add(fx, sobe(2.5), tp2('consultou', 6) + 0.3, 0.25)
-    add(fx, whoosh(0.5), tp2('impedido', 7) - 0.1, 0.6); add(fx, ding(220), tp2('impedido', 7), 0.5)
+    fim_imp = next(p['b'] for p in P if p['t'].lower().startswith('impedido'))
+    add(fx, whoosh(0.4), tp2('impedido', 7) - 0.55, 0.5); add(fx, ding(220), fim_imp + 0.05, 0.5)   # efeito fora da palavra
     add(fx, caixa_reg(), F[8]['a'] + 1.6, 0.4)
     add(fx, ding(1320), F[9]['a'] + 2.4, 0.25)
     add(fx, whoosh(1.6), F[10]['a'] + 0.3, 0.4)                                  # portão subindo
@@ -99,7 +100,7 @@ salvar('/tmp/_s1_mus.wav', mus * 0.6); salvar('/tmp/_s1_fx.wav', fx)
 saida = f'{B}/AUDIO/parte{N}_mix.wav'
 filtro = ("[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,asplit=2[voz][sc];[1:a]pan=stereo|c0=c0|c1=c0,volume=0.5[m];"
           "[m][sc]sidechaincompress=threshold=0.02:ratio=8:attack=10:release=300[duck];[2:a]pan=stereo|c0=c0|c1=c0[e];"
-          "[voz][duck][e]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=9[out]")
+          "[voz][duck][e]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=9,alimiter=limit=0.74:level=false[out]")
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f"../{L['audio']}", '-i', '/tmp/_s1_mus.wav', '-i', '/tmp/_s1_fx.wav',
                 '-filter_complex', filtro, '-map', '[out]', '-ar', '48000', '-t', str(D), saida], check=True)
 print('OK mix', saida)
