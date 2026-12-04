@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Foto de perfil do canal</title>
+<style>
+@font-face{font-family:Oswald;font-weight:700;src:url(../fontes/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../fontes/inter-latin-600-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="tela"></canvas>
+<script src="../video06/bonecos.js"></script><script src="personagens.js"></script>
+<script src="longo_base.js"></script>
+<script>
+// Foto de perfil do canal E SE ACONTECER? (800x800; o YouTube corta em círculo). ?v=A|B|C
+MODO = 'h'; W = 800; H = 800;
+const tela = document.getElementById('tela'), c = tela.getContext('2d'); tela.width = W; tela.height = H;
+const v = new URLSearchParams(location.search).get('v') || 'A';
+function fundo(c1, c2) { const g = c.createRadialGradient(400, 380, 30, 400, 400, 560); g.addColorStop(0, c1); g.addColorStop(1, c2); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.save(); c.translate(400, 400); c.fillStyle = 'rgba(255,255,255,0.07)'; for (let i = 0; i < 16; i++) { c.rotate(Math.PI / 8); c.beginPath(); c.moveTo(0, 0); c.lineTo(900, -110); c.lineTo(900, 110); c.fill(); } c.restore(); }
+function letreiro(t, x, y, tam, cor, borda = 16) { c.save(); c.font = `700 ${tam}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.lineWidth = borda; c.strokeStyle = '#120d18'; c.strokeText(t, x, y); c.fillStyle = cor; c.fillText(t, x, y); c.restore(); }
+function cabeca(q, x, y, k, expr, olhar = [0, 0]) { c.save(); c.translate(x, y); c.scale(k, k); cabecaBoneco(c, ELENCO[q], { expr, olhar, boca: 0 }); c.restore(); }
+async function desenhar() {
+  await document.fonts.load('700 100px Oswald');
+  if (v === 'A') {          // Caio grande, curioso, faixa com o nome
+    fundo('#ffd23a', '#e0761f');
+    cabeca('caio', 390, 340, 1.95, 'convencido', [0.3, -0.2]);
+    letreiro('?', 640, 210, 230, '#fff', 20);
+    c.fillStyle = '#120d18'; c.fillRect(0, 575, W, 120);
+    letreiro('E SE ACONTECER?', 400, 637, 74, '#ffd23a', 0);
+  } else if (v === 'B') {   // Caio e dona Cida, "E SE?"
+    fundo('#7b5cd6', '#2b1a5e');
+    cabeca('cida', 545, 430, 1.35, 'convencido', [-0.4, 0]);
+    cabeca('caio', 265, 440, 1.45, 'feliz', [0.4, 0]);
+    letreiro('E SE', 400, 160, 170, '#fff', 18);
+    letreiro('ACONTECER?', 400, 665, 112, '#ffd23a', 16);
+  } else {                  // "E SE?" grande, Caio espiando por baixo
+    fundo('#e2474f', '#5c0d16');
+    letreiro('E SE', 400, 215, 230, '#fff', 22);
+    letreiro('ACONTECER?', 400, 385, 112, '#ffd23a', 16);
+    c.save(); c.beginPath(); c.rect(0, 0, W, H); c.clip(); cabeca('caio', 400, 720, 1.6, 'choque', [0, -0.6]); c.restore();
+  }
+  window.PRONTO = true;
+}
+desenhar();
+</script></body></html>
