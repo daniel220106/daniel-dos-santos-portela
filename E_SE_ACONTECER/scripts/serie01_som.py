@@ -92,6 +92,21 @@ elif N == '02':
     add(fx, whoosh(), tp2('dois', 14) - 0.2, 0.4); add(fx, ding(1760), tp2('dou', 14), 0.3)
     for r in ['espera', 'aceita', 'comenta']: add(fx, pop_(), tp2(r, 15) - 0.12, 0.6)
 
+elif N == '03':
+    def tp3(raiz, f=None):
+        ws = [p for p in P if p['t'].lower().startswith(raiz) and (f is None or p['f'] == f)]
+        return ws[0]['a'] if ws else None
+    add(fx, ding(1046), F[0]['a'] + 0.15, 0.4)                                   # vocês escolheram: 1
+    for r in ['teve', 'comentários', 'abaixa']: add(fx, ding(1760), tp3(r, 1), 0.2)
+    add(fx, pop_(), tp3('oitocentos', 2), 0.6); add(fx, pop_(), tp3('quebrado', 2), 0.5)
+    add(fx, whoosh(0.5), tp3('limpou', 3), 0.35); add(fx, ding(1568), tp3('gravou', 3), 0.3)
+    for i in range(6): add(fx, ding(1760), tp3('dia', 4) + i * 0.22, 0.18)
+    add(fx, caixa_reg(), tp3('dou', 5) + 0.3, 0.45)
+    add(fx, pop_(), tp3('dez', 6), 0.5); add(fx, caixa_reg(), tp3('arredondado', 6) + 0.2, 0.4)
+    add(fx, ding(1320), F[7]['a'] + 1.6, 0.25)
+    add(fx, pop_(), tp3('trezentos', 8), 0.5); add(fx, pop_(), tp3('duzentos', 8), 0.6)
+    for r in ['compra', 'deixa', 'comenta']: add(fx, pop_(), tp3(r, 9) - 0.12, 0.6)
+
 def salvar(arq, x):
     import wave
     x = np.clip(x, -1, 1); w = wave.open(arq, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
