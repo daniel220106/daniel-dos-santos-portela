@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Banner do canal</title>
+<style>
+@font-face{font-family:Oswald;font-weight:700;src:url(../fontes/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../fontes/inter-latin-600-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="tela"></canvas>
+<script src="../video06/bonecos.js"></script><script src="personagens.js"></script>
+<script src="longo_base.js"></script>
+<script>
+// Banner do canal E SE ACONTECER? (2560x1440). Área segura (aparece em todo lugar): 1546x423 no centro.
+// ?guia=1 desenha a área segura para conferência.
+MODO = 'h'; W = 2560; H = 1440;
+const tela = document.getElementById('tela'), c = tela.getContext('2d'); tela.width = W; tela.height = H;
+const SX = (W - 1546) / 2, SY = (H - 423) / 2;
+function letreiro(t, x, y, tam, cor, borda = 16, fam = 'Oswald', peso = 700) { c.save(); c.font = `${peso} ${tam}px ${fam}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; if (borda) { c.lineWidth = borda; c.strokeStyle = '#120d18'; c.strokeText(t, x, y); } c.fillStyle = cor; c.fillText(t, x, y); c.restore(); }
+function cabeca(q, x, y, k, expr, olhar) { c.save(); c.translate(x, y); c.scale(k, k); cabecaBoneco(c, ELENCO[q], { expr, olhar, boca: 0 }); c.restore(); }
+async function desenhar() {
+  await document.fonts.load('700 100px Oswald'); await document.fonts.load('600 40px Inter');
+  const g = c.createRadialGradient(W / 2, H / 2, 60, W / 2, H / 2, 1500); g.addColorStop(0, '#7b5cd6'); g.addColorStop(1, '#1d1242'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.save(); c.translate(W / 2, H / 2); c.fillStyle = 'rgba(255,255,255,0.06)'; for (let i = 0; i < 24; i++) { c.rotate(Math.PI / 12); c.beginPath(); c.moveTo(0, 0); c.lineTo(2000, -150); c.lineTo(2000, 150); c.fill(); } c.restore();
+  // fora da área segura (aparece no computador e na TV): objetos das histórias
+  moto(c, 330, 1000, 0.9, { brilho: 1, t: 0.3 });
+  vitrola(c, 2230, 1000, 0.85);
+  // personagens nas pontas da área segura
+  cabeca('caio', SX + 125, H / 2 + 15, 0.85, 'convencido', [0.4, -0.1]);
+  cabeca('cida', SX + 1546 - 125, H / 2 + 15, 0.82, 'feliz', [-0.4, -0.1]);
+  // nome e chamada
+  letreiro('E SE ACONTECER?', W / 2, H / 2 - 75, 140, '#fff', 18);
+  c.fillStyle = '#ffd23a'; c.beginPath(); c.roundRect(W / 2 - 500, H / 2 + 30, 1000, 80, 20); c.fill(); c.lineWidth = 8; c.strokeStyle = '#120d18'; c.stroke();
+  letreiro('HISTÓRIAS ANIMADAS · VOCÊ DECIDE O QUE ACONTECE', W / 2, H / 2 + 72, 38, '#120d18', 0);
+  // selo
+  c.fillStyle = 'rgba(20,16,26,0.85)'; c.beginPath(); c.roundRect(W / 2 - 185, H / 2 + 130, 370, 50, 12); c.fill();
+  c.fillStyle = '#ff4d5a'; c.beginPath(); c.arc(W / 2 - 155, H / 2 + 155, 9, 0, 7); c.fill();
+  c.fillStyle = '#fff'; c.font = '600 28px Inter'; c.textBaseline = 'middle'; c.fillText('SIMULAÇÕES FICTÍCIAS', W / 2 - 135, H / 2 + 156);
+  if (new URLSearchParams(location.search).get('guia')) { c.strokeStyle = '#0f0'; c.lineWidth = 6; c.strokeRect(SX, SY, 1546, 423); c.strokeStyle = '#0ff'; c.strokeRect((W - 2560) / 2, (H - 423) / 2, 2560, 423); }
+  window.PRONTO = true;
+}
+desenhar();
+</script></body></html>
