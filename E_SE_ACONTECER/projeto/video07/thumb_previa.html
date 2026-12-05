@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Prévia de thumbnail – Vídeo 7</title>
+<style>
+@font-face{font-family:Oswald;font-weight:700;src:url(../fontes/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../fontes/inter-latin-600-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="tela"></canvas>
+<script src="../video06/bonecos.js"></script>
+<script>
+// PRÉVIA (proposta, aguardando aprovação): "Apocalipse Zumbi: Trancado num Atacadão do Dia 1 ao Dia 100". 1280x720.
+const W = 1280, H = 720, tela = document.getElementById('tela'), c = tela.getContext('2d'); tela.width = W; tela.height = H;
+const ZUMBI = (cor) => ({ pele: '#8fb77a', cabelo: '#3b3a30', estiloCabelo: 'careca', moletom: cor, calca: '#3d4150', tenis: '#4a4a4a', bochecha: '#6f8f5c' });
+function letreiro(t, x, y, tam, cor, borda = 14, al = 'left') { c.save(); c.font = `700 ${tam}px Oswald`; c.textAlign = al; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.lineWidth = borda; c.strokeStyle = '#120d18'; c.strokeText(t, x, y); c.fillStyle = cor; c.fillText(t, x, y); c.restore(); }
+function prateleira(x, y, w, h) {
+  c.fillStyle = '#5d6b7a'; c.fillRect(x, y, 14, h); c.fillRect(x + w - 14, y, 14, h);
+  const cores = ['#e8483f', '#f2b234', '#3c8de0', '#4bb36a', '#f07c2a', '#b45fd0', '#f4f1e6'];
+  for (let k = 0; k < 4; k++) { const yy = y + 30 + k * (h / 4); c.fillStyle = '#7d8b99'; c.fillRect(x, yy + h / 4 - 40, w, 12);
+    for (let i = 0; i < (w - 30) / 46; i++) { const ch = 50 + ((i * 7 + k * 3) % 4) * 8; c.fillStyle = cores[(i + k * 2) % cores.length]; c.fillRect(x + 16 + i * 46, yy + h / 4 - 40 - ch, 40, ch); c.strokeStyle = 'rgba(0,0,0,0.25)'; c.lineWidth = 2; c.strokeRect(x + 16 + i * 46, yy + h / 4 - 40 - ch, 40, ch); } }
+}
+function carrinho(x, y, s, ang) { c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s); c.strokeStyle = '#c9ced6'; c.lineWidth = 7;
+  c.beginPath(); c.moveTo(-90, -110); c.lineTo(90, -110); c.lineTo(70, 0); c.lineTo(-70, 0); c.closePath(); c.stroke();
+  for (let i = -60; i <= 60; i += 30) { c.beginPath(); c.moveTo(i, -110); c.lineTo(i * 0.8, 0); c.stroke(); }
+  c.beginPath(); c.moveTo(90, -110); c.lineTo(120, -150); c.stroke(); c.fillStyle = '#e8483f'; c.fillRect(110, -165, 40, 16);
+  c.fillStyle = '#333'; [-55, 55].forEach(r => { c.beginPath(); c.arc(r, 22, 14, 0, 7); c.fill(); }); c.restore(); }
+async function desenhar() {
+  await document.fonts.load('700 100px Oswald'); await document.fonts.load('600 40px Inter');
+  // interior do atacadão
+  const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#2a3340'); g.addColorStop(1, '#151a22'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.fillStyle = '#9aa3ad'; c.fillRect(0, 560, W, 160); c.fillStyle = 'rgba(0,0,0,0.12)'; for (let i = 0; i < 12; i++) c.fillRect(i * 120, 560, 4, 160);
+  prateleira(-20, 150, 360, 420);
+  // vitrine do fundo: zumbis do lado de fora, atrás da grade de aço
+  c.fillStyle = '#3c4a5c'; c.fillRect(380, 210, 420, 350);
+  boneco(c, 470, 600, 0.6, { quem: ZUMBI('#7a5c4c'), expr: 'choque', pose: 'apontar', olhar: [0.3, 0] });
+  boneco(c, 590, 610, 0.62, { quem: ZUMBI('#8c4f6d'), expr: 'choque', pose: 'comemorar', olhar: [0, 0] });
+  boneco(c, 715, 600, 0.58, { quem: ZUMBI('#4f6d8c'), expr: 'choque', pose: 'apontar', virado: true, olhar: [-0.3, 0] });
+  c.strokeStyle = '#a7aeb8'; c.lineWidth = 9; for (let i = 0; i <= 12; i++) { c.beginPath(); c.moveTo(380 + i * 35, 210); c.lineTo(380 + i * 35, 560); c.stroke(); }
+  c.lineWidth = 12; c.beginPath(); c.moveTo(380, 300); c.lineTo(800, 300); c.moveTo(380, 450); c.lineTo(800, 450); c.stroke();
+  c.lineWidth = 14; c.strokeStyle = '#2a2230'; c.strokeRect(380, 210, 420, 350);
+  c.fillStyle = '#ffd23a'; c.beginPath(); c.roundRect(450, 182, 280, 56, 10); c.fill(); c.lineWidth = 6; c.strokeStyle = '#120d18'; c.stroke();
+  c.fillStyle = '#120d18'; c.font = '700 38px Oswald'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('ATACADÃO', 590, 212); c.textAlign = 'left';
+  // barricada de carrinhos e fardos
+  carrinho(500, 640, 1.1, -0.08); carrinho(700, 650, 1.0, 0.1);
+  for (let i = 0; i < 4; i++) { c.fillStyle = i % 2 ? '#d9b27a' : '#c99e62'; c.strokeStyle = '#2a2230'; c.lineWidth = 4; c.fillRect(380 + i * 110, 600, 100, 80); c.strokeRect(380 + i * 110, 600, 100, 80); }
+  // Juninho grande à direita, colete de repositor, cara de bravo
+  c.save(); c.translate(1040, 440); c.scale(1.65, 1.65); cabecaBoneco(c, ELENCO.juninho, { expr: 'bravo', olhar: [-0.4, 0.1], boca: 0 }); c.restore();
+  c.fillStyle = '#f07c2a'; c.strokeStyle = '#2a2230'; c.lineWidth = 8; c.beginPath(); c.moveTo(920, 720); c.quadraticCurveTo(930, 640, 1040, 632); c.quadraticCurveTo(1150, 640, 1165, 720); c.closePath(); c.fill(); c.stroke();
+  c.fillStyle = '#f4f1e6'; c.fillRect(990, 670, 100, 30); c.fillStyle = '#120d18'; c.font = '700 22px Oswald'; c.textAlign = 'center'; c.fillText('REPOSITOR', 1040, 692); c.textAlign = 'left';
+  // texto: só 2 palavras
+  letreiro('DIA 100', 36, 88, 132, '#ffd23a', 18);
+  // selo
+  c.fillStyle = 'rgba(20,16,26,0.85)'; c.beginPath(); c.roundRect(W - 230, 18, 212, 42, 10); c.fill(); c.fillStyle = '#ff4d5a'; c.beginPath(); c.arc(W - 208, 39, 8, 0, 7); c.fill();
+  c.fillStyle = '#fff'; c.font = '600 22px Inter'; c.textBaseline = 'middle'; c.fillText('SIMULAÇÃO', W - 190, 40);
+  window.PRONTO = true;
+}
+desenhar();
+</script></body></html>
