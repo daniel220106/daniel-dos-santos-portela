@@ -3,6 +3,7 @@
 Atualizado em 02/12/2026, no fim da sessão `session_0176vtWdHsDHoiEjZ5iFUeLW`.
 Branch de trabalho: **`claude/dreamy-faraday-3yay8l`**, no repositório `daniel220106/daniel-dos-santos-portela`.
 **Leia este arquivo e o `CLAUDE.md` antes de fazer qualquer coisa.**
+**Para começar um chat novo, leia primeiro `COMECE_AQUI_NOVO_CHAT.md` (resumo de 05/12).**
 
 > **SÉRIE 1 VERTICAL "O Caio do Marketplace" (03/12/2026): formato que está dando mais resultado.**
 > - Formato: vertical 1080x1920, personagem fixo (Caio, Vó Cida, Dudu), narrador ElevenLabs "Will Deep" (`CstacWqMhJQlnfLPxRG4`, eleven_multilingual_v2, speed 1,1, mp3 128 kbps; plano Starter pago pelo usuário), legenda palavra por palavra, final com enquete "Comenta 1 ou 2" que decide a próxima parte.
